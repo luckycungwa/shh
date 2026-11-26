@@ -1,0 +1,1137 @@
+record_type,query_or_url,clicks,impressions,ctr_pct,position,date_range,classification
+query,srd status check,21339,2140921,1,10.02,Last 3 months (ending 2026-11-26),striking_distance_5_20;high_impr_low_ctr
+query,sassa status check for srd r370,5628,300203,1.87,9.66,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd sassa status check,5355,191944,2.79,9.43,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350 payment date,5018,247850,2.02,9.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check r350,4989,247495,2.02,8.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 status check,4133,298679,1.38,9.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa srd status check,3219,220637,1.46,8.55,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,350 status check,3058,286094,1.07,8.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa srd r350 status check,2727,114602,2.38,8.6,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check,2645,351568,0.75,10.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;high_impr_low_ctr
+query,370 status check,2556,226640,1.13,9.11,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa status check for r350 payment dates,1791,84093,2.13,9.49,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check using id number,1753,58425,3,9.28,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 status check using id number,1258,56850,2.21,9.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 status check if approved,1245,46707,2.67,9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check r350 payment dates,1118,41138,2.72,8.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,apply for srd r350 2026,1093,37692,2.9,7.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check balance,967,40133,2.41,9.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa apply 370 online application 2026,904,42254,2.14,6.62,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check appeal,871,26615,3.27,6.73,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 status check online,863,60725,1.42,9.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa status check for srd r370 payment dates,848,38926,2.18,9.06,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350,810,53147,1.52,9.74,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd r350 status check payment date,806,36789,2.19,9.58,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check 2026,763,38721,1.97,8.56,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa check status,706,43906,1.61,8.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd 370 status check 2026,698,40212,1.74,9.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,r350 status check,669,43872,1.52,8.27,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,370 sassa status check,669,28230,2.37,9.21,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa appeal,644,63431,1.02,8.47,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,r370 status check,628,60558,1.04,8.43,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa payment dates for november 2026,617,156969,0.39,7.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa srd r350 status check 2026,611,19809,3.08,9.08,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status,590,55692,1.06,8.56,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa status check for r350 payment dates for 2026,544,24188,2.25,9.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.gov.za r350 status check,540,32814,1.65,8.26,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd status check appeal,524,14563,3.6,6.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 status check using id number,522,25593,2.04,9.32,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa status check r350,518,16138,3.21,8.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 status check online date,485,31133,1.56,8.84,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa srd,484,40229,1.2,7.71,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa status check 19,479,25061,1.91,9.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa srd status,471,37877,1.24,8.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa r370 status check,420,23684,1.77,8.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd check status,396,23500,1.69,8.84,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,check 350 sassa status,389,20437,1.9,8.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd appeal,382,7038,5.43,5.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check online,355,20519,1.73,8.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa srd r350 status check balance,351,14428,2.43,9.39,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status,328,21593,1.52,8.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,370 payment date for november 2026,326,18479,1.76,6.68,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa status check appeal date,320,11486,2.79,6.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za status check,305,15364,1.99,7.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd change cellphone number online 2026,288,7578,3.8,8.55,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 check status,277,14562,1.9,8.08,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd sassa,273,19432,1.4,7.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd sassa status check 2026,270,5569,4.85,8.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd appeal status check,269,12549,2.14,7.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd,265,11060,2.4,10.61,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa r350 status check,257,16893,1.52,8.67,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa status check for srd r370 payment dates may,247,8551,2.89,9.19,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd status check dates,246,6701,3.67,9.1,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa online application,240,3930,6.11,10.7,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,370 status check online,238,15986,1.49,9.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,check sassa status,232,24176,0.96,8.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa 370,219,10049,2.18,9.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check online,196,15874,1.23,9.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa srd change cellphone number,196,3390,5.78,7.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 status check,190,12736,1.49,8.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa payment dates for november 2026 r370,189,9524,1.98,7.62,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sdr350 status check,186,14857,1.25,8.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd application online 2026,174,7618,2.28,6.79,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za status check online,168,5266,3.19,7.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check payment,164,9452,1.74,9.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa november 2026 srd dates,150,113132,0.13,10.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;high_impr_low_ctr
+query,srd status check 19,149,7848,1.9,8.08,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd@ sassa.gov.za,149,4704,3.17,8.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za status check online,148,9389,1.58,8.06,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa check,147,11907,1.23,9.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd grant status check,146,9735,1.5,8.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app sassa 350 status check,146,8806,1.66,6.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 status check online,145,10379,1.4,8.59,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,www.srd@ sassa.gov.za status,144,7036,2.05,7.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check payment approval,142,5565,2.55,9.84,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za,142,1468,9.67,14.54,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd change cellphone number online with application id,136,3310,4.11,9.3,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for srd r370 payment dates may 2026,135,9548,1.41,8.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check payment dates for 2026,130,4426,2.94,8.06,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd lost phone number,130,3398,3.83,8.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,status check sassa,128,9435,1.36,7.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for november 2026 srd,125,9391,1.33,8.27,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd check,125,7358,1.7,8.87,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa check status 370,125,7162,1.75,8.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa december 2026 grant dates,121,18314,0.66,5.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,apply for srd r370,120,2547,4.71,9.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd appeal,114,7653,1.49,8.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,rsd350 status check,113,7099,1.59,8.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa status check 19,110,4556,2.41,8.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates,107,9178,1.17,4.44,Last 3 months (ending 2026-11-26),page_one_1_10
+query,srd change cellphone number online,107,3402,3.15,9.02,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa online application for srd,107,1722,6.21,10.05,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa payment dates for october 2026 370,104,4428,2.35,7.1,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment dates for november 2026,101,10975,0.92,7.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa r370,98,6644,1.48,9.52,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for srd r370 photos,98,4869,2.01,9.23,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for october 2026 r370,97,3252,2.98,6.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd status check dates 370,95,5601,1.7,9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check sassa status 370,88,5918,1.49,8.19,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 status check if approved but no pay date,88,3220,2.73,8.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa change lost phone number,88,1218,7.22,8.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 payment date,87,6622,1.31,8.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check srd status,86,5865,1.47,8.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check online change number,86,3403,2.53,10.06,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,status check srd,85,4905,1.73,8.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd check,85,4020,2.11,8.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,r350 status check online,84,5776,1.45,8.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for srd r370 payment dates october 2026,84,3196,2.63,6.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa apply 370 online application 2026 status,83,3740,2.22,7.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa.gov.za,82,3726,2.2,8.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 srd status check,81,5982,1.35,8.19,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za status check online appeal,79,2747,2.88,9.99,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 370 status check,77,5685,1.35,9.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa status,77,4119,1.87,8.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa,76,2028,3.75,11.53,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa application,75,4236,1.77,10.51,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa payment dates for september 2026,73,39484,0.18,9.1,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd change cellphone number online application,73,1622,4.5,9.36,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 sassa status check 2026,72,4778,1.51,9.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 check status,70,4458,1.57,8.84,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment status check,69,2074,3.33,10.68,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa srd 370 status check,67,5037,1.33,9.21,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,appeal sassa,65,1984,3.28,7.17,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,status check,65,1963,3.31,9.59,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,status check 370,62,4216,1.47,8.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,my srd,62,2869,2.16,9.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za sc19/status check,62,1903,3.26,10.33,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,370 application online reapplication,62,1094,5.67,4.85,Last 3 months (ending 2026-11-26),page_one_1_10
+query,sassa appeal online,61,3310,1.84,10.02,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa payment dates for november 2026 370,61,1689,3.61,6.26,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa application for r350 apply online 2026,59,3618,1.63,8.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd.sassa.gov.za status check,58,2962,1.96,8.3,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 payment date november 2026,56,2864,1.96,8.11,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check r350 payment dates 2026,56,1690,3.31,9.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www sassa gov za r350 status check,56,989,5.66,8.13,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check 350 sassa status,55,6715,0.82,8.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check sassa status,55,5680,0.97,8.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa status check appeal,54,2040,2.65,7.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassahelphub.co.za,54,107,50.47,1,Last 3 months (ending 2026-11-26),page_one_1_10
+query,370 dates for november 2026,53,3015,1.76,5.3,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa december 2026 payment dates,52,43674,0.12,10.59,Last 3 months (ending 2026-11-26),striking_distance_5_20;high_impr_low_ctr
+query,370 payment date for october 2026,52,6705,0.78,7.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app sassa 350,52,4729,1.1,8.28,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,appeal status check for srd,52,3029,1.72,7.79,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa number change,51,2906,1.75,9.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,"srd sassa status check, change phone number",50,509,9.82,9.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassahelphub,50,67,74.63,1,Last 3 months (ending 2026-11-26),page_one_1_10
+query,sdr 370 check status,49,2972,1.65,8.3,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check change number,49,1589,3.08,9.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for october 2026 srd,49,1558,3.15,9.13,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.gov.za status check,48,3143,1.53,7.68,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for august 2026 r370,46,1910,2.41,8.28,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check 370 sassa status,45,6598,0.68,9.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for august 2026,45,5505,0.82,10.4,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd application online,45,1673,2.69,9.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment dates for october 2026,44,7841,0.56,9.23,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd application,44,2329,1.89,10.72,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa srd payment dates for october 2026,42,2927,1.43,8.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa change number,42,2780,1.51,9.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,reapply for srd r370,42,1058,3.97,5.99,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za application,42,597,7.04,14.16,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa change phone number,41,2833,1.45,9.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check status 370,41,2079,1.97,9.17,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa appeal status,40,4129,0.97,8.66,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd.sassa.gov.za status,39,3417,1.14,7.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa r370 status check,38,5028,0.76,8.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya srd status check,38,1567,2.43,7.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa.gov.za status check,38,1555,2.44,7.39,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350 payment date november 2026,38,1112,3.42,10.01,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,my srd status check,37,1398,2.65,9.08,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa online application login,37,298,12.42,9.62,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant dates for november 2026,36,11667,0.31,7.84,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,how to check 370 payment date,36,4173,0.86,8.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app sassa 350 status check balance check,36,1868,1.93,6.75,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for srd r370 payment dates september 2026,36,1389,2.59,9.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa november 2026 payment dates,35,10882,0.32,8.35,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa r370 payment dates,35,3392,1.03,8.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd check status,35,2315,1.51,8.79,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates r350,35,1883,1.86,9.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd application,34,1032,3.29,10.88,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa.srd.gov.za status check,33,1585,2.08,7.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check appeal date change number,33,1460,2.26,8.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 payment date for august 2026,33,1445,2.28,8.49,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa appeal status check,32,2484,1.29,8.35,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa status check,32,2134,1.5,8.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 payment date,31,2762,1.12,8.74,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,appeal srd,31,744,4.17,6.26,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 registration online application,31,641,4.84,10.62,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check october 2026,31,539,5.75,7.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd dates for november 2026,30,3484,0.86,7.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for october 2026,30,2596,1.16,8.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check october 2026,30,336,8.93,6.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa dates for november 2026,29,15832,0.18,7.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa srd payment dates,29,1574,1.84,9.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for july 2026 r370,29,978,2.97,8.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa appeal for r350 status check,29,791,3.67,10.35,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd 370,28,2413,1.16,8.63,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350 payment dates for 2026 october,28,935,2.99,8.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa november 2026 grant schedule,27,10356,0.26,9.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,sassa appeal for declined months,27,1322,2.04,6.53,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa,27,791,3.41,7.59,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,r370 status check online,26,4668,0.56,9.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za appeal online,26,635,4.09,10.01,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,checking 370 status check,25,2077,1.2,9.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check srd status,25,1937,1.29,8.99,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.gov.za r350 status,25,1511,1.65,9.17,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r370 payment dates for october 2026,25,819,3.05,7.19,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd number change,25,582,4.3,10.15,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check for october 2026,25,349,7.16,7.74,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 check,24,2195,1.09,9.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for srd r370 payment dates september,24,1612,1.49,8.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 dates for november 2026,24,1410,1.7,7.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa apply 370 online application,24,1080,2.22,10.67,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd sassa gov za banking details,24,895,2.68,10.5,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check for370,24,843,2.85,9.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to apply for 370 sassa grant,24,675,3.56,7.48,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 application,24,503,4.77,11.99,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd change number,24,443,5.42,11.33,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd dates for october 2026,23,4510,0.51,8.17,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 november payment date,23,1675,1.37,7.27,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350 payment,23,1585,1.45,9.39,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd@ sassa.gov.za status check,23,981,2.34,8.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa older person grants september 2026,22,24610,0.09,10.75,Last 3 months (ending 2026-11-26),striking_distance_5_20;high_impr_low_ctr
+query,sassa srd payment dates for november 2026,22,2125,1.04,7.71,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370,22,1263,1.74,9.23,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check banking details,21,1724,1.22,9.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 350 check,21,1424,1.47,9.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd lost phone number and application id,21,402,5.22,10.71,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa payment dates for 2026,20,1617,1.24,7.71,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,appeal status check,20,1610,1.24,9.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za status,20,965,2.07,6.74,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa srd.gov.za,20,310,6.45,11.93,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa grant dates,19,2489,0.76,3.45,Last 3 months (ending 2026-11-26),page_one_1_10
+query,350 status check online 2026,19,2238,0.85,8.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa check 370,19,1636,1.16,8.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,november 370 sassa payment dates,19,1557,1.22,7.31,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 check,19,1331,1.43,9.11,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment dates,19,1193,1.59,9.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa check status,19,1165,1.63,8.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa status,19,829,2.29,8.47,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,apply for srd r370 online application,19,447,4.25,10.62,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd.status check,18,1003,1.79,9.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant 370,18,828,2.17,8.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za status check balance check,18,761,2.37,9.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd 350,18,647,2.78,8.3,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check november 2026,18,395,4.56,7.18,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa appeal for r350,18,383,4.7,8.19,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 check status,17,2256,0.75,8.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 dates for october 2026,17,2189,0.78,8.07,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for may 2026 r370,17,1651,1.03,6.84,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when is 370 payment for october 2026,17,1485,1.14,6.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check balance checklist,17,1263,1.35,8.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa declined appeal,17,974,1.75,8.67,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd portal status check,17,590,2.88,8.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 350 grant check status,16,876,1.83,9.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd online application 2026,16,862,1.86,5.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za status check,16,694,2.31,7.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa change phone number online,16,383,4.18,10.55,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd grant,16,320,5,14.23,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sdr350 status check online,16,263,6.08,8.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa november srd grant dates 2026,15,18650,0.08,10.49,Last 3 months (ending 2026-11-26),striking_distance_5_20;high_impr_low_ctr
+query,sassa payment dates for november 2026 child grant,15,2975,0.5,9.01,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa online application for r350 status check,15,1899,0.79,10.02,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,check 370,15,1215,1.23,8.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd 370,15,1162,1.29,9.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd r370,15,885,1.69,9.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r370 payment dates for november 2026,15,875,1.71,7.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check 2026 dates,15,686,2.19,9.61,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,ssrd.sassa.gov.za status check,15,603,2.49,8.75,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za appeal,15,439,3.42,7.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.gov.za,15,413,3.63,10.82,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa lost sim card,15,296,5.07,6.24,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.status,15,295,5.08,8.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za appeal,15,247,6.07,6.35,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grants payment dates,14,2767,0.51,8.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 status check appeal,14,965,1.45,10.47,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa 370 payment date for october 2026,14,865,1.62,6.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sdr status check,14,652,2.15,9.78,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check r370,14,644,2.17,9.13,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd. sassa. gov. za status check,14,400,3.5,7.14,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd portal,14,274,5.11,10.76,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd status check for october 2026,14,240,5.83,7.52,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for december 2026,13,12060,0.11,6.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+query,srd november payment dates,13,1929,0.67,8.18,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r370 status check,13,1477,0.88,9.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd r350 status check appeal,13,1398,0.93,9.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 dates,13,853,1.52,7.08,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 status check appeal,13,824,1.58,9.47,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa change banking details link,13,779,1.67,11.03,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa payment dates for september 2026 r370,13,593,2.19,8.48,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa check status online,13,561,2.32,9.26,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd number change online,13,502,2.59,10.03,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd.sassa status check,13,380,3.42,9.49,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa application for r350 apply online,13,333,3.9,13.37,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa payment dates for august 2026 srd,13,286,4.55,8.6,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for july 2026,12,2697,0.44,10.32,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,370 sassa,12,1576,0.76,9.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant status check,12,1070,1.12,10.43,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check for r370 payment,12,943,1.27,8.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 grant,12,841,1.43,8.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd status check dates 370 payment date,12,799,1.5,7.48,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r370,12,695,1.73,9.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,october srd payment dates,12,638,1.88,8.93,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za banking details to capitec,12,563,2.13,8.61,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srf 350 status check,12,441,2.72,7.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check for october,12,400,3,8.24,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check sc19,12,397,3.02,10.36,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa r370 application,12,276,4.35,8.84,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,r370 sassa,12,253,4.74,9.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa srd.com,12,121,9.92,7.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant application,12,116,10.34,9.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa checking,12,40,30,12.22,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa pay dates for november 2026,11,4163,0.26,8.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates november 2026,11,2431,0.45,8.38,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment date for november 2026,11,1968,0.56,8.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd october 2026 payment dates,11,1442,0.76,8.61,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 october payment date,11,1259,0.87,8.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,saas status check,11,1195,0.92,8.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 payment dates for november 2026,11,998,1.1,7.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status change number,11,882,1.25,9.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srdsassa.gov.za status,11,793,1.39,8.27,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 check,11,716,1.54,9.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r350 status check online,11,699,1.57,9.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa 370,11,507,2.17,8.47,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa check status,11,471,2.34,8.01,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd status portal,11,444,2.48,9.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,r370 application,11,386,2.85,9.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,lost number for srd grant,11,349,3.15,7.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check status 350,11,280,3.93,9.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.gov.za,11,213,5.16,8.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya sassa status check,11,179,6.15,7.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sdr sassa gov.co.za,11,117,9.4,11.09,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,"services,'' sassa gov za login online application",11,64,17.19,5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 srd status check,10,1234,0.81,9.4,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check payday,10,908,1.1,8.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd application online,10,816,1.23,9.75,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,pay date for 370,10,815,1.23,7.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd status and balance,10,811,1.23,9.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za status check balance check,10,792,1.26,8.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd dates for november 2026,10,677,1.48,6.93,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for srd r370 payment dates august 2026,10,584,1.71,9.32,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 payment date for december 2026,10,566,1.77,8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 status check payment date june 2026,10,428,2.34,9.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa check 350,10,417,2.4,8.78,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 application,10,381,2.62,9.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa online application for r350,10,373,2.68,11.49,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,www srd sassa gov za status,10,358,2.79,7.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 status check using id number one,10,337,2.97,9.53,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 pay date,10,320,3.12,7.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status change number,10,280,3.57,10.2,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd status check using id number south,10,229,4.37,10.04,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,my srd status,10,194,5.15,9.75,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app sassa 350 banking details,10,192,5.21,7.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd apply online application,10,178,5.62,9.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 pay dates for october 2026,10,115,8.7,4.27,Last 3 months (ending 2026-11-26),page_one_1_10
+query,srd portal,10,105,9.52,8.59,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www sassa gov za child grant,10,79,12.66,8.19,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd november 2026 payment dates,9,1711,0.53,8.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 sassa payment dates,9,1235,0.73,8.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check 2026,9,1039,0.87,8.16,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant payment dates,9,963,0.93,5.01,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,november sassa payment dates,9,863,1.04,7.25,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd status check online,9,618,1.46,9.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app sassa 350 status check for r350 payment dates,9,590,1.53,8.25,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa 370 status check,9,567,1.59,8.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check app,9,554,1.62,9.48,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd check status 370,9,529,1.7,8.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za banking details status check balance,9,528,1.7,10.43,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,370 application,9,457,1.97,10.86,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa r370 payment dates for september 2026,9,429,2.1,7.38,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 payment dates for october 2026,9,421,2.14,5.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,rsd status check,9,379,2.37,10.09,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,www.sassa.gov.za r350 status check payday,9,336,2.68,9.32,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,change srd phone number,9,333,2.7,10.69,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa 350,9,320,2.81,9.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 payment dates,9,315,2.86,9.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status 370,9,268,3.36,8.31,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 sassa,9,254,3.54,10.13,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check for november 2026,9,213,4.23,8.47,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd number change online application,9,205,4.39,9.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa cash send sms,9,189,4.76,5.35,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa lost number,9,184,4.89,6.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za application 2026,9,174,5.17,8.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa apply,9,167,5.39,11.53,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,how to change srd phone number without application id,9,107,8.41,7.47,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 370 change number,9,79,11.39,15.73,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,services.sassa.gov.za,9,67,13.43,15.42,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa old age grant online application login,9,43,20.93,3.84,Last 3 months (ending 2026-11-26),page_one_1_10
+query,when is sassa payment for november 2026,8,5961,0.13,7.87,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,november sassa payment dates 2026,8,3429,0.23,8.31,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment november 2026,8,1810,0.44,8.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check sassa 370 status,8,948,0.84,9.52,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when is 370 payment for november 2026,8,890,0.9,7.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd grant payment dates for october 2026,8,651,1.23,9.1,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check appeal for r350,8,603,1.33,10.33,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd sassa gov za,8,510,1.57,8.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 350 status check,8,470,1.7,9.49,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app sassa,8,405,1.98,6.58,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check online 2026,8,399,2.01,8.31,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app sassa 350 status check balance check online,8,385,2.08,6.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,ww.srd.sassa.gov.za status,8,374,2.14,9.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.srd,8,367,2.18,8.87,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za application for r350,8,341,2.35,11.52,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa r350,8,323,2.48,10.76,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa grant application online,8,278,2.88,9.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd status check.com,8,266,3.01,9.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant change number,8,240,3.33,8.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za application,8,237,3.38,13.76,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srdstatuscheck,8,214,3.74,10.59,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd sassa status check for r350,8,173,4.62,7.78,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassasrdstatuscheckdates.co.za,8,170,4.71,9.38,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.com,8,162,4.94,9.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa child grant,8,154,5.19,7.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.srd status check,8,153,5.23,8.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.status.check,8,112,7.14,9.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,appeal status,7,1209,0.58,9.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when is srd payment for november 2026,7,1030,0.68,7.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when is srd payment for october 2026,7,931,0.75,7.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check 370 status,7,793,0.88,9.58,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r370 status,7,744,0.94,8.47,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd application 2026,7,657,1.07,7.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa check,7,645,1.09,9.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa apeal,7,604,1.16,8.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd grant status,7,600,1.17,9.67,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srs.sassa.gov.za status check,7,585,1.2,9.36,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa application for r350 apply online application status,7,566,1.24,9.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r370 payment dates,7,544,1.29,8.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 november payment date,7,501,1.4,7.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 sassa grant,7,480,1.46,9.28,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 online application 2026,7,479,1.46,8.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd october payment dates,7,475,1.47,6.52,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd number change,7,428,1.64,9.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,rsd.sassa.gov.za status check balance,7,423,1.65,8.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa status check 370,7,385,1.82,9.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 check payment date,7,363,1.93,8.18,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd appeal application,7,354,1.98,10.3,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check for srd r370 payment dates october,7,343,2.04,9.62,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa registration for r350 status check,7,285,2.46,8.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to change srd phone number,7,279,2.51,8.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payments for november 2026,7,257,2.72,6.25,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,apply for child grant online 2026,7,253,2.77,7.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd dates,7,237,2.95,6.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 payment dates for september 2026,7,210,3.33,7.52,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa declined,7,201,3.48,7.02,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check srd status online,7,183,3.83,8.14,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa appeal portal,7,164,4.27,8.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa srd status check,7,155,4.52,8.26,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,mystatus.co.za,7,154,4.55,9.14,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa reapplication for r370 apply online,7,151,4.64,3.54,Last 3 months (ending 2026-11-26),page_one_1_10
+query,november sassa payment dates 370,7,146,4.79,6.74,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srdstatus,7,139,5.04,8.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd appeal online,7,138,5.07,9.52,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check using id number and cellphone number,7,126,5.56,9.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant,7,122,5.74,12.3,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd@sassa.gov.za,7,88,7.95,10.02,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa registration,7,81,8.64,14.58,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd.sassa.gov,7,50,14,15.84,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,*120*69277#,7,48,14.58,5.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check payment approval 2026,7,47,14.89,9.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa.gov.co.za,7,28,25,16.39,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd.sassa.gov.co.za,7,20,35,9.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa dates for september 2026,6,3404,0.18,9.36,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 status,6,1787,0.34,8.3,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check 370,6,1098,0.55,9.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how much is child support grant 2026,6,1006,0.6,5.67,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status appeal,6,1004,0.6,9.59,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,umoya sassa status check,6,946,0.63,9.13,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to appeal declined srd grant,6,901,0.67,9.78,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.srd status check,6,895,0.67,8.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 370 check status,6,845,0.71,9.07,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates 370,6,789,0.76,9.36,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd-sassa-gov-za,6,614,0.98,8.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r370 status check 2026,6,554,1.08,8.68,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd grant payment dates,6,553,1.08,9.71,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r370 payment dates,6,528,1.14,9.02,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment for november 2026,6,512,1.17,7.02,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment dates for august 2026,6,502,1.2,9.3,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check 370 payment dates,6,491,1.22,8.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd november payment dates,6,484,1.24,7.93,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,october 370 sassa payment dates,6,397,1.51,8.13,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,change sassa phone number,6,390,1.54,9.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check r370,6,385,1.56,9.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r370,6,365,1.64,9.16,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd dates,6,348,1.72,7.55,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd change phone number,6,329,1.82,9.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 appeal,6,310,1.94,9.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd reapplication 2026,6,307,1.95,6.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,status check r370,6,294,2.04,8.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa appeal check,6,294,2.04,8.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd statuscheck,6,294,2.04,9.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,ssaa 350 status check,6,291,2.06,8.23,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check r370 payment date,6,276,2.17,8.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,e kyc sassa status check,6,267,2.25,9.73,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,request identity verification for sassa r350 status check,6,261,2.3,10.82,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa check stutas,6,259,2.32,8.07,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa stutas,6,251,2.39,8.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.srd status,6,237,2.53,8.49,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for october 2026 under review,6,233,2.58,8.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za banking details update,6,219,2.74,10.24,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,moya app sassa 350 status check online,6,217,2.76,7.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sdr status,6,217,2.76,8.35,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,https://srd.sassa.gov.za/appeals/appeal,6,213,2.82,7.39,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd grant payment dates,6,194,3.09,8.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd for november 2026,6,167,3.59,6.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check my srd status,6,163,3.68,9.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for august 2026 370,6,153,3.92,9.31,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sasa,6,150,4,6.87,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to apply for 370 sassa grant 2026,6,148,4.05,5.78,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,grant under review meaning,6,114,5.26,3.71,Last 3 months (ending 2026-11-26),page_one_1_10
+query,srd.sassa.gov.za change phone number,6,96,6.25,9.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa fourth payment day,6,89,6.74,6.08,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa change phone number online banking,6,83,7.23,11.11,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa r370 check online,6,75,8,13.47,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa change phone number 370,6,67,8.96,10.54,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd status checksrd.sassa.gov.za,6,63,9.52,8.87,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app,6,48,12.5,5.02,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,approved,6,36,16.67,2.72,Last 3 months (ending 2026-11-26),page_one_1_10
+query,sassa review,6,29,20.69,2.93,Last 3 months (ending 2026-11-26),page_one_1_10
+query,sassa september 2026 grant dates,5,7348,0.07,9.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payments for november 2026,5,1703,0.29,8.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,dates for 370 this month,5,968,0.52,7.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sre status check,5,890,0.56,8.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check 370 sassa status,5,679,0.74,9.43,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,r370 payment dates,5,607,0.82,8.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 status,5,574,0.87,9.18,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 grant dates,5,482,1.04,7.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd dates for november,5,469,1.07,7.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check 370,5,469,1.07,9.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check srd,5,466,1.07,8.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app sassa 350 status check online application,5,358,1.4,8.62,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 payment dates for november 2026,5,339,1.47,6.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check 350 sassa status online,5,330,1.52,9.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa appeal,5,323,1.55,7.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sasa.gov.za r350 status check,5,305,1.64,7.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 november dates,5,283,1.77,7.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa website,5,277,1.81,8.16,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check sassa srd status,5,257,1.95,9.53,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check r350 sassa,5,253,1.98,8.4,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa gov za status check,5,248,2.02,7.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,grant,5,246,2.03,3.37,Last 3 months (ending 2026-11-26),page_one_1_10
+query,srd 370 status,5,240,2.08,9.19,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd payment dates for august 2026,5,229,2.18,8.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd. status check,5,226,2.21,9.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 370 november payment date,5,217,2.3,8.49,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,r370 srd status check,5,215,2.33,9.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd.gov.za status,5,205,2.44,8.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srs status check,5,204,2.45,9.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 for november 2026,5,202,2.48,6.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,lost sim card for srd,5,196,2.55,7.66,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 370 payment dates for october 2026,5,187,2.67,6.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za banking details tymebank,5,183,2.73,8.79,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check.,5,179,2.79,10.36,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd sassa gov za application id,5,178,2.81,10.3,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,grant za srd status check,5,175,2.86,8.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za appeal for r350,5,174,2.87,10.7,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,appeal,5,171,2.92,7.62,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.status,5,163,3.07,8.73,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,apply for 370 sassa grant,5,161,3.11,9.55,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check if you are under review at sassa,5,148,3.38,9.43,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,august sassa payment dates,5,144,3.47,9.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za appeal status,5,140,3.57,7.4,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa appeal for r370 declined,5,134,3.73,10.84,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa 370 application forms,5,126,3.97,9.32,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check date,5,116,4.31,9.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd lost sim card,5,115,4.35,7.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za login,5,101,4.95,8.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa update number,5,100,5,8.35,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to change number on sassa,5,100,5,8.81,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant lapsed,5,98,5.1,7.71,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.gov.za r350 status check online,5,97,5.15,9.25,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd check online,5,82,6.1,10.44,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check for r350 payment date for october,5,80,6.25,10.54,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd.sassa.gov.za status check online application status check my,5,78,6.41,8.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov.za,5,69,7.25,9.75,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,portal at srd.sassa.gov.za,5,58,8.62,8.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 payments,5,50,10,9.28,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.gov.za,5,45,11.11,13.33,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa money transfer,5,43,11.63,6.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa stutas,5,41,12.2,8.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for 2026 r350,5,41,12.2,14.37,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd status check for august 2026,5,31,16.13,10.06,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa grant card switch deadline,5,29,17.24,3.9,Last 3 months (ending 2026-11-26),page_one_1_10
+query,sassa old age grant online application,5,29,17.24,7.24,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa,5,28,17.86,3.5,Last 3 months (ending 2026-11-26),page_one_1_10
+query,sc19 change number,5,16,31.25,25,Last 3 months (ending 2026-11-26),other
+query,how do you know if your sassa grant is under review,5,14,35.71,2.29,Last 3 months (ending 2026-11-26),page_one_1_10
+query,grant dates for september 2026,4,5311,0.08,10.06,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa payment for november 2026,4,1582,0.25,9.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa paydates,4,1562,0.26,9.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa dates november 2026,4,1429,0.28,7.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when is the 370 grant payment for this month,4,948,0.42,8.68,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa november 2026 grant dates,4,849,0.47,7.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 status,4,845,0.47,8.68,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant dates november 2026,4,756,0.53,8.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 370 payment date,4,674,0.59,8.19,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r370 check,4,569,0.7,9.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when does sassa pay out this month,4,523,0.76,9.06,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd pay dates for october 2026,4,475,0.84,6.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd. sassa. gov. za,4,473,0.85,8.32,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,payment date for 370,4,436,0.92,8.07,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 october payment date,4,432,0.93,7.78,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check sassa status online,4,432,0.93,9.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd status check appeal,4,427,0.94,7.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sdr 370 status check,4,421,0.95,7.79,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa review documents required,4,421,0.95,9.35,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 pay dates,4,409,0.98,7.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 350 status check,4,399,1,9.49,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd status check 19,4,382,1.05,9.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa dates,4,358,1.12,3.47,Last 3 months (ending 2026-11-26),page_one_1_10
+query,srd check status online,4,347,1.15,8.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check 370 payment date online,4,341,1.17,8.81,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd grant payment dates for november 2026,4,340,1.18,7.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 350 payment date,4,327,1.22,8.01,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa check,4,321,1.25,9.45,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd-sassa-gov-za status check online,4,319,1.25,7.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd-sassa-gov-za status check,4,281,1.42,7.52,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa payment dates for october 2026,4,281,1.42,9.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa review documents required for child grant,4,281,1.42,10.23,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,370 dates for december 2026,4,278,1.44,5.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350.status check,4,275,1.45,9.07,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r370 payment dates for 2026,4,274,1.46,8.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd appeal status check online,4,274,1.46,8.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for 370,4,274,1.46,9.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd stutas check,4,265,1.51,10.44,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa mobile number update,4,252,1.59,9.55,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 payment,4,251,1.59,9.16,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd grant status check,4,250,1.6,10.11,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa srd payment dates october 2026,4,236,1.69,8.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,rds sassa status check,4,233,1.72,9.27,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.status check,4,230,1.74,9.32,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,what time does sassa money reflect,4,229,1.75,6.21,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 370 check,4,225,1.78,8.61,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,september sassa payment dates,4,224,1.79,10.85,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check for r350 payment date may 2026,4,223,1.79,9.87,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd dates for august 2026,4,214,1.87,9.84,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 pay date for this month,4,209,1.91,7.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.co.za,4,200,2,7.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350 payment date for november 2026,4,195,2.05,9.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,change banking details sassa to capitec,4,195,2.05,10.71,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srdsassa,4,190,2.11,6.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check my sassa status,4,189,2.12,8.81,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when do sassa pay out this month,4,189,2.12,8.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sdr.sassa.gov.za status,4,186,2.15,7.79,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa sta,4,186,2.15,8.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa check 370 pay date,4,181,2.21,8.73,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350 payment dates for june,4,180,2.22,10.37,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,apply for srd r370 2026,4,176,2.27,7.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd r370 payment dates,4,176,2.27,9.11,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment date 370,4,169,2.37,9.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd .sassa.gov.za status check,4,168,2.38,7.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassasrd status check,4,167,2.4,8.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www. sassa srd status check,4,161,2.48,8.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,declined sassa appeal,4,158,2.53,8.62,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa banking details link capitec bank,4,158,2.53,9.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srdstatus check,4,156,2.56,9.62,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check r350 payment dates for november 2026,4,156,2.56,9.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check declined,4,155,2.58,8.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant status,4,147,2.72,9.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd grant status check online,4,143,2.8,9.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 sassa grant,4,139,2.88,9.38,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.gov,4,138,2.9,6.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 payment date october 2026,4,138,2.9,7.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa number update,4,137,2.92,9.16,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.srd.status check,4,135,2.96,8.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd sassa status check,4,126,3.17,9.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa change numbers,4,122,3.28,9.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa mobile number change,4,122,3.28,10.01,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa srd apply online application,4,120,3.33,9.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sass 370,4,112,3.57,8.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r370 october payment schedule,4,107,3.74,6.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd change banking details,4,107,3.74,11.84,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check for srd r370 change number,4,105,3.81,9.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app login registration status check,4,101,3.96,8.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa documents,4,100,4,8.79,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,payments dates for 370,4,97,4.12,7.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.gov.za change number,4,95,4.21,9.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350srd status check,4,94,4.26,8.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,saas application status check,4,94,4.26,9.67,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,https//srd.sassa.gov.za,4,93,4.3,13.83,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,moya app sassa 350 status check balance check online login,4,91,4.4,8.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa check status 370 online,4,91,4.4,9.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check using id number south africa,4,90,4.44,11.83,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,moya app sassa 350 status check online payment dates,4,89,4.49,8.61,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check status sassa,4,88,4.55,9.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 sassa status check appeal,4,86,4.65,10.73,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd.status check online,4,82,4.88,9.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sdr sassa,4,78,5.13,7.19,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd check online,4,76,5.26,10.05,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd application for the first time,4,72,5.56,6.06,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya sassa,4,72,5.56,7.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd change number,4,70,5.71,9.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check november,4,69,5.8,7.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd number update,4,69,5.8,12.19,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa verification status check,4,68,5.88,8.81,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to change banking details for sassa,4,67,5.97,2.46,Last 3 months (ending 2026-11-26),page_one_1_10
+query,sassa help,4,65,6.15,7.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check r350 payment dates for november,4,64,6.25,10.73,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,apply for srd r350,4,60,6.67,9.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment details,4,59,6.78,8.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd sassa.gov.za,4,58,6.9,8.6,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,https://srd.sassa.gov.za/,4,58,6.9,9.78,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srdsassa.gov.za,4,57,7.02,11.65,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd change cellphone number online without application id,4,56,7.14,8.02,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 check date,4,51,7.84,7.67,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,https://srd.sassa.gov.za/appeals/,4,44,9.09,6.43,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www sassa gov za banking details,4,43,9.3,12.63,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa check.status,4,38,10.53,8.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,social relief of distress,4,37,10.81,3.73,Last 3 months (ending 2026-11-26),page_one_1_10
+query,370 date for september,4,37,10.81,8.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd number update,4,37,10.81,10.43,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,www sassa gov za appeal,4,35,11.43,7.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa.gov.za status change number,4,34,11.76,9.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,apply for srd appeal,4,32,12.5,11.47,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,how to apply for r350 grant,4,29,13.79,9.45,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa change phone number online,4,23,17.39,9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa.com,4,23,17.39,14.74,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,how to update my number on sassa,4,21,19.05,9.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,online sassa application,4,17,23.53,12.76,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa srd grant august dates 2026,4,11,36.36,10.27,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa grant dates for september 2026,3,3419,0.09,8.31,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant payout september 2026,3,2403,0.12,10.31,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa grant schedule september 2026,3,1762,0.17,9.48,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd grant august dates,3,1715,0.17,7.11,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd dates for october 2026,3,739,0.41,8.62,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment date november 2026,3,716,0.42,8.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check 370 sassa status online,3,699,0.43,9.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates september 2026,3,667,0.45,9.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 dates,3,647,0.46,8.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa date november 2026,3,600,0.5,8.49,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 payment date,3,533,0.56,8.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd350 status check,3,532,0.56,8.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 check status,3,527,0.57,9.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment date for november 2026,3,508,0.59,8.26,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa pay dates,3,505,0.59,8.1,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa application for r350 status check,3,490,0.61,9.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,rsd 370 status check,3,470,0.64,8.18,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment date for october 2026,3,455,0.66,9.47,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd status check dates 370 payment date 2026,3,434,0.69,8.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,dates for 370,3,418,0.72,7.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa year end payment schedule,3,417,0.72,9.6,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 payment date for september 2026,3,411,0.73,9.06,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd370 status check,3,405,0.74,8.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 grant status check,3,403,0.74,8.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 payment dates,3,383,0.78,8.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.gov.za status check,3,373,0.8,8.43,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant november 2026,3,369,0.81,8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r350 appeal,3,368,0.82,8.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check my srd status,3,339,0.88,9.26,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa banking details link,3,323,0.93,12.03,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd sassa application,3,322,0.93,9.73,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa check online,3,314,0.96,10.36,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,when is sassa payment for october 2026,3,313,0.96,5.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how much is sassa child grant,3,306,0.98,5.48,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 sassa check,3,306,0.98,8.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 grant,3,294,1.02,8.24,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how long does sassa appeal take,3,278,1.08,9.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment dates november 2026,3,268,1.12,7.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 application for 2026,3,268,1.12,9.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 payment dates for august 2026,3,267,1.12,7.55,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.status,3,265,1.13,8.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa check status 370,3,260,1.15,9.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd payment dates november 2026,3,259,1.16,7.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant r370,3,259,1.16,8.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,grant date for september 2026,3,258,1.16,9.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa application status,3,255,1.18,10.41,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd sassa status check 370 status check,3,248,1.21,9.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check 350 sassa status online,3,248,1.21,9.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 350 srd status check,3,244,1.23,8.73,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,grantza,3,240,1.25,7.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,my sassa status check,3,238,1.26,10.02,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa status check - srd/r370 2026,3,235,1.28,8.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 status,3,229,1.31,10.47,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,370 payment for october 2026,3,228,1.32,6.79,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,november srd sassa payment dates,3,224,1.34,7.39,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status chec,3,211,1.42,9.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd dates for november,3,209,1.44,8.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd dates for october,3,205,1.46,9.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check payment date for 370,3,203,1.48,9.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 application online login,3,203,1.48,10.15,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd paydates,3,200,1.5,9.16,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 status check online,3,200,1.5,10.29,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,350 appeals status check,3,200,1.5,10.53,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd status check grant za,3,197,1.52,8.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srdsassa.gov.za status check,3,191,1.57,7.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa srd,3,191,1.57,8.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za banking details update status,3,187,1.6,9.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r370 status check online,3,186,1.61,8.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd online application,3,180,1.67,9.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment dates for september 2026,3,176,1.7,8.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r370 status check online,3,175,1.71,9.61,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd online status check,3,168,1.79,9.67,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payday november 2026,3,164,1.83,7.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa payment dates,3,162,1.85,9.11,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,moya app sassa 350 payment dates,3,157,1.91,5.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za/sc19/status check,3,157,1.91,9.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check for november,3,156,1.92,8.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa stutus,3,156,1.92,8.93,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to apply for srd grant,3,154,1.95,5.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd october payment dates,3,151,1.99,9.32,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check sassa status 370 online,3,151,1.99,9.78,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd payment dates for october,3,149,2.01,9.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,select post office sassa payment,3,146,2.05,8.13,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd 370 payment date for november 2026,3,141,2.13,8.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status srd,3,140,2.14,8.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check 350,3,139,2.16,9.56,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa phone number change,3,137,2.19,9.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,payday for 370,3,133,2.26,7.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to change number on sassa r350,3,133,2.26,9.97,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check september 2026,3,132,2.27,7.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check r370 payment dates,3,132,2.27,8.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 pay day,3,129,2.33,8.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check october,3,129,2.33,9.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa website status check,3,127,2.36,8.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for november 2026 old age,3,126,2.38,9.38,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,https www sassa status co za,3,126,2.38,10.48,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa srd grant status,3,118,2.54,8.37,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa banking details link tymebank,3,118,2.54,9.1,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to apply for child grant online in 2026,3,116,2.59,6.43,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,ww.sassa.gov.za r350 status check,3,115,2.61,9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za check status,3,114,2.63,8.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,i want to check my 370,3,113,2.65,9.28,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when is the pay date for 370,3,112,2.68,5.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd application online 2026,3,112,2.68,7.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa sdr,3,109,2.75,7.82,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za apply online,3,107,2.8,9.06,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,declined,3,105,2.86,4.54,Last 3 months (ending 2026-11-26),page_one_1_10
+query,srd.saasa.gov.za status,3,98,3.06,7.48,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd online check,3,98,3.06,9.39,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r370 check status,3,98,3.06,9.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,change srd phone number without old number,3,97,3.09,7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check november 2026,3,97,3.09,8.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check r350 grant,3,96,3.12,8.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sasa srd status check,3,96,3.12,8.99,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd grant application,3,95,3.16,9.02,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,i lost my number for sassa r350,3,92,3.26,8.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa update cellphone number,3,92,3.26,9.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd check date of payment,3,89,3.37,8.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 paydates,3,88,3.41,5.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment dates for september 2026 370,3,87,3.45,8.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,https://srd.sassa.gov.za,3,85,3.53,13.12,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,how to update banking details on sassa,3,84,3.57,6.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,apply 370 online application 2026,3,80,3.75,7.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment date,3,80,3.75,8.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd payment date for november 2026,3,79,3.8,8.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa child grant online application 2026,3,77,3.9,6.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350 payment dates for september,3,77,3.9,11.79,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,moya app srd status check,3,75,4,5.07,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd grant check,3,75,4,9.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa online application for srd change number,3,73,4.11,10.16,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,services sassa gov za login online application,3,71,4.23,4.28,Last 3 months (ending 2026-11-26),page_one_1_10
+query,check srd r370,3,71,4.23,9.28,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check r350 status,3,70,4.29,9.21,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check sassa,3,70,4.29,9.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa cash send,3,69,4.35,6.52,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd satus check,3,69,4.35,9.99,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how do i appeal a declined sassa,3,68,4.41,8.43,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how long does it take for sassa appeal to approve,3,68,4.41,8.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant check status,3,68,4.41,9.99,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za banking details update without phone number,3,68,4.41,11.78,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,350 srd,3,67,4.48,10.97,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa payment dates for october 2026 november,3,66,4.55,7.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassasrd.gov.za check status,3,66,4.55,8.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srdsassa.gov.za status check balance check,3,61,4.92,8.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd 350 check,3,61,4.92,9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status october 2026,3,61,4.92,9.25,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa srd portal application,3,60,5,6.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,child support grant status check,3,60,5,12.63,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa srd reapplication,3,59,5.08,6.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa change payment method,3,59,5.08,9.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa,3,58,5.17,7.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,https://srd.sassa.gov.za/said,3,58,5.17,12.55,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa r370 reapplication,3,57,5.26,6.56,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,r370 srd,3,56,5.36,8.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa appeal for r350 declined,3,56,5.36,10.48,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,when are 370 payment for october 2026,3,54,5.56,4.85,Last 3 months (ending 2026-11-26),page_one_1_10
+query,srd appeal status check 2026,3,54,5.56,9.72,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to apply for r370,3,52,5.77,7.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd portal online application,3,52,5.77,8.27,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350 payment date for november,3,51,5.88,11.35,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,www srd sassa gov za status check,3,50,6,7.58,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,url https://srd.sassa.gov.za/sc19/status,3,50,6,10.5,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,apply for child grant online,3,50,6,13.4,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,apply for srd r350 2026 online,3,49,6.12,6.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa lapsed other reasons,3,49,6.12,9.43,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa status,3,49,6.12,9.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status change number online,3,48,6.25,9.81,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd ststus check,3,47,6.38,9.87,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd staus,3,46,6.52,8.57,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r350 payment date november,3,46,6.52,9.96,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd.sassa.gov.za change number,3,46,6.52,10.3,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa srd .gov.za,3,44,6.82,17.23,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd sassa status check r350 grant,3,42,7.14,9.26,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa child grant online application login,3,42,7.14,11,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa whatsapp verification self service,3,41,7.32,4.41,Last 3 months (ending 2026-11-26),page_one_1_10
+query,sassa r370 check payment date,3,40,7.5,7.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for srd r370 august 2026,3,40,7.5,9.53,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd change number lost sim card,3,38,7.89,6.79,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.srd@ sassa.gov.za status check online application,3,38,7.89,8.42,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,rsd sassa gov.za,3,38,7.89,14.21,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd october 2026 payment,3,37,8.11,8.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa change banking details for r350 to capitec,3,36,8.33,11.19,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,r370 payment dates for october 2026,3,35,8.57,8.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,change sassa number,3,35,8.57,9.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,https //srd.sassa.gov.za /status,3,35,8.57,10.09,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd sassa gov za appeal form,3,35,8.57,12.34,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa.gov za,3,34,8.82,10.03,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa.gov,3,34,8.82,11.44,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa change phone number with otp,3,32,9.38,10.53,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa r370 change number,3,31,9.68,12.52,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd phone number update,3,30,10,8.6,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,grantza status check,3,30,10,9.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa .gov.za status check,3,29,10.34,6.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa change phone number for r350,3,29,10.34,8.14,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.srd.gov.za change number,3,29,10.34,9.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za login,3,29,10.34,9.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status change cellphone number,3,27,11.11,8.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check payday 370 payment date,3,27,11.11,9.07,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,why is my srd appeal still pending,3,26,11.54,4.08,Last 3 months (ending 2026-11-26),page_one_1_10
+query,sassa identity verification sms for r350,3,26,11.54,9.46,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd sassa gov za banking details number,3,26,11.54,10.5,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd.sassa.gov.za pay date,3,25,12,8.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.gov.za application form,3,23,13.04,6.74,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srg.sassa.gov.za status check,3,23,13.04,7.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,www.sassa.srd.com,3,22,13.64,7.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd.sassa.gov.za/appeals/appeal,3,22,13.64,7.59,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350 check status october,3,22,13.64,7.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd cash send,3,20,15,7.75,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for srd r370 photos app,3,20,15,9.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd change number without old number,3,19,15.79,8.26,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd status check forgot phone number,3,18,16.67,6.39,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa register online,3,18,16.67,7.28,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 sassa payment,3,18,16.67,10.17,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,grantza change number,3,18,16.67,10.28,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,www sassa gov za child grant online application,3,18,16.67,13.33,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa.srd.check,3,17,17.65,8.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,appeal for 370 sassa grant,3,17,17.65,13.41,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,apply for child grant online login,3,16,18.75,15.12,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa cash send sms for r350,3,15,20,9.6,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa.co.za,3,15,20,11.87,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,www sassa gov za child grant online application form,3,14,21.43,19.36,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,how to apply for srd grant for the first time,3,12,25,3.5,Last 3 months (ending 2026-11-26),page_one_1_10
+query,i forgot my sassa phone number,3,12,25,4.75,Last 3 months (ending 2026-11-26),page_one_1_10
+query,how to change srd number without old number,3,12,25,8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa 370 update,3,11,27.27,10.27,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa ard,3,10,30,7.3,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,status check 2026,3,10,30,9.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,rsd350 check status,3,10,30,12.9,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,payday for srd,3,9,33.33,10.78,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd.sassa.gov.za banking details,3,9,33.33,14.89,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,www.srd sassa.com,3,8,37.5,15,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd sassa gov.com,3,6,50,12.33,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd.co.za,3,6,50,13.17,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa update mobile number,3,4,75,10.25,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,south africa child support grant 2026,2,5221,0.04,9.4,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa dates for december 2026,2,4339,0.05,7.38,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant dates for december 2026,2,3336,0.06,5.56,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,september 2026 sassa older person grants,2,2271,0.09,11.52,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa date for december 2026,2,871,0.23,6.45,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa pay dates for september 2026,2,749,0.27,9.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant payment dates for november 2026,2,651,0.31,7.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how much is child support grant,2,650,0.31,8.4,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa for november 2026,2,633,0.32,8.41,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa pay dates november 2026,2,593,0.34,8.11,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status 2026,2,585,0.34,9.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check 350,2,576,0.35,8.67,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa grant review problems,2,562,0.36,12.18,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa srd r370 status check,2,551,0.36,8.93,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa pay date for november 2026,2,544,0.37,8.21,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd payment dates for december 2026,2,511,0.39,9.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa office near me,2,508,0.39,8.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when will sassa srd be paid this month,2,465,0.43,8.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,check 370 status,2,456,0.44,8.03,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,when will 370 be paid this month,2,448,0.45,7.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how much is sassa child grant this month,2,422,0.47,8.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,how to check my 370 sassa status,2,392,0.51,9.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd dates november 2026,2,386,0.52,7.06,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassasrd.gov.za application status check,2,384,0.52,8.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,is 370 still available in 2026,2,362,0.55,6.25,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 grant payment date,2,348,0.57,8.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd r350,2,339,0.59,10.17,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,srd status check online 2026,2,322,0.62,8.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,my sassa status,2,319,0.63,10.38,Last 3 months (ending 2026-11-26),striking_distance_5_20
+query,sassa october 2026 payment dates,2,318,0.63,8.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa r370 dates,2,317,0.63,8.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,370 payment dates for october 2026,2,309,0.65,7.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa%20status%20check,2,299,0.67,8.99,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa status check for r370 payment date,2,296,0.68,8.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,sassa payment 370 dates,2,285,0.7,8.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd date for october 2026,2,282,0.71,8.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,350 sassa status,2,269,0.74,9.73,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+query,srd portal status check,2,266,0.75,9.18,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status-check,91763,6242625,1.47,9.47,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/payment-calendar,5886,923229,0.64,8.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/,5089,391870,1.3,8.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/guides/apply-sassa-grants,3604,132983,2.71,8.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/appeals/itsaa,3158,125226,2.52,7.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/lost-phone-number,2980,86366,3.45,8.92,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/grants/srd-r370-grant,2035,106591,1.91,8.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/guides/sassa-payment-methods,704,34399,2.05,6.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/appeal-guide,645,72744,0.89,9.06,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/status/appeal-pending,570,40459,1.41,8.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/guides/fourth-payment-day-guide,371,10110,3.67,6.12,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/bank-details-pending-fix,339,19633,1.73,8.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/guides/moya-app-sassa,277,14503,1.91,7.05,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/guides/biometric-fix-guide,273,7937,3.44,5.3,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/grants/child-support-grant,198,25949,0.76,7.22,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/status/declined,165,12788,1.29,7.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/guides/guide-reinstate-grant,145,5505,2.63,7.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/document-checklist,108,10394,1.04,7.16,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/updates/update-2026-036,97,41325,0.23,10.07,Last 3 months (ending 2026-11-26),striking_distance_5_20;high_impr_low_ctr
+page,https://www.sassahelphub.co.za/guides/missing-grant-payment-guide,88,3370,2.61,6.24,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/common-problems,65,4747,1.37,8.71,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/postbank-black-card-guide,34,2737,1.24,8.14,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/grant-amounts-history,29,5158,0.56,8.29,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/faq,28,1701,1.65,7.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/life-certification,18,1077,1.67,9.38,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-038,14,683,2.05,6.58,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/dates/december-2026,12,1340,0.9,7.86,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides,12,618,1.94,9.58,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/northern-cape,11,476,2.31,6.95,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/western-cape,9,1302,0.69,8.76,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/mpumalanga,9,790,1.14,8.71,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates,9,377,2.39,7.83,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices,8,1926,0.42,10.65,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/contact,7,370,1.89,4.35,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/eastern-cape/east-london,5,412,1.21,8.69,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/grants,5,319,1.57,10.87,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/sassa-offices/free-state/bloemfontein,5,158,3.16,7.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://sassahelphub.co.za/,5,79,6.33,1.16,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/north-west,4,497,0.8,9.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/disclaimer,4,309,1.29,6.17,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/decline-reason/government-payroll,4,124,3.23,5.24,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/banking,4,112,3.57,12.91,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/tools/means-test-calculator,4,112,3.57,14.21,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/guides/guide-001,4,102,3.92,9.56,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/mpumalanga/mbombela,4,65,6.15,6.89,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/appeal-timeline,3,839,0.36,6.63,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/limpopo/polokwane,3,533,0.56,8.44,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/tools/appeal-deadline,3,49,6.12,7.31,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/western-cape/cape-town,2,689,0.29,9.88,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/referred,2,570,0.35,7.54,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/glossary,2,175,1.14,9.66,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/eastern-cape,2,170,1.18,8.23,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/stokvel-e-wallet,2,165,1.21,6.71,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-010,2,125,1.6,9.07,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/grants/foster-child-grant,2,91,2.2,13.86,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/scam-alert,2,84,2.38,18.07,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/grants/war-veterans-grant,2,81,2.47,8.65,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/sassa-online-security,2,55,3.64,8.2,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/self-exclusion,2,50,4,6.34,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/decline-reason/nsfas-registered,2,50,4,7.16,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/application-not-found,2,9,22.22,4.78,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/gauteng/johannesburg,1,383,0.26,9.27,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/gauteng,1,353,0.28,9.58,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/grants/care-dependency-grant,1,312,0.32,13.98,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/appeals/appeal-timeline,1,308,0.32,7.51,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/gauteng/pretoria,1,297,0.34,9.8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/northern-cape/kimberley,1,195,0.51,7.66,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/grant-comparison-overview,1,193,0.52,6.74,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/approved,1,126,0.79,7.21,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-004,1,124,0.81,6.98,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/decline-reason/existing-sassa-grant,1,110,0.91,8.08,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/lost-sassa-card-or-id,1,67,1.49,6.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/about,1,53,1.89,1.81,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-005,1,40,2.5,10.03,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/tools/scam-message-checker,1,38,2.63,14.32,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/province/north-west,1,33,3.03,8.7,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/application-invalid,1,22,4.55,8,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/tools/payment-troubleshooter,1,19,5.26,3.95,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/editorial-policy,1,10,10,5.4,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-006,1,10,10,8.9,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://sassahelphub.co.za/status-check,1,5,20,1,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://sassahelphub.co.za/grants/srd-r370-grant,1,1,100,1,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/decline-reason/income-source-detected,0,342,0,8.04,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/postbank-black-card,0,293,0,9.77,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/decline-reason/uif-registered,0,149,0,7.78,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/free-state,0,105,0,7.55,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/sassa-grant-renewal,0,78,0,6.58,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/decline-reason/age-outside-range,0,67,0,7.63,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-031,0,64,0,10.38,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/grants/old-age-pension,0,58,0,11.53,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/sassa-offices/gauteng/soweto,0,47,0,8.94,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/reapplication-required,0,47,0,12.47,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/authors,0,42,0,3.71,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-offices/kwazulu-natal,0,42,0,10.76,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/decline-reason/deceased-dha-record,0,41,0,6.15,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/sassa-retail-collection-points,0,38,0,5.71,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-payment-method-changes,0,25,0,2.8,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-034,0,22,0,6.91,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status,0,22,0,22.36,Last 3 months (ending 2026-11-26),other
+page,https://www.sassahelphub.co.za/status/no-status,0,20,0,5.85,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/bank-details-pending,0,18,0,7.33,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-003,0,14,0,7.93,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/resources,0,14,0,8.64,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/guide-report-fraud,0,13,0,9.38,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,http://sassahelphub.co.za/,0,12,0,1.58,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/decline-reason/self-correction-required,0,12,0,3.92,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/tools/status-explorer,0,12,0,13.58,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://sassahelphub.co.za/faq/,0,11,0,1,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://sassahelphub.co.za/payment-calendar,0,11,0,1.18,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/guides/bulk-means-test,0,11,0,5.09,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/source-limit-exceeded,0,11,0,5.36,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/alternative-income-detected,0,11,0,12.09,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/updates/update-2026-sassa-grant-controls,0,11,0,33.91,Last 3 months (ending 2026-11-26),other
+page,https://www.sassahelphub.co.za/sources-policy,0,4,0,6.25,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/status/application-complete,0,4,0,6.25,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/guides/guide-means-test,0,4,0,10.25,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/updates/update-2026-017,0,4,0,10.5,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/status/pending,0,4,0,11.25,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/grants/child-support,0,3,0,1,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/status/nsfas-registered,0,3,0,3,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/dates/november-2026,0,3,0,9.67,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-038#banking-details-must-be-in-your-own-name,0,3,0,10.67,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/updates/update-2026-038#check-your-own-pay-day-before-you-do-anything-else,0,3,0,10.67,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/updates/update-2026-038#if-your-payment-has-not-arrived,0,3,0,10.67,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/updates/update-2026-038#the-srd-grant-has-been-extended-to-31-march-2027,0,3,0,10.67,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://www.sassahelphub.co.za/updates/update-2026-038#why-the-srd-has-two-payment-dates,0,3,0,10.67,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,http://www.sassahelphub.co.za/,0,2,0,2,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-007,0,2,0,2,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-020,0,2,0,8.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-019,0,2,0,9.5,Last 3 months (ending 2026-11-26),striking_distance_5_20;page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-012,0,2,0,11.5,Last 3 months (ending 2026-11-26),striking_distance_5_20
+page,https://sassahelphub.co.za/grants/child-support-grant,0,1,0,1,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://sassahelphub.co.za/payment-date/,0,1,0,1,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/faq/,0,1,0,1,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-026,0,1,0,1,Last 3 months (ending 2026-11-26),page_one_1_10
+page,https://www.sassahelphub.co.za/updates/update-2026-027,0,1,0,1,Last 3 months (ending 2026-11-26),page_one_1_10

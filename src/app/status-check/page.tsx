@@ -337,6 +337,10 @@ export default function StatusCheckPage() {
             { href: "/status/pending", title: "Still Pending", desc: "How long verification takes and when to follow up." },
             { href: "/status/declined", title: "Declined", desc: "Read your decline reason and how to appeal." },
             { href: "/guides/bank-details-pending-fix", title: "Bank details problem", desc: "Fix 'Bank Details Pending' and get paid." },
+            { href: "/banking/change-banking-details", title: "Change banking details", desc: "Update your bank account or Cash Send on srd.sassa.gov.za." },
+            { href: "/guides/srd-monthly-reconfirmation", title: "Monthly reconfirmation", desc: "When to reconfirm your SRD details vs. appeal." },
+            { href: "/guides/sassa-back-pay-guide", title: "Unpaid months & back pay", desc: "How SASSA pays approved appeals and delayed months." },
+            { href: "/status/cancelled", title: "Cancelled application", desc: "Why an SRD grant was cancelled and how to reinstate it." },
           ].map((item) => (
             <NextLink key={item.href} href={item.href} className="group block p-5 bg-white dark:bg-gray-900/50 rounded-2xl border border-gray-100 dark:border-gray-800 hover:border-primary-gold/40 hover:shadow-lg transition-all">
               <p className="font-bold text-sm group-hover:text-primary-gold transition-colors leading-tight mb-1">{item.title}</p>

@@ -5175,5 +5175,51 @@
         "description": "When pay days fall"
       }
     ]
+  },
+  {
+    "id": "srd-monthly-reconfirmation",
+    "title": "SASSA SRD Monthly Reconfirmation: Do You Need to Reapply Every Month?",
+    "description": "Understand how SASSA SRD R370 monthly reconfirmation works, when you must confirm your details, and why approved applications still get checked every month.",
+    "category": "SRD R370 Grant",
+    "difficulty": "beginner",
+    "estimatedTime": "5 minutes",
+    "steps": [
+      {
+        "title": "Do You Need to Reapply Every Month?",
+        "content": "<p>No — once your SRD R370 application is in the system, SASSA automatically re-evaluates your eligibility each month against bank, NSFAS, UIF, and SARS records. However, you must <strong>reconfirm your application</strong> if SASSA prompts you to update your details or after a period of inactivity.</p>"
+      },
+      {
+        "title": "How to Check If Reconfirmation Is Required",
+        "content": "<p>Check your monthly status on our <a href=\"/status-check\">SASSA status check guide</a> or directly at <a href=\"https://srd.sassa.gov.za\">srd.sassa.gov.za</a>. If your status shows <em>Pending</em>, <em>Referred</em>, or <em>Self-Correction Required</em>, log in to confirm your personal and <a href=\"/banking/change-banking-details\">banking details</a>.</p>"
+      },
+      {
+        "title": "When to Reapply vs. Appeal",
+        "content": "<p>If your application was <strong>Declined</strong> for a specific month, do not submit a brand-new application — lodge an <a href=\"/appeals/itsaa\">ITSAA appeal within 30 to 90 days</a>. Only reapply if your previous application was <a href=\"/status/cancelled\">cancelled</a>.</p>"
+      }
+    ],
+    "lastVerified": "2026-11-26"
+  },
+  {
+    "id": "sassa-back-pay-guide",
+    "title": "SASSA SRD Back Pay: How Unpaid Months & Appeal Payouts Work",
+    "description": "Learn when SASSA pays SRD R370 back pay for approved appeals or delayed months, how to check unpaid months, and what to do if a payment is missing.",
+    "category": "Payments & Appeals",
+    "difficulty": "beginner",
+    "estimatedTime": "6 minutes",
+    "steps": [
+      {
+        "title": "When Does SASSA Pay Back Pay?",
+        "content": "<p>SASSA pays <strong>back pay</strong> when a previously declined or pending month is later approved — most commonly after a successful <a href=\"/appeals/itsaa\">ITSAA appeal</a> or after fixing <a href=\"/status/bank-details-pending\">Bank Details Pending</a>. Each approved month is paid separately or in a combined batch.</p>"
+      },
+      {
+        "title": "How to Check Your Unpaid Approved Months",
+        "content": "<p>Visit <a href=\"/status-check\">our status check guide</a> and inspect each month individually on <strong>srd.sassa.gov.za</strong>. If a month shows <em>Approved</em> with no Pay Day, SASSA has cleared your eligibility and is queuing your payment batch.</p>"
+      },
+      {
+        "title": "What to Do If Back Pay Is Still Missing",
+        "content": "<p>Confirm your bank account is active and in your own name via our <a href=\"/banking/change-banking-details\">banking details update guide</a>, and review our <a href=\"/guides/missing-grant-payment-guide\">missing grant payment guide</a> if more than 7 working days pass after your Pay Day.</p>"
+      }
+    ],
+    "lastVerified": "2026-11-26"
   }
 ]
