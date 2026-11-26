@@ -68,7 +68,7 @@
                      {
                          "type":  "info",
                          "title":  "Payment Amounts \u0026 Dates",
-                         "content":  "The Disability Grant amount is {{disability_grant_amount}} per month in 2026. Payments are made in the first week of each month. <strong>In October 2026, the Disability Grant was paid on Monday, 5 October</strong>, and the next Disability payment is <strong>Monday, 2 November 2026</strong> (the November cycle, brought forward ahead of the 4 November Local Government Elections public holiday) \u2014 both confirmed by SASSA. See the <a href=\"/dates/october-2026\">October 2026 schedule</a> and the <a href=\"/dates/november-2026\">November 2026 schedule</a>. If your grant is approved temporarily, you will need to reapply when it expires; a new medical assessment will be required to confirm that the disability persists."
+                         "content":  "The Disability Grant amount is {{disability_grant_amount}} per month in 2026. Payments are made in the first week of each month. <strong>In November 2026, the Disability Grant was paid on Monday, 2 November 2026</strong>, brought forward ahead of the 4 November Local Government Elections public holiday. The next payment is <strong>Thursday, 3 December 2026</strong> \u2014 both confirmed by SASSA. See the <a href=\"/dates/november-2026\">November 2026 schedule</a> and the <a href=\"/dates/december-2026\">December 2026 schedule</a>. If your grant is approved temporarily, you will need to reapply when it expires; a new medical assessment will be required to confirm that the disability persists."
                      },
                      {
                          "type":  "faq",

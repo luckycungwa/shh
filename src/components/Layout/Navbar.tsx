@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import {
   Navbar,
   NavbarBrand,
@@ -12,12 +11,8 @@ import {
   NavbarMenuToggle,
   NavbarMenu,
   NavbarMenuItem,
-  Dropdown,
-  DropdownMenu,
-  DropdownItem,
-  DropdownTrigger,
 } from "@nextui-org/react";
-import { FaHome, FaInfoCircle, FaNewspaper, FaQuestionCircle, FaShieldAlt, FaPhoneAlt, FaFileAlt, FaMapMarkerAlt, FaCalendarAlt, FaUserCheck, FaCheckCircle, FaCoins, FaWhatsapp, FaWrench, FaSearch, FaBookOpen, FaArrowRight, FaBalanceScale } from "react-icons/fa";import NextLink from "next/link";
+import { FaHome, FaInfoCircle, FaNewspaper, FaQuestionCircle, FaShieldAlt, FaPhoneAlt, FaFileAlt, FaMapMarkerAlt, FaCalendarAlt, FaUserCheck, FaCheckCircle, FaCoins, FaWhatsapp, FaWrench, FaSearch, FaBookOpen, FaArrowRight, FaBalanceScale, FaChevronDown } from "react-icons/fa";import NextLink from "next/link";
 import { usePathname } from "next/navigation";
 import ThemeToggle from "../ThemeToggle";
 import { getActiveTools } from "../../lib/tools/registry";
@@ -101,7 +96,18 @@ export default function NavbarComponent() {
         />
         <NavbarBrand>
           <NextLink href="/" className="flex items-center gap-2">
-            <Image src="/logo.png" alt="SASSA Help Hub Logo" width={32} height={32} className="rounded ring-2 ring-primary-gold/20" />
+            {/* Plain <img> on purpose: this is a 6.9KB file displayed at 32px,
+                so the image optimiser adds a round-trip and nothing else. It
+                also removes the optimiser from the critical path on every one
+                of the 261 pages. */}
+            <img
+              src="/favicon-192.png"
+              alt="SASSA Help Hub Logo"
+              width={32}
+              height={32}
+              decoding="async"
+              className="rounded ring-2 ring-primary-gold/20"
+            />
             {/* <p className="font-bold text-inherit hidden sm:block">
               <span className="text-primary-black dark:text-white">SASSA</span>
               <span className="text-primary-gold"> Help Hub</span>
@@ -142,47 +148,51 @@ export default function NavbarComponent() {
           </Link>
         </NavbarItem>
         <NavbarItem>
-          <Dropdown>
-            <DropdownTrigger>
-              <span
-                aria-current={isActive("/tools") ? "page" : undefined}
-                className={`px-3 py-1.5 rounded-lg transition-all duration-200 flex items-center gap-1 ${
-                  isActive("/tools")
-                    ? "bg-primary-gold/10 text-primary-gold font-bold"
-                    : "text-foreground hover:bg-gray-100 dark:hover:bg-white/5"
-                }`}
-              >
-                Tools
-              </span>
-            </DropdownTrigger>
-            <DropdownMenu items={toolMenuItems} className="w-64">
-              {(item) => {
+          {/* CSS-only dropdown. NextUI's <Dropdown> pulls in framer-motion and
+              the react-aria overlay stack, which every page then has to parse
+              and hydrate before the hero image can paint. Hover/focus-within
+              gives the same behaviour with no JavaScript at all. */}
+          <div className="relative group">
+            <NextLink
+              href="/tools"
+              aria-current={isActive("/tools") ? "page" : undefined}
+              aria-haspopup="true"
+              className={`px-3 py-1.5 rounded-lg transition-all duration-200 flex items-center gap-1 ${
+                isActive("/tools")
+                  ? "bg-primary-gold/10 text-primary-gold font-bold"
+                  : "text-foreground hover:bg-gray-100 dark:hover:bg-white/5"
+              }`}
+            >
+              Tools
+              <FaChevronDown className="text-[10px] opacity-60" aria-hidden="true" />
+            </NextLink>
+            <div
+              className="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 absolute left-0 top-full z-50 w-64 rounded-xl border border-primary-gold/15 bg-white p-2 shadow-lg dark:bg-primary-dark"
+              role="menu"
+              aria-label="Tools"
+            >
+              {toolMenuItems.map((item) => {
                 const Icon = TOOL_ICONS[item.icon] ?? FaWrench;
                 const isAllTools = item.key === ALL_TOOLS_KEY;
                 return (
-                  <DropdownItem
+                  <NextLink
                     key={item.key}
-                    className={isAllTools ? "font-bold" : undefined}
+                    href={item.path}
+                    role="menuitem"
+                    className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-sm hover:bg-gray-100 dark:hover:bg-white/5"
                   >
-                    <Link
-                      as={NextLink}
-                      href={item.path}
-                      className="flex items-center justify-between gap-2 text-sm"
-                      onClick={() => setIsMenuOpen(false)}
-                    >
-                      <span className="flex items-center gap-2">
-                        <Icon className="text-primary-gold" />
-                        <span className={isAllTools ? "text-primary-gold" : undefined}>{item.title}</span>
-                      </span>
-                      {!isAllTools && isActive(item.path) && (
-                        <FaArrowRight className="text-xs text-primary-gold" />
-                      )}
-                    </Link>
-                  </DropdownItem>
+                    <span className="flex items-center gap-2">
+                      <Icon className="text-primary-gold" aria-hidden="true" />
+                      <span className={isAllTools ? "text-primary-gold font-bold" : undefined}>{item.title}</span>
+                    </span>
+                    {!isAllTools && isActive(item.path) && (
+                      <FaArrowRight className="text-xs text-primary-gold" aria-hidden="true" />
+                    )}
+                  </NextLink>
                 );
-              }}
-            </DropdownMenu>
-          </Dropdown>
+              })}
+            </div>
+          </div>
         </NavbarItem>
         <NavbarItem>
           <Link as={NextLink} href="/resources" aria-current={isActive("/resources") ? "page" : undefined} className={`px-3 py-1.5 rounded-lg transition-all duration-200 ${isActive("/resources") ? "bg-primary-gold/10 text-primary-gold font-bold" : "text-foreground hover:bg-gray-100 dark:hover:bg-white/5"}`}>

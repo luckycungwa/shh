@@ -8,7 +8,7 @@ import { SITE_CONFIG, getCurrentYearString } from "../../lib/config";
 import { buildMetadata } from "../../lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: `SASSA Glossary: Complete Guide to Grant Terms & Definitions ${getCurrentYearString()}`,
+  title: `SASSA Glossary: Grant Terms Explained ${getCurrentYearString()}`,
   description: "Understand every SASSA term: SRD, means test, ITSAA, Pay Day, eKYC, USSD, and 50+ more terms explained in plain South African English.",
   path: "/glossary",
   ogType: "article",

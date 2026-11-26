@@ -38,11 +38,11 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   const params = await paramsPromise;
   const province = readProvinces().find((p) => p.slug === params.province);
   if (!province) return { title: "Province Not Found" };
-  const title = clampTitle(`SASSA Offices in ${province.name} — Contact Details & Locations`);
+  const title = clampTitle(`SASSA Offices in ${province.name} — Contact Details & Locations`, false);
   const description = clampDescription(`Find SASSA offices in ${province.name}. Addresses, phone numbers, contact details, grant collection points and office hours for all ${province.name} SASSA branches.`);
   const url = `https://www.sassahelphub.co.za/sassa-offices/${params.province}`;
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     robots: { index: true, follow: true },

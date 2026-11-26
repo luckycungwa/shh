@@ -2,27 +2,40 @@ import React from "react";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { LinkButton, Chip, Card, CardBody, Divider } from "@/components/ui/nextui";
-import { FaCalendarAlt, FaQuestionCircle, FaCheckCircle } from "react-icons/fa";
+import { FaQuestionCircle, FaCheckCircle } from "react-icons/fa";
 import NextLink from "next/link";
 import JsonLd from "../../components/JsonLd";
 import { buildMetadata } from "../../lib/seo";
 import { breadcrumbSchema, faqPageSchema, paymentScheduleSchema } from "../../lib/schema";
 import { SITE_CONFIG } from "../../lib/config";
-import { readForecast, srdDisplay, underReviewDisplay, type MonthSchedule } from "../../lib/payment-schedule";
+import { readForecast, srdDisplay, underReviewDisplay, getDisplayedMonth, type MonthSchedule } from "../../lib/payment-schedule";
 
 export const revalidate = 900;
 
-export const metadata: Metadata = buildMetadata({
-  title: "SASSA Payment Dates November 2026 | Full Grant Calendar",
-  description: "Check SASSA November 2026 payment dates for Older Persons, Disability, Children's and SRD R370 grants. See the full 2026/2027 calendar, fourth payment day guidance and what to do if your money is late.",
-  path: "/payment-calendar",
-  ogImage: {
-    url: "/images/sassa-payment-calendar-2026-2027.svg",
-    width: 1200,
-    height: 630,
-    alt: "SASSA Help Hub payment calendar 2026–2027 for Older Persons, Disability, Children's and SRD R370 grants",
-  },
-});
+const CALENDAR_OG_IMAGE = {
+  url: "/images/sassa-payment-calendar-2026-2027.svg",
+  width: 1200,
+  height: 630,
+  alt: "SASSA Help Hub payment calendar 2026–2027 for Older Persons, Disability, Children's and SRD R370 grants",
+};
+
+// The highlighted month used to be hardcoded to November, which meant this page
+// silently went stale on the 1st of every month. It now follows the same rule as
+// the homepage strip: the current month until its confirmed dates have passed
+// (or the 20th passes), then the next month.
+export async function generateMetadata(): Promise<Metadata> {
+  const month = getDisplayedMonth(readForecast());
+  const label = month?.label ?? "2026";
+  const description = month
+    ? metaDescription(month)
+    : `SASSA payment calendar for 2026/2027 — Older Persons, Disability, Children's and SRD R370 grant dates in one place.`;
+  return buildMetadata({
+    title: `SASSA Payment Dates ${label} | Full Grant Calendar`,
+    description,
+    path: "/payment-calendar",
+    ogImage: CALENDAR_OG_IMAGE,
+  });
+}
 
 function readAll(): MonthSchedule[] {
   return readForecast();
@@ -36,19 +49,82 @@ function prettyDate(iso: string): string {
   return `${day} ${MONTH_NAMES[month - 1]} ${year}`;
 }
 
-const faqs = [
-  { q: "When are the SASSA November 2026 payment dates?", a: "SASSA confirmed the November 2026 cycle on 14 October 2026. Older Persons grants are paid on Friday 30 October, Disability grants on Monday 2 November, Children's grants on Tuesday 3 November, and the fourth payment day on Thursday 5 November 2026. The fourth day is for beneficiaries whose grants are under review." },
-  { q: "Why were the November 2026 SASSA dates moved earlier?", a: "SASSA brought the November cycle forward ahead of the Local Government Elections so payments would not clash with the election period. National Treasury approved the revised dates, and all eligible beneficiaries are still paid." },
-  { q: "Have the SRD R370 dates for November 2026 been announced?", a: "Yes. SASSA has announced SRD R370 processing dates for Monday 23 and Wednesday 25 November 2026. These are batch-processing dates, not a guarantee that every beneficiary will be paid on both days. Check your personal Pay Day on the official SRD portal (srd.sassa.gov.za)." },
-  { q: "When are the permanent SASSA grants paid?", a: "Permanent grants — the Older Persons, Disability, War Veterans and Children's grants — are usually paid in the first week of each month, but the exact day depends on the grant type and SASSA can revise a cycle, as it did for November 2026." },
-  { q: "Are the dates on this calendar guaranteed?", a: "The Older Persons, Disability and Children's grant dates through March 2027 follow SASSA's published 2026/2027 annual schedule. Additional/exception dates are shown separately. SRD dates are announced monthly, and your personal Pay Day must be checked on the official SRD portal." },
-  { q: "Why haven't I been paid even though the date has passed?", a: "Allow 1 to 3 business days for the payment to reflect in your bank account after your Pay Day. If it still hasn't arrived and your status is 'Approved', read our missing grant payment guide or contact the SASSA helpline on 0800 60 10 11." },
-];
+const SHORT_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function shortDate(iso: string): string {
+  if (!iso || !iso.includes("-")) return iso;
+  const [, m, d] = iso.split("-").map(Number);
+  if (!m || !d) return iso;
+  return `${d} ${SHORT_MONTHS[m - 1]}`;
+}
+
+// Compact list of confirmed permanent-grant dates. Used in the meta
+// description and the intro paragraph so both lead with the dates people
+// actually search for, without any hand-written month text that goes stale.
+function confirmedDateList(month: MonthSchedule): string {
+  const parts: string[] = [];
+  if (month.older_persons.status === "confirmed") parts.push(`Older Persons ${shortDate(month.older_persons.date)}`);
+  if (month.disability.status === "confirmed") parts.push(`Disability ${shortDate(month.disability.date)}`);
+  if (month.children.status === "confirmed") parts.push(`Children's ${shortDate(month.children.date)}`);
+  if (month.under_review.status === "confirmed") parts.push(`additional day ${shortDate(month.under_review.date)}`);
+  return parts.join(", ");
+}
+
+// FAQ answers are generated from the forecast data so they cannot contradict the
+// table above them, and only state dates the data marks as confirmed.
+function metaDescription(month: MonthSchedule): string {
+  const permanent = confirmedDateList(month);
+  // "23–25 Nov" rather than "23 Nov–25 Nov" when the SRD window spans days.
+  const srdRange = month.srd.endDate
+    ? `${shortDate(month.srd.date).split(" ")[0]}–${shortDate(month.srd.endDate)}`
+    : shortDate(month.srd.date);
+  const srd = month.srd.status === "confirmed"
+    ? ` SRD R370 ${srdRange}.`
+    : " SRD R370 dates come later in the month.";
+  if (permanent) return `SASSA ${month.label} payment dates: ${permanent}.${srd}`;
+  return `SASSA ${month.label} grant payment dates, with SRD R370 announced later in the month. Check when each grant is paid.`;
+}
+
+function buildFaqs(month: MonthSchedule | undefined) {
+  const label = month?.label ?? "this month";
+  const dates = month ? confirmedDateList(month) : "";
+
+  return [
+    {
+      q: `When are the SASSA ${label} payment dates?`,
+      a: dates
+        ? `For ${label}, SASSA's published schedule pays ${dates}. The additional/exception day is for beneficiaries whose grants are under review.`
+        : `SASSA has not yet published the ${label} payment dates. Check this page again — SASSA usually confirms the next cycle late in the previous month.`,
+    },
+    {
+      q: `Have the SRD R370 dates for ${label} been announced?`,
+      a: month && month.srd.status === "confirmed"
+        ? `Yes. SASSA has announced SRD R370 processing on ${month.srd.day}. These are batch-processing dates, not a guarantee that every beneficiary is paid on both days. Check your personal Pay Day on the official SRD portal (srd.sassa.gov.za).`
+        : `Not yet. SRD R370 dates are announced separately, usually after the middle of the month, and the money is paid in batches in the last week. Until then, check your personal Pay Day on the official SRD portal (srd.sassa.gov.za) — it is more reliable than any general schedule.`,
+    },
+    {
+      q: "When are the permanent SASSA grants paid?",
+      a: "Permanent grants — the Older Persons, Disability, War Veterans and Children's grants — are usually paid in the first week of each month, but the exact day depends on the grant type and SASSA can revise a cycle, as it did for November 2026.",
+    },
+    {
+      q: "Are the dates on this calendar guaranteed?",
+      a: "The Older Persons, Disability and Children's grant dates through March 2027 follow SASSA's published 2026/2027 annual schedule. Additional/exception dates are shown separately. SRD dates are announced monthly, and your personal Pay Day must be checked on the official SRD portal.",
+    },
+    {
+      q: "Why haven't I been paid even though the date has passed?",
+      a: "Allow 1 to 3 business days for the payment to reflect in your bank account after your Pay Day. If it still hasn't arrived and your status is 'Approved', read our missing grant payment guide or contact the SASSA helpline on 0800 60 10 11.",
+    },
+  ];
+}
 
 export default function PaymentCalendarPage() {
   const months = readAll();
-  const november = months.find((m) => m.month_key === "november-2026");
-  const novSource = november?.governance?.sourceURL;
+  const highlighted = getDisplayedMonth(months);
+  const highlightedLabel = highlighted?.label ?? "2026";
+  const highlightedSource = highlighted?.governance?.sourceURL;
+  const highlightedSummary = highlighted ? confirmedDateList(highlighted) : "";
+  const highlightedSrd = highlighted ? srdDisplay(highlighted.srd, highlighted.label) : undefined;
+  const faqs = buildFaqs(highlighted);
 
   return (
     <div className="max-w-5xl mx-auto px-6 py-12">
@@ -84,11 +160,11 @@ export default function PaymentCalendarPage() {
       <header className="space-y-6 mb-12">
         <Chip color="primary" variant="flat" className="font-bold uppercase text-xs">Payment Calendar</Chip>
         <h1 className="text-4xl md:text-5xl font-black tracking-tight leading-tight">
-          SASSA Payment Calendar 2026: November Dates
+          SASSA Payment Calendar: {highlightedLabel} Dates
         </h1>
         <p className="text-xl text-gray-600 dark:text-gray-400 leading-relaxed max-w-3xl">
-          Check when SASSA pays the Older Persons, Disability, Children's and SRD R370 grants.
-          The confirmed November 2026 dates are below, with every other month in one place.
+          Check when SASSA pays the Older Persons, Disability, Children&apos;s and SRD R370 grants.
+          The confirmed {highlightedLabel} dates are {highlightedSummary ? `below (${highlightedSummary})` : "below"}, with every other month in one place.
         </p>
         <figure className="mt-8 overflow-hidden rounded-3xl border border-gray-200 dark:border-gray-700 bg-white shadow-sm">
           <Image
@@ -106,41 +182,56 @@ export default function PaymentCalendarPage() {
         </figure>
       </header>
 
-      {november && (
+      {highlighted && (
         <section className="mb-12 bg-gray-50 dark:bg-gray-900 p-8 rounded-3xl border border-gray-100 dark:border-gray-800">
           <div className="flex flex-wrap items-center gap-3 mb-4">
-            <Chip color="success" variant="flat" size="sm" className="font-bold uppercase text-xs">Confirmed</Chip>
-            <span className="text-xs text-gray-500">Last verified: {november.governance?.lastVerified ?? "2026-11-12"}</span>
+            <Chip
+              color={highlighted.older_persons.status === "confirmed" ? "success" : "warning"}
+              variant="flat"
+              size="sm"
+              className="font-bold uppercase text-xs"
+            >
+              {highlighted.older_persons.status === "confirmed" ? "Confirmed" : "Awaiting confirmation"}
+            </Chip>
+            <span className="text-xs text-gray-500">Last verified: {highlighted.governance?.lastVerified ?? "—"}</span>
           </div>
-          <h2 className="text-3xl font-black mb-3">November 2026 SASSA payment dates</h2>
+          <h2 className="text-3xl font-black mb-3">{highlighted.label} SASSA payment dates</h2>
           <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-6 max-w-3xl">
-            SASSA brought the permanent-grant cycle forward ahead of the Local Government Elections. For SRD R370, SASSA announced processing dates of 23 and 25 November 2026; check your personal Pay Day on the official SRD portal.
+            {highlightedSummary
+              ? `SASSA's published schedule pays ${highlightedSummary}. These are the permanent-grant dates; SRD R370 runs on a separate cycle later in the month.`
+              : `SASSA has not yet published the ${highlighted.label} cycle. The dates below will update as soon as they are confirmed.`}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
             {[
-              { grant: "Older Persons Grant", row: november.older_persons },
-              { grant: "Disability Grant", row: november.disability },
-              { grant: "Children's Grants", row: november.children },
-              { grant: "Fourth payment day (grants under review)", row: november.under_review },
+              { grant: "Older Persons Grant", row: highlighted.older_persons },
+              { grant: "Disability Grant", row: highlighted.disability },
+              { grant: "Children's Grants", row: highlighted.children },
+              { grant: "Additional / exception day (grants under review)", row: underReviewDisplay(highlighted.under_review) },
             ].map(({ grant, row }) => (
               <div key={grant} className="bg-white dark:bg-gray-800 rounded-2xl p-4 border border-gray-100 dark:border-gray-700">
                 <p className="text-sm text-gray-500">{grant}</p>
-                <p className="font-bold text-lg">{row.day} {prettyDate(row.date)}</p>
+                <p className="font-bold text-lg">
+                  {row.date === "TBC" || row.date === "TBA" ? row.date : `${row.day} ${prettyDate(row.date)}`}
+                </p>
               </div>
             ))}
           </div>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-            <span className="font-bold">SRD R370 processing:</span> {srdDisplay(november.srd, november.label).day}. These are processing dates, not a guarantee of an individual deposit date. Check your own Pay Day on the{" "}
+            <span className="font-bold">SRD R370 processing:</span>{" "}
+            {highlightedSrd?.status === "confirmed"
+              ? `${highlightedSrd.day}. These are processing dates, not a guarantee of an individual deposit date.`
+              : "announced separately after mid-month. The money is paid in batches in the last week of the month."}{" "}
+            Check your own Pay Day on the{" "}
             <a href="https://srd.sassa.gov.za" className="font-bold text-primary-gold underline">SRD status portal</a>.
           </p>
           <div className="flex flex-wrap gap-3 mt-6">
-            <NextLink href="/dates/november-2026" className="text-sm font-bold text-primary-gold bg-primary-gold/5 px-4 py-2 rounded-full border border-primary-gold/20 hover:bg-primary-gold/10 transition-colors">Full November 2026 schedule</NextLink>
-            <NextLink href="/guides/fourth-payment-day-guide" className="text-sm font-bold text-primary-gold bg-primary-gold/5 px-4 py-2 rounded-full border border-primary-gold/20 hover:bg-primary-gold/10 transition-colors">Fourth payment day explained</NextLink>
+            <NextLink href={`/dates/${highlighted.month_key}`} className="text-sm font-bold text-primary-gold bg-primary-gold/5 px-4 py-2 rounded-full border border-primary-gold/20 hover:bg-primary-gold/10 transition-colors">Full {highlighted.label} schedule</NextLink>
+            <NextLink href="/guides/fourth-payment-day-guide" className="text-sm font-bold text-primary-gold bg-primary-gold/5 px-4 py-2 rounded-full border border-primary-gold/20 hover:bg-primary-gold/10 transition-colors">Additional payment day explained</NextLink>
             <NextLink href="/status-check" className="text-sm font-bold text-primary-gold bg-primary-gold/5 px-4 py-2 rounded-full border border-primary-gold/20 hover:bg-primary-gold/10 transition-colors">Check your SASSA status</NextLink>
           </div>
-          {novSource && (
+          {highlightedSource && (
             <p className="text-xs text-gray-500 mt-4">
-              Source: <a href={novSource} target="_blank" rel="noopener noreferrer" className="underline">SASSA media statement, 14 October 2026</a>
+              Source: <a href={highlightedSource} target="_blank" rel="noopener noreferrer" className="underline">{highlighted.governance?.source ?? "SASSA official schedule"}</a>
             </p>
           )}
         </section>

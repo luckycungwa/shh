@@ -51,9 +51,17 @@ export const metadata: Metadata = {
       "SASSA Help Hub - Your independent unofficial guide for SASSA beneficiaries. Get 2026 payment dates, SRD R370 news, application help, and scam alerts.",
     images: ["https://www.sassahelphub.co.za/logo.png"],
   },
+  // Browsers fetch every icon declared here on every page load, so these must
+  // stay small. The 790px /logo.png (510KB) is kept for og:image and schema
+  // only — pointing rel="icon" at it downloaded half a megabyte before the
+  // first paint.
   icons: {
-    icon: "/logo.png",
-    apple: "/logo.png",
+    icon: [
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [{ url: "/favicon-180.png", sizes: "180x180", type: "image/png" }],
   },
   alternates: {
     canonical: "https://www.sassahelphub.co.za",
@@ -123,22 +131,30 @@ export default function RootLayout({
             } catch(e) {}
           `,
         }} />
+        {/* AdSense is deliberately loaded on window.load rather than right after
+            hydration: the ad bundle was the single largest main-thread cost
+            (2.2s of script evaluation, 810ms of blocking time) and it was
+            delaying the hero image paint by ~5.8s. Ads still render on every
+            page — just after the content the visitor came for. */}
         <Script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8180440849942257"
           crossOrigin="anonymous"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         {process.env.NEXT_PUBLIC_GA_ID ? (
           <>
+            {/* GA4 runs on window.load as well. It was 173KB of script and
+                ~380ms of main-thread evaluation competing with the hero paint,
+                and consent is denied by default anyway. */}
             <Script
               async
               src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}`}
-              strategy="afterInteractive"
+              strategy="lazyOnload"
             />
             <Script
               id="ga4-init"
-              strategy="afterInteractive"
+              strategy="lazyOnload"
               dangerouslySetInnerHTML={{
                 __html: `
                   window.dataLayer = window.dataLayer || [];

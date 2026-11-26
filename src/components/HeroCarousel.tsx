@@ -6,6 +6,10 @@ import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 interface HeroSlide {
   src: string;
+  webpSrcSet: string;
+  jpgSrcSet: string;
+  width: number;
+  height: number;
   alt: string;
   label: string;
   amount: string;
@@ -17,9 +21,18 @@ interface HeroSlide {
 // public/images/ (see filenames below). Amounts/qualifiers mirror the grant
 // guides and canonical facts — keep them in sync when figures change. Hero
 // copy stays static on top so the H1/CTAs (and SEO) are unaffected.
+//
+// Each photo ships as a 900w and 1600w WebP plus a JPEG fallback, generated
+// from the original 1200px source. Only the slide on screen (and the one after
+// it) is mounted, so the hero costs ~35KB on mobile instead of the ~510KB all
+// four full-size JPEGs used to download at once.
 const SLIDES: HeroSlide[] = [
   {
-    src: "/images/hero-srd.jpg",
+    src: "/images/hero-srd-900.jpg",
+    webpSrcSet: "/images/hero-srd-900.webp 900w, /images/hero-srd-1600.webp 1600w",
+    jpgSrcSet: "/images/hero-srd-900.jpg 900w, /images/hero-srd-1600.jpg 1600w",
+    width: 1200,
+    height: 800,
     alt: "South Africans queuing outside an office building",
     label: "SRD Grant",
     amount: "R370/month",
@@ -27,7 +40,13 @@ const SLIDES: HeroSlide[] = [
     href: "/grants/srd-r370-grant",
   },
   {
-    src: "/images/hero-child-support.jpg",
+    src: "/images/hero-child-support-900.jpg",
+    webpSrcSet:
+      "/images/hero-child-support-900.webp 900w, /images/hero-child-support-1600.webp 1600w",
+    jpgSrcSet:
+      "/images/hero-child-support-900.jpg 900w, /images/hero-child-support-1600.jpg 1600w",
+    width: 1200,
+    height: 844,
     alt: "Group of smiling young children looking up at the camera",
     label: "Child Support Grant",
     amount: "R580/month per child",
@@ -35,7 +54,13 @@ const SLIDES: HeroSlide[] = [
     href: "/grants/child-support-grant",
   },
   {
-    src: "/images/hero-disability.jpg",
+    src: "/images/hero-disability-900.jpg",
+    webpSrcSet:
+      "/images/hero-disability-900.webp 900w, /images/hero-disability-1600.webp 1600w",
+    jpgSrcSet:
+      "/images/hero-disability-900.jpg 900w, /images/hero-disability-1600.jpg 1600w",
+    width: 1200,
+    height: 800,
     alt: "Person in a wheelchair viewed from behind in a dim room",
     label: "Disability Grant",
     amount: "R2,400/month",
@@ -43,7 +68,13 @@ const SLIDES: HeroSlide[] = [
     href: "/grants/disability-grant",
   },
   {
-    src: "/images/hero-older-persons.jpg",
+    src: "/images/hero-older-persons-900.jpg",
+    webpSrcSet:
+      "/images/hero-older-persons-900.webp 900w, /images/hero-older-persons-1600.webp 1600w",
+    jpgSrcSet:
+      "/images/hero-older-persons-900.jpg 900w, /images/hero-older-persons-1600.jpg 1600w",
+    width: 1200,
+    height: 900,
     alt: "Close-up of an elderly person's weathered hands",
     label: "Older Persons Grant",
     amount: "R2,400/month",
@@ -59,19 +90,40 @@ export default function HeroCarousel() {
   const [paused, setPaused] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
   const [failed, setFailed] = useState<Record<string, boolean>>({});
+  // Which slides have been put in the DOM. Starts with the first two so the
+  // crossfade has somewhere to go, then grows as the carousel advances.
+  const [mounted, setMounted] = useState<string[]>([SLIDES[0].src, SLIDES[1].src]);
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
 
   // If a slide image is missing (404), drop it so the hero falls back to the
   // gradient background instead of showing a broken image.
   const visible = SLIDES.filter((s) => !failed[s.src]);
   const safeIndex = visible.length === 0 ? 0 : index % visible.length;
+  const activeSrc = visible[safeIndex]?.src;
 
   useEffect(() => {
+    if (typeof window === "undefined" || typeof window.matchMedia !== "function") {
+      return;
+    }
+
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    setReducedMotion(mq.matches);
-    const onChange = (e: MediaQueryListEvent) => setReducedMotion(e.matches);
-    mq.addEventListener("change", onChange);
-    return () => mq.removeEventListener("change", onChange);
+    const updateMotionPreference = (matches: boolean) => setReducedMotion(matches);
+
+    updateMotionPreference(mq.matches);
+
+    const onChange = (e: MediaQueryListEvent) => updateMotionPreference(e.matches);
+
+    if (typeof mq.addEventListener === "function") {
+      mq.addEventListener("change", onChange);
+      return () => mq.removeEventListener("change", onChange);
+    }
+
+    if (typeof mq.addListener === "function") {
+      mq.addListener(onChange);
+      return () => mq.removeListener(onChange);
+    }
+
+    return undefined;
   }, []);
 
   const go = useCallback(
@@ -91,6 +143,21 @@ export default function HeroCarousel() {
       if (timer.current) clearInterval(timer.current);
     };
   }, [paused, reducedMotion, go]);
+
+  // Mount the current slide and the next one ahead of the crossfade, so the
+  // browser never has to download all four hero photos up front.
+  useEffect(() => {
+    if (!activeSrc) return;
+    const at = visible.findIndex((s) => s.src === activeSrc);
+    const nextSrc = visible[(at + 1) % visible.length]?.src;
+    setMounted((current) => {
+      const add = [activeSrc, nextSrc].filter((s): s is string => !!s && !current.includes(s));
+      return add.length === 0 ? current : [...current, ...add];
+    });
+    // `visible` is rebuilt every render; activeSrc is the only value that
+    // should trigger a new mount.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeSrc]);
 
   const active = visible[safeIndex] ?? SLIDES[0];
 
@@ -113,16 +180,30 @@ export default function HeroCarousel() {
           }`}
           aria-hidden={i === safeIndex ? undefined : true}
         >
-          {/* Plain <img> (not next/image): hero files are small (90–200KB)
-              and this avoids depending on the image-optimizer service. */}
-          <img
-            src={slide.src}
-            alt={slide.alt}
-            loading={i === 0 ? "eager" : "lazy"}
-            draggable={false}
-            onError={() => setFailed((f) => ({ ...f, [slide.src]: true }))}
-            className="absolute inset-0 h-full w-full object-cover"
-          />
+          {mounted.includes(slide.src) ? (
+            <picture>
+              <source type="image/webp" srcSet={slide.webpSrcSet} sizes="100vw" />
+              <img
+                src={slide.src}
+                srcSet={slide.jpgSrcSet}
+                sizes="100vw"
+                width={slide.width}
+                height={slide.height}
+                alt={slide.alt}
+                loading={i === 0 ? "eager" : "lazy"}
+                fetchPriority={i === 0 ? "high" : "auto"}
+                // The first slide is the LCP element. `async` decode lets the
+                // browser put decoding off until the main thread is idle, which
+                // on a throttled phone pushed the paint ~3s past the image
+                // arriving. The file is ~35KB, so decoding it synchronously is
+                // the cheaper trade.
+                decoding={i === 0 ? "sync" : "async"}
+                draggable={false}
+                onError={() => setFailed((f) => ({ ...f, [slide.src]: true }))}
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+            </picture>
+          ) : null}
         </div>
       ))}
 

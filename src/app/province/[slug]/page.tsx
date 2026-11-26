@@ -72,10 +72,10 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   const province = data.find((p) => p.slug === params.slug);
   if (!province) return { title: "Province Not Found" };
   const url = `https://www.sassahelphub.co.za/province/${params.slug}`;
-  const title = clampTitle(`SASSA Grants in ${province.name} ${getCurrentYearString()}: Eligibility & How to Apply`);
+  const title = clampTitle(`SASSA Grants in ${province.name} ${getCurrentYearString()}: Eligibility Guide`, false);
   const desc = clampDescription(`Which SASSA grants are available in ${province.name}? ${province.population_served}. Eligibility facts, application help, payment collection and direct links to the ${province.name} SASSA office directory.`);
   return {
-    title,
+    title: { absolute: title },
     description: desc,
     alternates: { canonical: url },
     robots: { index: true, follow: true },

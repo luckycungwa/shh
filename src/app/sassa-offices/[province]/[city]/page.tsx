@@ -86,7 +86,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   const params = await paramsPromise;
   const provinceName = PROVINCE_NAMES[params.province] || params.province;
   const display = params.city.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
-  const title = clampTitle(`SASSA Office in ${display}, ${provinceName} — Address & Contact`);
+  const title = clampTitle(`SASSA Office in ${display}, ${provinceName} — Address & Contact`, false);
   const description = clampDescription(`Find the SASSA office in ${display}, ${provinceName}. Get the address, phone number, services offered and tips for visiting. Check your grant status online instead where possible.`);
   const url = `https://www.sassahelphub.co.za/sassa-offices/${params.province}/${params.city}`;
   // Indexation rule (see src/lib/office-indexation.ts): only curated city
@@ -94,7 +94,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   // (but still followable for hub navigation).
   const indexable = isCuratedOfficeCity(params.province, params.city);
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     robots: indexable ? { index: true, follow: true } : { index: false, follow: true },

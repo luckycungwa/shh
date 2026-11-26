@@ -41,10 +41,10 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   const reason = data.find((r) => r.slug === params.slug);
   if (!reason) return { title: "Decline Reason Not Found" };
   const url = `https://www.sassahelphub.co.za/decline-reason/${params.slug}`;
-  const title = clampTitle(reason.title);
+  const title = clampTitle(reason.title, false);
   const description = clampDescription(reason.description);
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     robots: { index: true, follow: true },

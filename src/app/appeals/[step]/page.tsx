@@ -46,10 +46,10 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   const page = readAll().find((a) => a.slug === params.step);
   if (!page) return { title: "Appeal Guide Not Found" };
   const url = `https://www.sassahelphub.co.za/appeals/${params.step}`;
-  const title = clampTitle(page.title);
+  const title = clampTitle(page.title, false);
   const description = clampDescription(page.description);
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     robots: { index: true, follow: true },

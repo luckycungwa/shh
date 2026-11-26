@@ -79,7 +79,8 @@ function confirmedSummary(s: MonthSchedule): string {
     older_persons: "Older Persons",
     disability: "Disability",
     children: "Children's",
-    under_review: "Fourth day",
+    // Always mid-sentence in the summary, so it must not be capitalised.
+    under_review: "fourth day",
   };
   const parts = (["older_persons", "disability", "children", "under_review"] as const)
     .filter((key) => s[key].status === "confirmed")
@@ -96,14 +97,15 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   const s = readAll().find((x) => x.month_key === params["month-year"]);
   if (!s) return { title: "Payment Dates Not Found" };
   const electionMonth = s.month_key === "november-2026";
-  const title = electionMonth
-    ? "SASSA November 2026 Dates: Election Clash"
-    : clampTitle(`SASSA ${s.label} Grant Payment Dates`);
+  // Word order matches what people actually search — "sassa december 2026
+  // payment dates" — instead of "SASSA December 2026 Grant Payment Dates".
+  // Identical to the November title that was hand-tuned on 22 Nov.
+  const title = clampTitle(`SASSA Payment Dates ${s.label}`);
   const summary = confirmedSummary(s);
   const description = electionMonth
     ? clampDescription("SASSA November 2026 dates: Older Persons 30 Oct, Disability 2 Nov, Children 3 Nov, fourth day 5 Nov; SRD processing 23 and 25 Nov.")
     : clampDescription(summary
-      ? `${s.label} SASSA payment dates: ${summary}.${s.srd.status === "confirmed" ? "" : " SRD R370 not yet announced."}`
+      ? `SASSA ${s.label} payment dates: ${summary}.${s.srd.status === "confirmed" ? "" : " SRD R370 not yet announced."}`
       : `View the ${s.label} SASSA payment dates for the Older Persons, Disability, Children's and SRD R370 grants. Check when each grant is paid this month.`);
   const url = `https://www.sassahelphub.co.za/dates/${params["month-year"]}`;
   return {
@@ -122,14 +124,12 @@ export default async function PaymentDatesPage({ params: paramsPromise }: { para
   if (!schedule) notFound();
 
   const electionMonth = schedule.month_key === "november-2026";
-  const title = electionMonth
-    ? "SASSA November 2026 Dates: Election Clash"
-    : `SASSA ${schedule.label} Grant Payment Dates`;
+  const title = `SASSA Payment Dates ${schedule.label}`;
   const summary = confirmedSummary(schedule);
   const description = electionMonth
-    ? "SASSA moved the November 2026 grant dates because 4 November is the Local Government Elections holiday. Older Persons 30 Oct, Disability 2 Nov, Children 3 Nov."
+    ? "SASSA November 2026 payment dates: Older Persons 30 Oct, Disability 2 Nov, Children 3 Nov, fourth day 5 Nov, and SRD R370 processing on 23 and 25 Nov."
     : summary
-      ? `${schedule.label} SASSA payment dates, confirmed: ${summary}.${schedule.srd.status === "confirmed" ? "" : " The SRD R370 date is announced after mid-month."}`
+      ? `SASSA ${schedule.label} payment dates, confirmed: ${summary}.${schedule.srd.status === "confirmed" ? "" : " The SRD R370 date is announced after mid-month."}`
       : `View the ${schedule.label} SASSA payment dates for the Older Persons, Disability, Children's and SRD R370 grants. Check when each grant is paid this month.`;
 
   const todayISO = new Date().toISOString().slice(0, 10);
@@ -287,7 +287,7 @@ export default async function PaymentDatesPage({ params: paramsPromise }: { para
                 This is a <strong>date change</strong>, not an eligibility change. All eligible beneficiaries will still be paid, and the grant amounts do not change. Older Persons are paid on <strong>Friday 30 October</strong>, Disability on <strong>Monday 2 November</strong>, Children&apos;s Grants on <strong>Tuesday 3 November</strong>, and the fourth payment day for grants under review is <strong>Thursday 5 November</strong>.
               </p>
               <p>
-                SRD R370 is separate. It is still paid in the last week of November, with the exact date announced after mid-month. If you see a post saying the election has &quot;cancelled&quot; the November grants, that is false &mdash; the payments were moved, not stopped.
+                SRD R370 is separate. SASSA confirmed processing dates of <strong>Monday 23</strong> and <strong>Wednesday 25 November 2026</strong>. Those are batch-processing dates, not a guarantee that every beneficiary is paid on both days &mdash; check your own Pay Day on the official SRD portal. If you see a post saying the election has &quot;cancelled&quot; the November grants, that is false &mdash; the payments were moved, not stopped.
               </p>
               <p>
                 <a href="/updates/update-2026-november-dates-confirmed" className="font-bold underline text-primary-gold">Read the full November 2026 dates update</a>.

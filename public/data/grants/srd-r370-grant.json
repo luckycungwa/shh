@@ -1,6 +1,6 @@
 {
   "title": "SASSA SRD R370 Grant 2026: Eligibility, Payment Dates & How to Apply",
-  "description": "Comprehensive breakdown of the SASSA SRD R370 grant for 2026. The grant amount is {{srd_grant_amount}}/month. Who qualifies, required documents, how to apply, the latest confirmed 2026 payment dates, what 'Approved' means, and what to do if your application is declined.",
+  "description": "SASSA SRD R370 grant 2026: who qualifies, how to apply, documents needed, the {{srd_grant_amount}} monthly amount, payment dates and declined appeals.",
   "slug": "grants/srd-r370-grant",
   "pillar": "grant-guide",
   "last_updated": "2026-11-12",
@@ -75,13 +75,13 @@
     },
     {
       "type": "info",
-      "title": "October 2026: Confirmed Payment Dates",
-      "content": "SASSA confirmed the <strong>October 2026</strong> payment dates for the permanent grants: Older Persons Grant on <strong>Friday, 2 October</strong>, Disability Grant on <strong>Monday, 5 October</strong>, and Children's Grants on <strong>Tuesday, 6 October</strong> - these dates have now passed. SASSA also confirmed the <strong>October {{srd_grant_amount}} SRD payment dates as Thursday 22 and Friday 23 October 2026</strong>; you are paid on one of those two dates according to your personal 'Pay Day' on the SRD portal, not on both. The fourth payment day for grants under review is not yet confirmed. Read the <a href=\"/dates/october-2026\">full October 2026 schedule</a> and the <a href=\"/payment-calendar\">payment calendar</a> for the latest confirmed dates, and the <a href=\"/dates/november-2026\">November 2026 schedule</a> for the next cycle."
+      "title": "October and November 2026: Confirmed Payment Dates",
+      "content": "SASSA confirmed the <strong>October 2026</strong> permanent-grant dates as Older Persons on <strong>Friday, 2 October</strong>, Disability on <strong>Monday, 5 October</strong>, and Children's Grants on <strong>Tuesday, 6 October</strong>. For <strong>November 2026</strong> the cycle was brought forward to <strong>Friday 30 October</strong> (Older Persons), <strong>Monday 2 November</strong> (Disability), <strong>Tuesday 3 November</strong> (Children's) and <strong>Thursday 5 November</strong> (additional/exception day). All of those dates have passed. The <strong>December 2026</strong> permanent grants are confirmed for <strong>Wednesday 2 December</strong> (Older Persons), <strong>Thursday 3 December</strong> (Disability), <strong>Friday 4 December</strong> (Children's) and <strong>Monday 7 December</strong> (additional/exception day). Read the <a href=\"/dates/december-2026\">full December 2026 schedule</a> and the <a href=\"/payment-calendar\">payment calendar</a> for the latest confirmed dates."
     },
     {
       "type": "info",
-      "title": "November 2026: Confirmed SRD Processing Dates",
-      "content": "SASSA has announced the November 2026 {{srd_grant_amount}} SRD processing dates as <strong>Monday 23 November</strong> and <strong>Wednesday 25 November 2026</strong>. These are processing dates for payment batches, not a promise that every beneficiary will receive money on both dates. Check your own <strong>Pay Day</strong> on the official <a href=\"https://srd.sassa.gov.za\">SRD portal</a>; your personal date determines when your payment is released. Allow up to 48 business hours for funds to reflect after Pay Day. See the <a href=\"/dates/november-2026\">November 2026 payment schedule</a> and <a href=\"/payment-calendar\">full SASSA payment calendar</a>."
+      "title": "December 2026: SRD Payment Dates",
+      "content": "SASSA has not yet announced the December 2026 {{srd_grant_amount}} SRD processing dates. They are normally announced after the middle of the month, and the money is paid in batches in the last week of December — not every beneficiary is paid on the same day. Check your own <strong>Pay Day</strong> on the official <a href=\"https://srd.sassa.gov.za\">SRD portal</a>; your personal date decides when your payment is released and is more reliable than any general schedule. Allow up to 48 business hours for funds to reflect after Pay Day. See the <a href=\"/dates/december-2026\">December 2026 payment schedule</a> and the <a href=\"/payment-calendar\">full SASSA payment calendar</a>."
     },
     {
       "type": "text",
@@ -131,11 +131,11 @@
     },
     {
       "type": "faq",
-      "title": "November 2026: Frequently Asked Questions",
+      "title": "SRD R370: Frequently Asked Questions",
       "faqs": [
         {
-          "q": "What are the November 2026 SRD payment dates?",
-          "a": "SASSA announced SRD processing dates for Monday 23 November and Wednesday 25 November 2026. These are batch-processing dates, not guaranteed individual deposit dates. Check your personal Pay Day on the official SRD portal at srd.sassa.gov.za."
+          "q": "When are the December 2026 SRD payment dates?",
+          "a": "SASSA has not yet announced the December 2026 SRD processing dates. They are usually announced after the middle of the month, with payments made in batches in the last week. Check your personal Pay Day on the official SRD portal at srd.sassa.gov.za — it is more reliable than any general schedule."
         },
         {
           "q": "What is the confirmed SRD payment date for October 2026?",

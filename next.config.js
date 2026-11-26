@@ -1,6 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  experimental: {
+    // Records that this app was upgraded by the security upgrade agent, so a
+    // future `next upgrade` run does not repeat the same work.
+    agentUpgrade: "security",
+    // Both packages are barrel files: `@nextui-org/react` re-exports every
+    // component and `react-icons/fa` every icon. Without this, a single import
+    // drags far more modules into the client graph than the page uses.
+    optimizePackageImports: ["@nextui-org/react", "react-icons", "date-fns"],
+  },
   images: {
     domains: ['www.sassahelphub.co.za', 'images.unsplash.com'],
   },

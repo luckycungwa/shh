@@ -65,10 +65,10 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
     const filePath = path.join(process.cwd(), "public/data/grants", `${params.slug}.json`);
     const data: GrantData = JSON.parse(fs.readFileSync(filePath, "utf8"));
     const url = `https://www.sassahelphub.co.za/grants/${params.slug}`;
-    const title = clampTitle(resolveTemplates(data.title));
+    const title = clampTitle(resolveTemplates(data.title), false);
     const description = clampDescription(resolveTemplates(data.description));
     return {
-      title,
+      title: { absolute: title },
       description,
       alternates: { canonical: url },
       robots: { index: true, follow: true },

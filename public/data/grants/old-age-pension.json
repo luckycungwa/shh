@@ -1,5 +1,5 @@
 {
-  "title": "SASSA Old Age Grant 2026: Amount",
+  "title": "SASSA Old Age Grant 2026: Amount & Eligibility",
   "description": "SASSA Older Persons (old age) grant 2026: amount, income and asset limits, documents, online application and confirmed payment dates.",
   "slug": "grants/old-age-pension",
   "pillar": "grant-guide",
@@ -22,7 +22,7 @@
     "/guides/grant-verification-process",
     "/guides/sassa-deductions-explained",
     "/guides/life-certification",
-    "/dates/november-2026"
+    "/dates/december-2026"
   ],
   "sections": [
     {
@@ -33,7 +33,7 @@
     {
       "type": "info",
       "title": "SASSA Old Age Grant 2026: Quick Answer",
-      "content": "<p><strong>SASSA old age grant 2026:</strong> the Older Persons Grant pays {{old_age_pension_amount_under75}} a month for beneficiaries under 75 and {{old_age_pension_amount_over75}} for those 75 and older. You can apply online at services.sassa.gov.za or at a SASSA office. You need your 13-digit ID, proof of income (or an affidavit), proof of residence, proof of marital status and proof of assets. The grant is means-tested. SASSA does not publish a guaranteed processing time, so apply as early as you can and keep your receipt.</p><p><strong>Next payment:</strong> the November 2026 Older Persons payment is <strong>Friday 30 October 2026</strong>, brought forward because of the 4 November Local Government Elections public holiday. The December payment is <strong>Wednesday 2 December 2026</strong>. <a href=\"/dates/november-2026\">See the November 2026 schedule</a>.</p>"
+      "content": "<p><strong>SASSA old age grant 2026:</strong> the Older Persons Grant pays {{old_age_pension_amount_under75}} a month for beneficiaries under 75 and {{old_age_pension_amount_over75}} for those 75 and older. You can apply online at services.sassa.gov.za or at a SASSA office. You need your 13-digit ID, proof of income (or an affidavit), proof of residence, proof of marital status and proof of assets. The grant is means-tested. SASSA does not publish a guaranteed processing time, so apply as early as you can and keep your receipt.</p><p><strong>Next payment:</strong> the December 2026 Older Persons payment is <strong>Wednesday 2 December 2026</strong>. The November cycle was brought forward to <strong>Friday 30 October 2026</strong> because of the 4 November Local Government Elections public holiday. <a href=\"/dates/december-2026\">See the December 2026 schedule</a>.</p>"
     },
     {
       "type": "eligibility",
@@ -74,7 +74,7 @@
     {
       "type": "info",
       "title": "Grant Amounts & 2026 Payment Dates",
-      "content": "The Older Persons Grant amounts for 2026 are: <ul><li><strong>Under 75 years:</strong> {{old_age_pension_amount_under75}} per month</li><li><strong>75 years and older:</strong> {{old_age_pension_amount_over75}} per month</li><li><strong>Grant-in-Aid top-up:</strong> If you need full-time care, you may qualify for an additional {{grant_in_aid_amount}} per month through the Grant-in-Aid</li></ul>Payments are made on the first few working days of each month. <strong>In October 2026, the Older Persons Grant was paid on Friday, 2 October</strong>, and the next Older Persons payment is <strong>Friday, 30 October 2026</strong> (the November cycle, brought forward ahead of the 4 November Local Government Elections public holiday) — both confirmed by SASSA. See the <a href=\"/dates/october-2026\">October 2026 schedule</a>, the <a href=\"/dates/november-2026\">November 2026 schedule</a> and the <a href=\"/payment-calendar\">full payment calendar</a>."
+      "content": "The Older Persons Grant amounts for 2026 are: <ul><li><strong>Under 75 years:</strong> {{old_age_pension_amount_under75}} per month</li><li><strong>75 years and older:</strong> {{old_age_pension_amount_over75}} per month</li><li><strong>Grant-in-Aid top-up:</strong> If you need full-time care, you may qualify for an additional {{grant_in_aid_amount}} per month through the Grant-in-Aid</li></ul>Payments are made on the first few working days of each month. <strong>In November 2026, the Older Persons Grant was paid on Friday, 30 October 2026</strong>, brought forward ahead of the 4 November Local Government Elections public holiday. The next payment is <strong>Wednesday, 2 December 2026</strong> — both confirmed by SASSA. See the <a href=\"/dates/november-2026\">November 2026 schedule</a>, the <a href=\"/dates/december-2026\">December 2026 schedule</a> and the <a href=\"/payment-calendar\">full payment calendar</a>."
     },
     {
       "type": "text",
@@ -114,8 +114,8 @@
           "a": "Start at services.sassa.gov.za, the official SASSA Services Portal. Register an account, log in, and complete the Older Persons Grant application. You may still be asked to visit a SASSA office to submit original documents or complete a biometric check. Applications are free."
         },
         {
-          "q": "When is the old age grant paid in November 2026?",
-          "a": "The November 2026 Older Persons payment is Friday 30 October 2026. SASSA brought the cycle forward because 4 November 2026 is the Local Government Elections public holiday. The next Older Persons payment after that is Wednesday 2 December 2026."
+          "q": "When is the old age grant paid in December 2026?",
+          "a": "The December 2026 Older Persons payment is Wednesday 2 December 2026. Grants under review are paid on the additional/exception day, Monday 7 December 2026. SASSA pays permanent grants in the first week of the month."
         },
         {
           "q": "What is the income threshold for the SASSA old age grant?",

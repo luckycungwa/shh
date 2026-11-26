@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import React from "react";
+import { preload } from "react-dom";
 import { LinkButton, Chip } from "@/components/ui/nextui";
 import { FaShieldAlt, FaCalendarAlt, FaQuestionCircle, FaArrowRight, FaCreditCard, FaMobileAlt as FaSmartphone, FaFileSignature, FaUserCheck, FaUsers, FaClock, FaCheckCircle, FaRegBell, FaFileAlt } from "react-icons/fa";
 import NextLink from "next/link";
@@ -83,17 +84,29 @@ export default function HomePage() {
     { label: "latest updates", value: getCurrentYearString(), icon: <FaClock /> },
   ];
 
+  // The first hero photo is this page's LCP element. Announce it during render
+  // so React hoists the preload into <head>, ahead of the stylesheet and the
+  // scripts that were delaying the paint.
+  preload("/images/hero-srd-900.webp", {
+    as: "image",
+    imageSrcSet: "/images/hero-srd-900.webp 900w, /images/hero-srd-1600.webp 1600w",
+    imageSizes: "100vw",
+    fetchPriority: "high",
+  });
+
   return (
     <div className="flex flex-col w-full">
-
       {/* ── Hero ── */}
       <section className="relative bg-primary-black min-h-[85vh] flex items-center overflow-hidden">
         <HeroCarousel />
+        {/* Ambient decoration kept deliberately cheap: a static gradient and a
+            static grid. The two animated blur-3xl circles and the full-screen
+            shimmer that used to sit here forced a large blurred layer to be
+            re-rasterised continuously, which showed up as ~1.3s of Style &
+            Layout plus ~0.5s of rendering on a throttled phone. At 5% opacity
+            the difference is not visible, but the paint cost was. */}
         <div className="absolute inset-0 bg-gradient-to-br from-primary-gold/10 via-transparent to-primary-dark"></div>
         <div className="absolute inset-0 bg-grid opacity-20"></div>
-        <div className="absolute inset-0 bg-shimmer"></div>
-        <div className="absolute top-20 right-20 w-64 h-64 rounded-full bg-primary-gold/5 blur-3xl animate-float"></div>
-        <div className="absolute bottom-20 left-20 w-96 h-96 rounded-full bg-primary-gold/5 blur-3xl animate-float-slow"></div>
         <div className="max-w-7xl mx-auto px-6 relative z-10 w-full pt-10 pb-40 sm:pt-0 sm:pb-0">
           <div className="max-w-4xl mx-auto text-center">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-gold/10 border border-primary-gold/20 text-primary-gold text-sm font-semibold mb-6 sm:mb-8 animate-fade-in-down">

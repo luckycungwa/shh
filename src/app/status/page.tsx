@@ -13,7 +13,7 @@ import { faqPageSchema, breadcrumbSchema } from "../../lib/schema";
 const curYear = getCurrentYearString();
 
 export const metadata: Metadata = buildMetadata({
-  title: "SASSA Grant Status Meanings: Complete Guide to Every Status",
+  title: "SASSA Grant Status Meanings Explained",
   description: "Understand every SASSA SRD grant status: Application Complete, Pending, Bank Details Pending, Identity Verification, Referred, Means Test Failed, Approved, Declined, Appeal Pending, and Paid.",
   path: "/status",
 });

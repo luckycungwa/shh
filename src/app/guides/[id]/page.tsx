@@ -73,10 +73,10 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   }
 
   const url = `https://www.sassahelphub.co.za/guides/${id}`;
-  const title = clampTitle(guide.title);
+  const title = clampTitle(guide.title, false);
   const description = clampDescription(guide.description);
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     robots: { index: true, follow: true },

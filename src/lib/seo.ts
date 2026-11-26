@@ -45,6 +45,25 @@ function trimToBudget(text: string, budget: number): string {
   return (space > 0 ? head.slice(0, space) : head.replace(TRAILING_PUNCT, "")).trimEnd();
 }
 
+// Separators that mark a deliberate phrase boundary in a title ("... 2026 | Full
+// Grant Calendar", "Sources Policy — Where ..."). Cutting here leaves a complete
+// phrase instead of a dangling half-sentence such as "... November 2026 | Full".
+const TITLE_BOUNDARY = /\s(?:\||—|–|-)\s|:\s/g;
+
+/** Index of the last natural phrase boundary inside `head`, or -1. */
+function lastBoundary(head: string): number {
+  let at = -1;
+  for (const match of head.matchAll(TITLE_BOUNDARY)) {
+    if (match.index !== undefined) at = match.index;
+  }
+  return at;
+}
+
+/** True when quotes/apostrophes are evenly paired (i.e. we did not cut inside one). */
+function quotesBalanced(text: string): boolean {
+  return (text.match(/'/g) || []).length % 2 === 0 && (text.match(/"/g) || []).length % 2 === 0;
+}
+
 /**
  * Shorten a title that would overflow search-result width while preserving the
  * leading keyword phrase. `withBrand` accounts for the " | SASSA Help Hub"
@@ -57,7 +76,26 @@ export function clampTitle(raw: string, withBrand = true): string {
   if (!base) return base;
   const budget = TITLE_LIMIT - (withBrand ? BRAND_SUFFIX.length : 0);
   if (base.length <= budget) return base;
+  const head = base.slice(0, budget);
+
+  // Prefer cutting at a deliberate separator when that leaves a substantial
+  // leading phrase ("SASSA SRD Status Check November 2026: Independent Guide…").
+  // A separator that arrives too early is ignored in favour of a word cut.
+  const boundary = lastBoundary(head);
+  if (boundary >= 35) {
+    const atBoundary = tidyEnd(head.slice(0, boundary));
+    if (atBoundary.length >= TITLE_FLOOR) return atBoundary;
+  }
+
   const cut = tidyEnd(trimToBudget(base, budget));
+  // Never publish a title that stops inside a quote ("SASSA Status: 'Alternative
+  // Income"). Fall back to the text before the unmatched quote.
+  if (!quotesBalanced(cut)) {
+    const openQuote = Math.max(cut.lastIndexOf("'"), cut.lastIndexOf('"'));
+    const safe = tidyEnd(cut.slice(0, Math.max(openQuote, 0)));
+    if (safe.length >= TITLE_FLOOR) return safe;
+    return base;
+  }
   return cut.length >= TITLE_FLOOR ? cut : base;
 }
 
@@ -96,9 +134,16 @@ export function buildMetadata(
   const url = `${SITE_CONFIG.url}${overrides.path}`;
   // Titles that already contain the brand name must not also receive the
   // root layout's " | SASSA Help Hub" suffix (which would duplicate it), so
-  // they render as an absolute title and are clamped to the full 60 chars.
-  const titleHasBrand = !!overrides.title && overrides.title.toLowerCase().includes(BRAND_NAME.toLowerCase());
-  const title = overrides.title ? clampTitle(overrides.title, !overrides.noTemplate && !titleHasBrand) : undefined;
+  // they render as an absolute title.
+  const rawTitle = (overrides.title ?? "").trim();
+  const titleHasBrand = !!rawTitle && rawTitle.toLowerCase().includes(BRAND_NAME.toLowerCase());
+  // Always shape the title to the full 60-character width first, then append the
+  // brand suffix only when it still fits. Truncating a good title to make room
+  // for a brand nobody searches for is the worse trade — it produced snippets
+  // like "SASSA Payment Dates November 2026 | Full | SASSA Help Hub".
+  const title = rawTitle ? clampTitle(rawTitle, false) : undefined;
+  const fitsWithBrand = !!title && title.length + BRAND_SUFFIX.length <= TITLE_LIMIT;
+  const absoluteTitle = overrides.noTemplate || titleHasBrand || !fitsWithBrand;
   const description = overrides.description ? clampDescription(overrides.description) : undefined;
   const ogTitle = overrides.ogTitle ? clampTitle(overrides.ogTitle, false) : title;
   const ogDescription = overrides.ogDescription ? clampDescription(overrides.ogDescription) : description;
@@ -107,7 +152,7 @@ export function buildMetadata(
     : { url: `${SITE_CONFIG.url}/logo.png`, width: 790, height: 790, alt: `${SITE_CONFIG.name} logo` };
   return {
     ...(title && {
-      title: overrides.noTemplate || titleHasBrand
+      title: absoluteTitle
         ? { absolute: title }
         : { default: title, template: "%s | SASSA Help Hub" },
     }),

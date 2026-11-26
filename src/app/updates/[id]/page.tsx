@@ -50,8 +50,8 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   }
 
   const url = `https://www.sassahelphub.co.za/updates/${id}`;
-  const socialTitle = update.seoTitle || clampTitle(update.title);
-  const title = update.seoTitle ? { absolute: update.seoTitle } : clampTitle(update.title);
+  const socialTitle = update.seoTitle || clampTitle(update.title, false);
+  const title = { absolute: update.seoTitle || clampTitle(update.title, false) };
   const description = update.metaDescription || clampDescription(update.summary);
   return {
     title,
