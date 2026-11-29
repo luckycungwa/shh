@@ -25,5 +25,9 @@ dist-ssr
 .env
 .next/
 .vercel
+.open-next
+.wrangler
+.dev.vars*
+!.dev.vars.example
 .env*
 *.tsbuildinfo
