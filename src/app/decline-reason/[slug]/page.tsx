@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -13,6 +11,7 @@ import { articleSchema, breadcrumbSchema, howToSchema } from "../../../lib/schem
 import { resolveTemplates } from "../../../lib/canonical-facts";
 import EntityLinks from "../../../components/EntityLinks";
 import { clampTitle, clampDescription } from "../../../lib/seo";
+import { getPublicData } from "@/lib/public-data";
 
 interface DeclineReason {
   slug: string;
@@ -31,13 +30,13 @@ interface DeclineReason {
 }
 
 export function generateStaticParams() {
-  const data: DeclineReason[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/decline-reasons.json"), "utf8"));
+  const data: DeclineReason[] = getPublicData("decline-reasons.json");
   return data.map((r) => ({ slug: r.slug }));
 }
 
 export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const params = await paramsPromise;
-  const data: DeclineReason[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/decline-reasons.json"), "utf8"));
+  const data: DeclineReason[] = getPublicData("decline-reasons.json");
   const reason = data.find((r) => r.slug === params.slug);
   if (!reason) return { title: "Decline Reason Not Found" };
   const url = `https://www.sassahelphub.co.za/decline-reason/${params.slug}`;
@@ -60,7 +59,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
 
 export default async function DeclineReasonPage({ params: paramsPromise }: { params: Promise<{ slug: string }> }) {
   const params = await paramsPromise;
-  const all: DeclineReason[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/decline-reasons.json"), "utf8"));
+  const all: DeclineReason[] = getPublicData("decline-reasons.json");
   const reason = all.find((r) => r.slug === params.slug);
   if (!reason) notFound();
 

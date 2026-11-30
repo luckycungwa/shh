@@ -1,5 +1,3 @@
-﻿import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { Chip, Card, CardBody, Divider, Button } from "@/components/ui/nextui";
@@ -8,6 +6,7 @@ import NextLink from "next/link";
 import JsonLd from "../../components/JsonLd";
 import { buildMetadata } from "../../lib/seo";
 import { faqPageSchema, breadcrumbSchema } from "../../lib/schema";
+import { getPublicData } from "@/lib/public-data";
 
 export const metadata: Metadata = buildMetadata({
   title: "SASSA SRD Appeal Guide: How to Appeal",
@@ -23,11 +22,7 @@ interface AppealPage {
 }
 
 function readAll(): AppealPage[] {
-  try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/appeals.json"), "utf8"));
-  } catch {
-    return [];
-  }
+  return getPublicData("appeals.json");
 }
 
 const faqs = [

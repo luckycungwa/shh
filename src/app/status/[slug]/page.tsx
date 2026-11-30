@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -17,6 +15,7 @@ import { ctaCopyFor } from "../../../lib/affiliate";
 import { resolveTemplates } from "../../../lib/canonical-facts";
 import { nextStepsFor } from "../../../lib/entities";
 import { clampTitle, clampDescription } from "../../../lib/seo";
+import { getPublicData } from "@/lib/public-data";
 
 interface StatusMeaning {
   slug: string;
@@ -46,13 +45,13 @@ const DEFAULT_CHECK_METHODS = [
 ];
 
 export function generateStaticParams() {
-  const data: StatusMeaning[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/status-meanings.json"), "utf8"));
+  const data: StatusMeaning[] = getPublicData("status-meanings.json");
   return data.map((s) => ({ slug: s.slug }));
 }
 
 export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const params = await paramsPromise;
-  const data: StatusMeaning[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/status-meanings.json"), "utf8"));
+  const data: StatusMeaning[] = getPublicData("status-meanings.json");
   const status = data.find((s) => s.slug === params.slug);
   if (!status) return { title: "Status Not Found" };
   const url = `https://www.sassahelphub.co.za/status/${params.slug}`;
@@ -83,7 +82,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
 
 export default async function StatusMeaningPage({ params: paramsPromise }: { params: Promise<{ slug: string }> }) {
   const params = await paramsPromise;
-  const data: StatusMeaning[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/status-meanings.json"), "utf8"));
+  const data: StatusMeaning[] = getPublicData("status-meanings.json");
   const status = data.find((s) => s.slug === params.slug);
   if (!status) notFound();
 

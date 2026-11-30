@@ -1,15 +1,6 @@
-import fs from "fs";
-import path from "path";
 import type { SearchRecord } from "./search";
 import { getActiveTools, TOOL_CLUSTERS } from "./tools/registry";
-
-const readJson = (rel: string): any[] => {
-  try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data", rel), "utf8"));
-  } catch {
-    return [];
-  }
-};
+import { getGrantData, getPublicData, grantDataFiles } from "./public-data";
 
 const clusterLabel = (id: string): string =>
   TOOL_CLUSTERS.find((c) => c.id === id)?.label ?? "Tools";
@@ -40,51 +31,44 @@ export function buildSearchIndex(): SearchRecord[] {
   }
 
   // Guides
-  for (const g of readJson("guides.json")) {
+  for (const g of getPublicData("guides.json")) {
     out.push({ title: g.title, description: g.description || "", url: `/guides/${g.id}`, category: g.category || "Guides" });
   }
 
   // Status meanings
-  for (const s of readJson("status-meanings.json")) {
+  for (const s of getPublicData("status-meanings.json")) {
     out.push({ title: s.title, description: s.description || "", url: `/status/${s.slug}`, category: "Status Meanings" });
   }
 
   // Decline reasons
-  for (const d of readJson("decline-reasons.json")) {
+  for (const d of getPublicData("decline-reasons.json")) {
     out.push({ title: d.title, description: d.description || "", url: `/decline-reason/${d.slug}`, category: "Decline Reasons" });
   }
 
   // Banking methods
-  for (const b of readJson("banking-methods.json")) {
+  for (const b of getPublicData("banking-methods.json")) {
     out.push({ title: b.title, description: b.description || "", url: `/banking/${b.slug}`, category: "Banking & Payments" });
   }
 
   // Appeals
-  for (const a of readJson("appeals.json")) {
+  for (const a of getPublicData("appeals.json")) {
     out.push({ title: a.title, description: a.description || "", url: `/appeals/${a.slug}`, category: "Appeals" });
   }
 
   // Payment dates
-  for (const m of readJson("payment-schedule-forecast.json")) {
+  for (const m of getPublicData("payment-schedule-forecast.json")) {
     out.push({ title: `SASSA Payment Dates — ${m.label}`, description: m.note || "", url: `/dates/${m.month_key}`, category: "Payment Dates" });
   }
 
-  // Grants (files under public/data/grants/*.json)
-  const grantsDir = path.join(process.cwd(), "public/data/grants");
-  try {
-    for (const file of fs.readdirSync(grantsDir)) {
-      if (!file.endsWith(".json")) continue;
-      const arr = readJson(`grants/${file}`);
-      for (const gr of Array.isArray(arr) ? arr : [arr]) {
-        out.push({ title: gr.title, description: gr.description || "", url: `/grants/${gr.slug}`, category: "Grants" });
-      }
+  for (const file of grantDataFiles) {
+    const data = getGrantData(file);
+    for (const gr of Array.isArray(data) ? data : [data]) {
+      out.push({ title: gr.title, description: gr.description || "", url: `/grants/${gr.slug}`, category: "Grants" });
     }
-  } catch {
-    // ignore
   }
 
   // FAQ entries
-  for (const f of readJson("faqs.json")) {
+  for (const f of getPublicData("faqs.json")) {
     out.push({ title: f.question, description: f.answer || "", url: "/faq", category: "FAQs" });
   }
 

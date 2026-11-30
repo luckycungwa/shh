@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { Card, CardBody, Chip, Divider } from "@/components/ui/nextui";
@@ -10,6 +8,7 @@ import { buildMetadata } from "../../lib/seo";
 import { resolveTemplates } from "../../lib/canonical-facts";
 import { faqPageSchema } from "../../lib/schema";
 import { getCurrentYearString } from "../../lib/config";
+import { getPublicData } from "@/lib/public-data";
 
 const curYear = getCurrentYearString();
 
@@ -52,8 +51,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function FAQPage() {
-  const faqsPath = path.join(process.cwd(), "public/data/faqs.json");
-  const faqs: FAQItem[] = JSON.parse(fs.readFileSync(faqsPath, "utf8"));
+  const faqs: FAQItem[] = getPublicData("faqs.json");
 
   const grouped = faqs.reduce<Record<string, FAQItem[]>>((acc, faq) => {
     const cat = faq.category || "other grants";

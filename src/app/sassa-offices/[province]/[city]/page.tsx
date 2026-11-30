@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -11,6 +9,7 @@ import EditorialFooter from "../../../../components/EditorialFooter";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../../../../lib/schema";
 import { isCuratedOfficeCity, officeCitySlug } from "../../../../lib/office-indexation";
 import { clampTitle, clampDescription } from "../../../../lib/seo";
+import { getPublicData } from "@/lib/public-data";
 
 interface OfficeCity {
   id: string;
@@ -45,19 +44,11 @@ const PROVINCE_NAMES: Record<string, string> = {
 };
 
 function readOfficeCities(): OfficeCity[] {
-  try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/officeCities.json"), "utf8"));
-  } catch {
-    return [];
-  }
+  return getPublicData("officeCities.json");
 }
 
 function readProvinces(): ProvinceShort[] {
-  try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/provinces.json"), "utf8"));
-  } catch {
-    return [];
-  }
+  return getPublicData("provinces.json");
 }
 
 export function generateStaticParams() {

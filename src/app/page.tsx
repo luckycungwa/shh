@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import { LinkButton, Chip } from "@/components/ui/nextui";
 import { FaShieldAlt, FaCalendarAlt, FaQuestionCircle, FaArrowRight, FaCreditCard, FaMobileAlt as FaSmartphone, FaFileSignature, FaUserCheck, FaUsers, FaClock, FaCheckCircle, FaRegBell, FaFileAlt } from "react-icons/fa";
@@ -8,6 +6,7 @@ import { getCurrentMonthLabel, getCurrentYearString } from "../lib/config";
 import { buildMetadata } from "../lib/seo";
 import { getFact } from "../lib/canonical-facts";
 import { readForecast, stripRowsFor, srdDisplay, getDisplayedMonth, type MonthSchedule } from "../lib/payment-schedule";
+import { getPublicData } from "../lib/public-data";
 import HeroCarousel from "../components/HeroCarousel";
 
 export const revalidate = 900;
@@ -30,8 +29,7 @@ interface Update {
 }
 
 export default function HomePage() {
-  const updatesPath = path.join(process.cwd(), "public/data/updates.json");
-  const allUpdates: Update[] = JSON.parse(fs.readFileSync(updatesPath, "utf8"));
+  const allUpdates: Update[] = [...getPublicData("updates.json")];
   const updates = allUpdates.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()).filter(u => new Date(u.date) >= new Date(new Date().getFullYear(), new Date().getMonth() - 2, 1)).slice(0, 3);
   if (updates.length < 3) {
     const allSorted = allUpdates.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()).slice(0, 3);

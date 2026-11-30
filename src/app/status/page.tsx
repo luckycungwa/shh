@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { LinkButton, Chip, Card, CardBody, Divider } from "@/components/ui/nextui";
@@ -9,6 +7,7 @@ import JsonLd from "../../components/JsonLd";
 import { buildMetadata } from "../../lib/seo";
 import { getCurrentYearString } from "../../lib/config";
 import { faqPageSchema, breadcrumbSchema } from "../../lib/schema";
+import { getPublicData } from "@/lib/public-data";
 
 const curYear = getCurrentYearString();
 
@@ -28,11 +27,7 @@ interface StatusRecord {
 }
 
 function readStatuses(): StatusRecord[] {
-  try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/status-meanings.json"), "utf8"));
-  } catch {
-    return [];
-  }
+  return getPublicData("status-meanings.json");
 }
 
 const statusMeta: Record<string, { name: string; desc: string; action: string }> = {

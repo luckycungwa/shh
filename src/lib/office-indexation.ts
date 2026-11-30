@@ -1,5 +1,4 @@
-import fs from "fs";
-import path from "path";
+import { getPublicData } from "./public-data";
 
 // Indexation rule for /sassa-offices/[province]/[city] pages (AdSense readiness):
 //
@@ -39,18 +38,10 @@ export function officeCitySlug(city: string): string {
   return slugify(city.replace(/\s*\(.*?\)\s*/g, " ").trim());
 }
 
-function readOfficeCities(): any[] {
-  try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/officeCities.json"), "utf8"));
-  } catch {
-    return [];
-  }
-}
-
 export function isCuratedOfficeCity(provinceSlug: string, citySlug: string): boolean {
   const provinceName = PROVINCE_NAMES[provinceSlug];
   if (!provinceName) return false;
-  return readOfficeCities().some(
+  return getPublicData("officeCities.json").some(
     (c: any) => c.province === provinceName && officeCitySlug(String(c.city || "")) === citySlug
   );
 }

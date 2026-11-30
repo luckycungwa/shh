@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import NextLink from "next/link";
@@ -9,6 +7,7 @@ import StatusMeaningExplorer, { type ExplorerStatus } from "../../../components/
 import { buildMetadata } from "../../../lib/seo";
 import { breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { getFact } from "../../../lib/canonical-facts";
+import { getPublicData } from "@/lib/public-data";
 
 // Appeal windows and contact details come from canonical-facts.json so this
 // page never disagrees with the appeal deadline tool; a missing fact renders
@@ -66,9 +65,7 @@ const preview = (text: string): string => {
 };
 
 function loadStatuses(): ExplorerStatus[] {
-  const rows: StatusMeaningRow[] = JSON.parse(
-    fs.readFileSync(path.join(process.cwd(), "public/data/status-meanings.json"), "utf8")
-  );
+  const rows: StatusMeaningRow[] = getPublicData("status-meanings.json");
   return rows
     .map((r) => ({
       slug: r.slug,

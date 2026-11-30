@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -19,6 +17,7 @@ import { resolveTemplates, getFactMeta } from "../../../lib/canonical-facts";
 import { clampTitle, clampDescription } from "../../../lib/seo";
 import { type AffiliateVertical, ctaCopyFor } from "../../../lib/affiliate";
 import { type NextStepItem } from "../../../components/affiliate/NextStepCard";
+import { getGrantData, grantDataFiles } from "@/lib/public-data";
 
 interface GrantFaq {
   q: string;
@@ -54,16 +53,13 @@ interface GrantData {
 }
 
 export async function generateStaticParams() {
-  const grantsDir = path.join(process.cwd(), "public/data/grants");
-  const files = fs.readdirSync(grantsDir).filter((f) => f.endsWith(".json"));
-  return files.map((f) => ({ slug: f.replace(".json", "") }));
+  return grantDataFiles.map((file) => ({ slug: file.replace(".json", "") }));
 }
 
 export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const params = await paramsPromise;
   try {
-    const filePath = path.join(process.cwd(), "public/data/grants", `${params.slug}.json`);
-    const data: GrantData = JSON.parse(fs.readFileSync(filePath, "utf8"));
+    const data: GrantData = getGrantData(`${params.slug}.json`);
     const url = `https://www.sassahelphub.co.za/grants/${params.slug}`;
     const title = clampTitle(resolveTemplates(data.title));
     const description = clampDescription(resolveTemplates(data.description));
@@ -97,8 +93,7 @@ export default async function GrantGuidePage({ params: paramsPromise }: { params
   const params = await paramsPromise;
   let data: GrantData;
   try {
-    const filePath = path.join(process.cwd(), "public/data/grants", `${params.slug}.json`);
-    data = JSON.parse(fs.readFileSync(filePath, "utf8"));
+    data = getGrantData(`${params.slug}.json`);
   } catch {
     notFound();
   }

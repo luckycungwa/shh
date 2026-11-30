@@ -102,10 +102,10 @@ export default function NavbarComponent() {
         <NavbarBrand>
           <NextLink href="/" className="flex items-center gap-2">
             <Image src="/logo.png" alt="SASSA Help Hub Logo" width={32} height={32} className="rounded ring-2 ring-primary-gold/20" />
-            {/* <p className="font-bold text-inherit hidden sm:block">
+            <p className="font-bold text-inherit hidden sm:block">
               <span className="text-primary-black dark:text-white">SASSA</span>
               <span className="text-primary-gold"> Help Hub</span>
-            </p> */}
+            </p>
           </NextLink>
         </NavbarBrand>
       </NavbarContent>

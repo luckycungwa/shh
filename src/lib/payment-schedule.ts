@@ -1,5 +1,4 @@
-import fs from "fs";
-import path from "path";
+import { getPublicData } from "./public-data";
 
 export interface GrantDateRow {
   date: string;
@@ -24,7 +23,7 @@ export interface MonthSchedule {
 }
 
 export function readForecast(): MonthSchedule[] {
-  return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/payment-schedule-forecast.json"), "utf8"));
+  return getPublicData("payment-schedule-forecast.json");
 }
 
 // SRD R370 dates are only officially announced around the 20th of the target

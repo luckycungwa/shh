@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { LinkButton, Chip, Card, CardBody, Divider } from "@/components/ui/nextui";
@@ -8,6 +6,7 @@ import NextLink from "next/link";
 import JsonLd from "../../components/JsonLd";
 import { buildMetadata } from "../../lib/seo";
 import { faqPageSchema, breadcrumbSchema } from "../../lib/schema";
+import { getPublicData } from "@/lib/public-data";
 
 export const metadata: Metadata = buildMetadata({
   title: "SASSA Banking & Payment Methods — How to Receive Your Grant",
@@ -23,11 +22,7 @@ interface BankingMethod {
 }
 
 function readAll(): BankingMethod[] {
-  try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/banking-methods.json"), "utf8"));
-  } catch {
-    return [];
-  }
+  return getPublicData("banking-methods.json");
 }
 
 const categoryMeta: Record<string, { group: string; tag: string; summary: string }> = {

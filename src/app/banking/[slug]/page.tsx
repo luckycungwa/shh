@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -15,6 +13,7 @@ import EntityLinks from "../../../components/EntityLinks";
 import { articleSchema, breadcrumbSchema, faqPageSchema, howToSchema } from "../../../lib/schema";
 import { nextStepsFor } from "../../../lib/entities";
 import { clampTitle, clampDescription } from "../../../lib/seo";
+import { getPublicData } from "@/lib/public-data";
 
 interface BankingMethod {
   slug: string;
@@ -35,7 +34,7 @@ interface BankingMethod {
 }
 
 function readAll(): BankingMethod[] {
-  return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/banking-methods.json"), "utf8"));
+  return getPublicData("banking-methods.json");
 }
 
 export function generateStaticParams() {

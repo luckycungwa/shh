@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { LinkCard, LinkButton, Card, CardHeader, CardBody, Chip, Divider } from "@/components/ui/nextui";
@@ -9,6 +7,7 @@ import JsonLd from "../../components/JsonLd";
 import { buildMetadata } from "../../lib/seo";
 import { getCurrentYearString } from "../../lib/config";
 import { faqPageSchema } from "../../lib/schema";
+import { getPublicData } from "@/lib/public-data";
 
 const curYear = getCurrentYearString();
 
@@ -49,8 +48,7 @@ const faqs = [
 
 export default async function GuidesListPage({ searchParams }: { searchParams?: Promise<{ cat?: string }> }) {
   const query = await searchParams;
-  const guidesPath = path.join(process.cwd(), "public/data/guides.json");
-  const guides: Guide[] = JSON.parse(fs.readFileSync(guidesPath, "utf8"));
+  const guides: Guide[] = getPublicData("guides.json");
 
   const active = (query && query.cat) || "all";
   const filteredGuides = active === "all" ? guides : guides.filter((g) => g.category === active);

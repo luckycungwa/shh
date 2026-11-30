@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import { Metadata } from "next";
 import { LinkButton, LinkCard, Avatar, Card, CardBody, Divider, Button, Breadcrumbs, BreadcrumbItem, Chip } from "@/components/ui/nextui";
@@ -13,6 +11,7 @@ import { faqPageSchema } from "../../../lib/schema";
 import { resolveTemplates } from "../../../lib/canonical-facts";
 import { clampTitle, clampDescription } from "../../../lib/seo";
 import AdNetworkLoader from "../../../components/AdNetworkLoader";
+import { getPublicData } from "@/lib/public-data";
 
 interface Update {
   id: string;
@@ -31,16 +30,14 @@ interface Update {
 }
 
 export async function generateStaticParams() {
-  const updatesPath = path.join(process.cwd(), "public/data/updates.json");
-  const updates: Update[] = JSON.parse(fs.readFileSync(updatesPath, "utf8"));
+  const updates: Update[] = getPublicData("updates.json");
   return updates.map((update) => ({ id: update.id }));
 }
 
 export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const params = await paramsPromise;
   const { id } = params;
-  const updatesPath = path.join(process.cwd(), "public/data/updates.json");
-  const updates: Update[] = JSON.parse(fs.readFileSync(updatesPath, "utf8"));
+  const updates: Update[] = getPublicData("updates.json");
   const update = updates.find((u) => u.id === id);
 
   if (!update) {
@@ -81,8 +78,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
 export default async function UpdatePage({ params: paramsPromise }: { params: Promise<{ id: string }> }) {
   const params = await paramsPromise;
   const { id } = params;
-  const updatesPath = path.join(process.cwd(), "public/data/updates.json");
-  const updates: Update[] = JSON.parse(fs.readFileSync(updatesPath, "utf8"));
+  const updates: Update[] = getPublicData("updates.json");
   const update = updates.find((u) => u.id === id);
 
   if (!update) notFound();

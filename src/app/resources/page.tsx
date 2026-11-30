@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { LinkButton, Card, CardHeader, CardBody, Button, Chip, Divider, Input } from "@/components/ui/nextui";
@@ -9,6 +7,7 @@ import JsonLd from "../../components/JsonLd";
 import { buildMetadata } from "../../lib/seo";
 import { faqPageSchema, governmentOfficeSchema } from "../../lib/schema";
 import { SITE_CONFIG } from "../../lib/config";
+import { getPublicData } from "@/lib/public-data";
 
 export const metadata: Metadata = buildMetadata({
   title: "SASSA Office Locator — Find Offices Near You",
@@ -32,8 +31,7 @@ const faqs = [
 ];
 
 export default function ResourcesPage() {
-  const officesPath = path.join(process.cwd(), "public/data/resources.json");
-  const allOffices: Office[] = JSON.parse(fs.readFileSync(officesPath, "utf8"));
+  const allOffices: Office[] = getPublicData("resources.json");
 
   const provinces = Array.from(new Set(allOffices.map(o => o.province)));
 

@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -11,6 +9,7 @@ import EditorialFooter from "../../../components/EditorialFooter";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { clampTitle, clampDescription } from "../../../lib/seo";
 import { officeCitySlug } from "../../../lib/office-indexation";
+import { getPublicData } from "@/lib/public-data";
 
 interface Province {
   slug: string;
@@ -27,7 +26,7 @@ interface Province {
 }
 
 function readProvinces(): Province[] {
-  return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/provinces.json"), "utf8"));
+  return getPublicData("provinces.json");
 }
 
 export function generateStaticParams() {

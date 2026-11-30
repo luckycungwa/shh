@@ -22,7 +22,7 @@ Method: repository source inspection + live `robots.txt` and `sitemap.xml` fetch
 | Framework | Next.js 14 (App Router), React 18, TypeScript |
 | UI | NextUI, Tailwind CSS, framer-motion, lucide-react, react-icons |
 | Content rendering | `react-markdown` + `rehype-slug` (updates only) |
-| Content store | **File-based JSON** in `public/data/*.json` — read at build time with `fs.readFileSync`. No CMS, no DB, no API. |
+| Content store | **File-based JSON** in `public/data/*.json` — statically imported into server bundles at build time. No CMS, no DB, no API. |
 | Build | `npm run build` (`next build`) — mostly static prerender (`○ Static`, `● SSG`), middleware dynamic |
 | Validation | `npm run validate:content` (`scripts/validate-content.mjs`), `npm run lint` (eslint) |
 | Dev | `npm run dev` → `next dev -H 127.0.0.1 -p 4000` |

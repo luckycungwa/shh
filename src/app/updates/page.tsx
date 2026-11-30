@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import { Metadata } from "next";
 import { buildMetadata } from "../../lib/seo";
@@ -10,6 +8,7 @@ import { getCurrentYearString } from "../../lib/config";
 import { isIndexableUpdate } from "../../lib/updates";
 import JsonLd from "../../components/JsonLd";
 import { breadcrumbSchema } from "../../lib/schema";
+import { getPublicData } from "@/lib/public-data";
 
 const curYear = getCurrentYearString();
 
@@ -29,8 +28,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function UpdatesListPage() {
-  const updatesPath = path.join(process.cwd(), "public/data/updates.json");
-  const updates: Update[] = JSON.parse(fs.readFileSync(updatesPath, "utf8"));
+  const updates: Update[] = getPublicData("updates.json");
 
   const filtered = updates
     .filter((u: any) => isIndexableUpdate(u))

@@ -1,6 +1,4 @@
 import React from "react";
-import fs from "fs";
-import path from "path";
 import type { Metadata } from "next";
 import { Chip, Divider } from "@/components/ui/nextui";
 import { FaMapMarkerAlt, FaPhone, FaClock, FaSearch } from "react-icons/fa";
@@ -10,6 +8,7 @@ import EditorialFooter from "../../components/EditorialFooter";
 import { breadcrumbSchema } from "../../lib/schema";
 import { buildMetadata } from "../../lib/seo";
 import { getCurrentYearString } from "../../lib/config";
+import { getPublicData } from "@/lib/public-data";
 
 export const metadata: Metadata = buildMetadata({
   title: `SASSA Offices by Province: Contact Details & Locations ${getCurrentYearString()}`,
@@ -33,9 +32,7 @@ interface ProvinceDirectory {
   offices: ProvinceOffice[];
 }
 
-const provinces: ProvinceDirectory[] = JSON.parse(
-  fs.readFileSync(path.join(process.cwd(), "public/data/provinces.json"), "utf8")
-).map((p: any) => ({
+const provinces: ProvinceDirectory[] = getPublicData("provinces.json").map((p: any) => ({
   name: p.name,
   capital: p.capital,
   description: p.description,

@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { Card, CardHeader, CardBody, Chip, Divider, Button } from "@/components/ui/nextui";
@@ -10,6 +8,7 @@ import { getCurrentYearString } from "../../lib/config";
 import { breadcrumbSchema } from "../../lib/schema";
 import { getFact } from "../../lib/canonical-facts";
 import JsonLd from "../../components/JsonLd";
+import { getPublicData } from "@/lib/public-data";
 
 // The fraud hotline comes from canonical-facts.json so this page can never
 // disagree with the tools or the FAQ pages; a missing fact drops the number
@@ -38,8 +37,7 @@ interface Scam {
 }
 
 export default function ScamAlertPage() {
-  const scamsPath = path.join(process.cwd(), "public/data/scams.json");
-  const scams: Scam[] = JSON.parse(fs.readFileSync(scamsPath, "utf8"));
+  const scams: Scam[] = getPublicData("scams.json");
 
   return (
     <div className="max-w-7xl mx-auto px-6 py-16">

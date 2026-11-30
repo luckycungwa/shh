@@ -47,6 +47,17 @@ test('page route props use Promise types', () => {
   assert.deepEqual(violations, []);
 });
 
+test('server source does not read public data from the runtime filesystem', () => {
+  const violations = [];
+  for (const file of sources('src')) {
+    const text = readFileSync(file, 'utf8');
+    if (/fs\.(?:readFileSync|readdirSync)\s*\(/.test(text) && /public[\\/]data/.test(text)) {
+      violations.push(file);
+    }
+  }
+  assert.deepEqual(violations, [], 'Bundle public/data JSON through static imports');
+});
+
 test('server pages do not pass component functions through the as prop', () => {
   const violations = [];
   for (const file of sources('src/app').filter((file) => file.endsWith('/page.tsx'))) {

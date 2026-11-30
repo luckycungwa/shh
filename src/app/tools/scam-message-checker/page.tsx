@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { FaExclamationTriangle } from "react-icons/fa";
@@ -9,6 +7,7 @@ import ScamMessageChecker from "../../../components/tools/ScamMessageChecker";
 import { buildMetadata } from "../../../lib/seo";
 import { breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { getFact } from "../../../lib/canonical-facts";
+import { getPublicData } from "@/lib/public-data";
 
 // Contact details and the official status channels come from
 // canonical-facts.json so this page can never disagree with the other tools; a
@@ -71,12 +70,8 @@ interface KnownScam {
 }
 
 export default function ScamMessageCheckerPage() {
-  const prevention = JSON.parse(
-    fs.readFileSync(path.join(process.cwd(), "public/data/scamPrevention.json"), "utf8")
-  ) as { redFlags: RedFlagsContent };
-  const known = JSON.parse(
-    fs.readFileSync(path.join(process.cwd(), "public/data/newScams.json"), "utf8")
-  ) as KnownScam[];
+  const prevention = getPublicData("scamPrevention.json") as { redFlags: RedFlagsContent };
+  const known = getPublicData("newScams.json") as KnownScam[];
   const recent = [...known].sort((a, b) => b.reportedDate.localeCompare(a.reportedDate));
 
   return (

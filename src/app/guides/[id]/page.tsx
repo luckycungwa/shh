@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import { Metadata } from "next";
 import { LinkButton, Card, CardBody, Button, Breadcrumbs, BreadcrumbItem, Chip, Avatar } from "@/components/ui/nextui";
@@ -20,6 +18,7 @@ import { type AffiliateVertical, ctaCopyFor } from "../../../lib/affiliate";
 import { type NextStepItem } from "../../../components/affiliate/NextStepCard";
 import { guideNextSteps } from "../../../lib/entities";
 import { clampTitle, clampDescription } from "../../../lib/seo";
+import { getPublicData } from "@/lib/public-data";
 
 interface GuideStep {
   title: string;
@@ -53,16 +52,14 @@ interface Guide {
 }
 
 export async function generateStaticParams() {
-  const guidesPath = path.join(process.cwd(), "public/data/guides.json");
-  const guides: Guide[] = JSON.parse(fs.readFileSync(guidesPath, "utf8"));
+  const guides: Guide[] = getPublicData("guides.json");
   return guides.map((guide) => ({ id: guide.id }));
 }
 
 export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const params = await paramsPromise;
   const { id } = params;
-  const guidesPath = path.join(process.cwd(), "public/data/guides.json");
-  const guides: Guide[] = JSON.parse(fs.readFileSync(guidesPath, "utf8"));
+  const guides: Guide[] = getPublicData("guides.json");
   const guide = guides.find((g) => g.id === id);
 
   if (!guide) {
@@ -102,8 +99,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
 export default async function GuidePage({ params: paramsPromise }: { params: Promise<{ id: string }> }) {
   const params = await paramsPromise;
   const { id } = params;
-  const guidesPath = path.join(process.cwd(), "public/data/guides.json");
-  const guides: Guide[] = JSON.parse(fs.readFileSync(guidesPath, "utf8"));
+  const guides: Guide[] = getPublicData("guides.json");
   const guide = guides.find((g) => g.id === id);
 
   if (!guide) notFound();

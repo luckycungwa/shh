@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -22,6 +20,7 @@ import { resolveTemplates, getFact } from "../../../lib/canonical-facts";
 import { getCurrentYearString } from "../../../lib/config";
 import NextLink from "next/link";
 import { clampTitle, clampDescription } from "../../../lib/seo";
+import { getPublicData } from "@/lib/public-data";
 
 interface RegionalOffice {
   town: string;
@@ -62,13 +61,13 @@ const grants = [
 ];
 
 export function generateStaticParams() {
-  const data: Province[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/provinces.json"), "utf8"));
+  const data: Province[] = getPublicData("provinces.json");
   return data.map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const params = await paramsPromise;
-  const data: Province[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/provinces.json"), "utf8"));
+  const data: Province[] = getPublicData("provinces.json");
   const province = data.find((p) => p.slug === params.slug);
   if (!province) return { title: "Province Not Found" };
   const url = `https://www.sassahelphub.co.za/province/${params.slug}`;
@@ -99,7 +98,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
 
 export default async function ProvincePage({ params: paramsPromise }: { params: Promise<{ slug: string }> }) {
   const params = await paramsPromise;
-  const all: Province[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/provinces.json"), "utf8"));
+  const all: Province[] = getPublicData("provinces.json");
   const province = all.find((p) => p.slug === params.slug);
   if (!province) notFound();
 

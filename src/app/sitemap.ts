@@ -1,21 +1,12 @@
-import fs from "fs";
-import path from "path";
 import { getActiveTools } from "../lib/tools/registry";
 import { isIndexableUpdate } from "../lib/updates";
 import { officeCitySlug } from "../lib/office-indexation";
+import { getGrantData, getPublicData, grantDataFiles } from "../lib/public-data";
 
 const BASE_URL = "https://www.sassahelphub.co.za";
 
 function mostRecentDate(dates: string[]): string {
   return dates.filter(Boolean).sort().reverse()[0] || new Date().toISOString().split("T")[0];
-}
-
-function readJson(filePath: string): any[] {
-  try {
-    return JSON.parse(fs.readFileSync(filePath, "utf8"));
-  } catch {
-    return [];
-  }
 }
 
 export default async function sitemap() {
@@ -54,22 +45,14 @@ export default async function sitemap() {
     ...eaatPages.map((p) => ({ path: p, priority: 0.5 as const, changeFreq: "yearly" as const })),
   ];
 
-  const updates = readJson(path.join(process.cwd(), "public/data/updates.json"));
-  const guides = readJson(path.join(process.cwd(), "public/data/guides.json"));
-  const grantsDir = path.join(process.cwd(), "public/data/grants");
-  let grantFiles: string[] = [];
-  try { grantFiles = fs.readdirSync(grantsDir).filter((f) => f.endsWith(".json")); } catch { grantFiles = []; }
-
-  const faqs = readJson(path.join(process.cwd(), "public/data/faqs.json"));
+  const updates = getPublicData("updates.json");
+  const guides = getPublicData("guides.json");
+  const grantFiles = grantDataFiles;
+  const faqs = getPublicData("faqs.json");
 
   const updateDates = updates.map((u: any) => u.date).filter(Boolean);
   const guideDates = guides.map((g: any) => g.lastUpdated).filter(Boolean);
-  const grantDates = grantFiles.map((f: string) => {
-    try {
-      const d = JSON.parse(fs.readFileSync(path.join(grantsDir, f), "utf8"));
-      return d.last_updated;
-    } catch { return null; }
-  }).filter(Boolean);
+  const grantDates = grantFiles.map((f) => getGrantData(f).last_updated).filter(Boolean);
   const faqDates = faqs.map((f: any) => f.lastUpdated).filter(Boolean);
   const updateListDate = mostRecentDate(updateDates);
   const guideListDate = mostRecentDate(guideDates);
@@ -86,10 +69,8 @@ export default async function sitemap() {
   ];
   const grantMods: Record<string, string> = {};
   grantFiles.forEach((f) => {
-    try {
-      const d = JSON.parse(fs.readFileSync(path.join(grantsDir, f), "utf8"));
-      if (d.last_updated) grantMods[d.slug?.replace("grants/", "") || f.replace(".json", "")] = d.last_updated;
-    } catch {}
+    const d = getGrantData(f);
+    if (d.last_updated) grantMods[d.slug?.replace("grants/", "") || f.replace(".json", "")] = d.last_updated;
   });
   const grantUrls = grantSlugs.map((s) => ({
     path: `/grants/${s}`,
@@ -98,7 +79,7 @@ export default async function sitemap() {
     changeFreq: "monthly" as const,
   }));
 
-  const statusData = readJson(path.join(process.cwd(), "public/data/status-meanings.json"));
+  const statusData = getPublicData("status-meanings.json");
   const statusSlugs = statusData.length
     ? statusData.map((s: any) => s.slug)
     : ["application-complete", "pending", "bank-details-pending", "identity-verification", "referred", "means-test-failed", "approved", "declined", "appeal-pending", "paid"];
@@ -110,28 +91,26 @@ export default async function sitemap() {
     "mpumalanga", "north-west", "northern-cape", "western-cape",
   ];
   let provinceMod = statusMod;
-  try {
-    const provinces = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/provinces.json"), "utf8"));
-    const pDates = provinces.map((p: any) => p.last_updated).filter(Boolean);
-    if (pDates.length) provinceMod = mostRecentDate(pDates);
-  } catch {}
+  const provinces = getPublicData("provinces.json");
+  const pDates = provinces.map((p: any) => p.last_updated).filter(Boolean);
+  if (pDates.length) provinceMod = mostRecentDate(pDates);
 
-  const declineData = readJson(path.join(process.cwd(), "public/data/decline-reasons.json"));
+  const declineData = getPublicData("decline-reasons.json");
   const declineSlugs = declineData.length
     ? declineData.map((d: any) => d.slug)
     : ["income-source-detected", "identity-verification-failed", "uif-registered", "nsfas-registered", "existing-sassa-grant", "government-payroll", "age-outside-range", "deceased-dha-record"];
 
-  const bankingData = readJson(path.join(process.cwd(), "public/data/banking-methods.json"));
+  const bankingData = getPublicData("banking-methods.json");
   const bankingSlugs = bankingData.map((b: any) => b.slug).filter(Boolean);
   const bankingMod = bankingData.filter((b: any) => b.last_updated).map((b: any) => b.last_updated);
   const bankingLastMod = bankingMod.length ? mostRecentDate(bankingMod) : statusMod;
 
-  const appealsData = readJson(path.join(process.cwd(), "public/data/appeals.json"));
+  const appealsData = getPublicData("appeals.json");
   const appealSlugs = appealsData.map((a: any) => a.slug).filter(Boolean);
   const appealMod = appealsData.filter((a: any) => a.last_updated).map((a: any) => a.last_updated);
   const appealLastMod = appealMod.length ? mostRecentDate(appealMod) : statusMod;
 
-  const scheduleData = readJson(path.join(process.cwd(), "public/data/payment-schedule-forecast.json"));
+  const scheduleData = getPublicData("payment-schedule-forecast.json");
   const scheduleKeys = scheduleData.map((s: any) => s.month_key).filter(Boolean);
   // Each month's page reflects that month's verified schedule, so use its own
   // lastVerified date rather than one shared status date.
@@ -140,7 +119,7 @@ export default async function sitemap() {
     if (s.month_key && s.governance?.lastVerified) scheduleMods[s.month_key] = s.governance.lastVerified;
   }
 
-  const officeCities = readJson(path.join(process.cwd(), "public/data/officeCities.json"));
+  const officeCities = getPublicData("officeCities.json");
   const provinceNameToSlug: Record<string, string> = {
     "Eastern Cape": "eastern-cape", "Free State": "free-state", "Gauteng": "gauteng",
     "KwaZulu-Natal": "kwazulu-natal", "Limpopo": "limpopo", "Mpumalanga": "mpumalanga",
@@ -161,17 +140,14 @@ export default async function sitemap() {
     }
   }
   for (const p of provinceSlugs) {
-    try {
-      const provinces = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/provinces.json"), "utf8"));
-      const prov = provinces.find((x: any) => x.slug === p);
-      if (prov) {
-        officePaths.add(`/sassa-offices/${p}`);
-        [...(prov.main_offices || []), ...(prov.district_offices || [])].forEach((o: any) => {
-          const cityPath = `/sassa-offices/${p}/${officeCitySlug(o.town)}`;
-          if (curatedCityPaths.has(cityPath)) officePaths.add(cityPath);
-        });
-      }
-    } catch {}
+    const prov = provinces.find((x: any) => x.slug === p);
+    if (prov) {
+      officePaths.add(`/sassa-offices/${p}`);
+      [...(prov.main_offices || []), ...(prov.district_offices || [])].forEach((o: any) => {
+        const cityPath = `/sassa-offices/${p}/${officeCitySlug(o.town)}`;
+        if (curatedCityPaths.has(cityPath)) officePaths.add(cityPath);
+      });
+    }
   }
 
   const staticUrls = staticPages.map((p) => {
