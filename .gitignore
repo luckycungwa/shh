@@ -31,3 +31,4 @@ dist-ssr
 !.dev.vars.example
 .env*
 *.tsbuildinfo
+.netlify/
