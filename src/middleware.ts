@@ -3,17 +3,20 @@ import type { NextRequest } from 'next/server'
 
 export function middleware(request: NextRequest) {
   const host = request.headers.get('host') || ''
-  const isWww = host.startsWith('www.')
+  const hostname = host.split(':')[0]
+  const isWww = hostname.startsWith('www.')
+  const isLocal = hostname === 'localhost' || hostname === '127.0.0.1'
+  const isWorkersDev = hostname.endsWith('.workers.dev')
 
   const url = new URL(request.url)
 
-  if (!isWww && !host.includes('localhost')) {
+  if (!isWww && !isLocal && !isWorkersDev) {
     url.host = `www.${host}`
     url.protocol = 'https:'
     return NextResponse.redirect(url, 301)
   }
 
-  if (url.protocol === 'http:' && !host.includes('localhost')) {
+  if (url.protocol === 'http:' && !isLocal) {
     url.protocol = 'https:'
     return NextResponse.redirect(url, 301)
   }
