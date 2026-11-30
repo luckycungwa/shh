@@ -18,7 +18,7 @@ interface Update {
   summary: string;
   date: string;
   type: string;
-  urgent: boolean;
+  urgent?: boolean;
 }
 
 export const metadata: Metadata = buildMetadata({
