@@ -16,8 +16,8 @@ interface OfficeCity {
   name: string;
   city: string;
   province: string;
-  address: string;
-  phone: string;
+  address?: string;
+  phone?: string;
   description: string;
   localTips: string[];
   verified?: boolean;
@@ -27,8 +27,8 @@ interface ProvinceShort {
   slug: string;
   name: string;
   capital: string;
-  main_offices: { town: string; address: string; phone: string; verified?: boolean }[];
-  district_offices: { town: string; address: string; phone: string; verified?: boolean }[];
+  main_offices: { town: string; address?: string; phone?: string; verified?: boolean }[];
+  district_offices: { town: string; address?: string; phone?: string; verified?: boolean }[];
 }
 
 const PROVINCE_NAMES: Record<string, string> = {
