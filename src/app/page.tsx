@@ -25,7 +25,7 @@ interface Update {
   summary: string;
   date: string;
   type: string;
-  urgent: boolean;
+  urgent?: boolean;
 }
 
 export default function HomePage() {
