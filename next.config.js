@@ -2,7 +2,10 @@
 const nextConfig = {
   reactStrictMode: true,
   images: {
-    domains: ['www.sassahelphub.co.za', 'images.unsplash.com'],
+    remotePatterns: [
+      { protocol: 'https', hostname: 'www.sassahelphub.co.za' },
+      { protocol: 'https', hostname: 'images.unsplash.com' },
+    ],
   },
   async headers() {
     return [
@@ -106,4 +109,3 @@ const nextConfig = {
 
 export default nextConfig;
 
-import('@opennextjs/cloudflare').then(m => m.initOpenNextCloudflareForDev());
