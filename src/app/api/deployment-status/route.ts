@@ -1,11 +1,11 @@
 export const dynamic = "force-dynamic";
 
-export function GET() {
-  const commit = process.env.VERCEL_GIT_COMMIT_SHA;
+const commit = process.env.NEXT_PUBLIC_BUILD_COMMIT_SHA;
 
+export function GET() {
   if (!commit) {
     return Response.json(
-      { error: "Vercel deployment commit SHA is unavailable" },
+      { error: "Cloudflare deployment commit SHA is unavailable" },
       { status: 503, headers: { "Cache-Control": "no-store" } },
     );
   }
