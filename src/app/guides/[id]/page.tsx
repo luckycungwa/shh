@@ -14,7 +14,7 @@ import EntityLinks from "../../../components/EntityLinks";
 import { howToSchema, faqPageSchema, breadcrumbSchema } from "../../../lib/schema";
 import { SITE_CONFIG } from "../../../lib/config";
 import { resolveTemplates } from "../../../lib/canonical-facts";
-import { type AffiliateVertical, ctaCopyFor } from "../../../lib/affiliate";
+import { type AffiliateVertical, ctaCopyFor, isAffiliateVertical } from "../../../lib/affiliate";
 import { type NextStepItem } from "../../../components/affiliate/NextStepCard";
 import { guideNextSteps } from "../../../lib/entities";
 import { clampTitle, clampDescription } from "../../../lib/seo";
@@ -47,7 +47,7 @@ interface Guide {
   author: string;
   relatedLinks?: { title: string; url: string; isExternal: boolean }[];
   sources?: { title: string; url: string }[];
-  monetization?: { vertical: AffiliateVertical };
+  monetization?: { vertical: string };
   nextSteps?: NextStepItem[];
 }
 
@@ -292,11 +292,12 @@ export default async function GuidePage({ params: paramsPromise }: { params: Pro
 
             <AdNetworkLoader />
 
-            {guide.monetization && (() => {
-              const copy = ctaCopyFor(guide.monetization!.vertical);
+            {isAffiliateVertical(guide.monetization?.vertical) && (() => {
+              const vertical = guide.monetization!.vertical as AffiliateVertical;
+              const copy = ctaCopyFor(vertical);
               return (
                 <AffiliateCTA
-                  vertical={guide.monetization!.vertical}
+                  vertical={vertical}
                   pagePath={`/guides/${id}`}
                   title={copy.title}
                   description={copy.description}
