@@ -15,7 +15,7 @@ import ComparisonTable from "../../../components/affiliate/ComparisonTable";
 import { breadcrumbSchema, articleSchema, faqPageSchema } from "../../../lib/schema";
 import { resolveTemplates, getFactMeta } from "../../../lib/canonical-facts";
 import { clampTitle, clampDescription } from "../../../lib/seo";
-import { type AffiliateVertical, ctaCopyFor } from "../../../lib/affiliate";
+import { type AffiliateVertical, ctaCopyFor, isAffiliateVertical } from "../../../lib/affiliate";
 import { type NextStepItem } from "../../../components/affiliate/NextStepCard";
 import { getGrantData, grantDataFiles } from "@/lib/public-data";
 
@@ -48,7 +48,7 @@ interface GrantData {
   sources: string[];
   related: string[];
   sections: GrantSection[];
-  monetization?: { vertical: AffiliateVertical };
+  monetization?: { vertical: string };
   nextSteps?: NextStepItem[];
 }
 
@@ -253,11 +253,12 @@ export default async function GrantGuidePage({ params: paramsPromise }: { params
 
           <AdNetworkLoader />
 
-          {data.monetization && (() => {
-            const copy = ctaCopyFor(data.monetization!.vertical);
+          {isAffiliateVertical(data.monetization?.vertical) && (() => {
+            const vertical = data.monetization!.vertical as AffiliateVertical;
+            const copy = ctaCopyFor(vertical);
             return (
               <AffiliateCTA
-                vertical={data.monetization!.vertical}
+                vertical={vertical}
                 pagePath={`/grants/${data.slug}`}
                 title={copy.title}
                 description={copy.description}
