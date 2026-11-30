@@ -20,12 +20,12 @@ interface Update {
   content: string;
   date: string;
   type: string;
-  urgent: boolean;
+  urgent?: boolean;
   noindex?: boolean;
   author?: string;
   seoTitle?: string;
   metaDescription?: string;
-  sources?: { title: string; url: string }[];
+  sources?: string[];
   faqs?: { q: string; a: string }[];
 }
 
