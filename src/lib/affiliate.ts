@@ -8,6 +8,10 @@
 
 export type AffiliateVertical = "banking" | "mobile" | "education" | "insurance" | "finance";
 
+export function isAffiliateVertical(value: unknown): value is AffiliateVertical {
+  return value === "banking" || value === "mobile" || value === "education" || value === "insurance" || value === "finance";
+}
+
 const VERTICAL_ENV_PREFIX: Record<AffiliateVertical, string> = {
   banking: "NEXT_PUBLIC_AFFILIATE_BANK",
   mobile: "NEXT_PUBLIC_AFFILIATE_MOBILE",
