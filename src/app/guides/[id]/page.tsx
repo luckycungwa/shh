@@ -45,7 +45,7 @@ interface Guide {
   tags: string[];
   lastUpdated: string;
   author: string;
-  relatedLinks?: { title: string; url: string; isExternal: boolean }[];
+  relatedLinks?: { title: string; url: string; isExternal?: boolean }[];
   sources?: { title: string; url: string }[];
   monetization?: { vertical: string };
   nextSteps?: NextStepItem[];
