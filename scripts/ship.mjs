@@ -10,8 +10,8 @@
  *   2. Runs content validation, lint, tests and the production build.
  *   3. Commits everything (build artifacts are gitignored) with your message.
  *   4. Pushes to origin/main.
- *   5. Polls the commit status until Vercel reports success or failure.
- *   6. Runs the production-freshness check against the deployed commit.
+ *   5. If PRODUCTION_URL is set, waits for that deployment to serve the commit
+ *      and runs the production-freshness check against it.
  *
  * Exits non-zero on any failure, so it is safe to chain in CI or a terminal.
  */
@@ -20,8 +20,6 @@ import fs from "node:fs";
 import path from "node:path";
 
 const REPO = process.cwd();
-const MAX_WAIT_MS = 15 * 60 * 1000;
-const POLL_MS = 15 * 1000;
 
 // Windows resolves `npm` to npm.cmd, which needs a shell. Calling npm's JS entry
 // point through the current node binary avoids that and keeps output warning-free.
@@ -124,58 +122,26 @@ const sha = out("git", ["rev-parse", "HEAD"]);
 step(`Push ${sha.slice(0, 7)} to origin/main`);
 run("git", ["push", "origin", "main"]);
 
-// ---- wait for Vercel ------------------------------------------------------
-step("Waiting for the Vercel deployment");
-const api = `https://api.github.com/repos/${out("git", [
-  "remote",
-  "get-url",
-  "origin",
-])
-  .replace(/^.*github\.com[:/]/, "")
-  .replace(/\.git$/, "")}/commits/${sha}/status`;
-
-const started = Date.now();
-let state = "pending";
-let statuses = [];
-
-while (Date.now() - started < MAX_WAIT_MS) {
-  try {
-    const res = await fetch(api, {
-      headers: { "User-Agent": "shh-ship", Accept: "application/vnd.github+json" },
-    });
-    if (res.ok) {
-      const body = await res.json();
-      state = body.state;
-      statuses = body.statuses || [];
-      const summary = statuses.map((s) => `${s.context}=${s.state}`).join(", ");
-      console.log(`  ${new Date().toISOString().slice(11, 19)}  ${state}  ${summary}`);
-      if (state !== "pending") break;
-    }
-  } catch (error) {
-    console.log(`  status check failed: ${error.message}`);
+// ---- verify production (optional) ----------------------------------------
+// check:production-freshness polls /api/deployment-status until PRODUCTION_URL
+// serves this commit, then validates the published schedule and update data.
+if (process.env.PRODUCTION_URL) {
+  step(`Waiting for ${process.env.PRODUCTION_URL} to serve this commit`);
+  const freshCmd = npmCommand(["run", "check:production-freshness"]);
+  const fresh = spawnSync(freshCmd.exe, freshCmd.args, {
+    cwd: REPO,
+    stdio: "inherit",
+    env: {
+      ...process.env,
+      EXPECTED_COMMIT_SHA: sha,
+      DEPLOYMENT_WAIT_SECONDS: process.env.DEPLOYMENT_WAIT_SECONDS || "900",
+    },
+    shell: freshCmd.shell,
+  });
+  if (fresh.status !== 0) {
+    fail("Production freshness check failed. Check the deployment log.");
   }
-  await new Promise((resolve) => setTimeout(resolve, POLL_MS));
+  console.log(`\n✔ Shipped ${sha.slice(0, 7)} — production is READY and serving it.\n`);
+} else {
+  console.log(`\n✔ Pushed ${sha.slice(0, 7)}. Set PRODUCTION_URL to auto-verify the deployment.\n`);
 }
-
-if (state !== "success") {
-  console.error("\nDeployment contexts:");
-  for (const s of statuses) console.error(`  ${s.context}: ${s.state} → ${s.target_url}`);
-  fail(
-    state === "pending"
-      ? "Timed out waiting for the deployment. Check Vercel manually."
-      : "Deployment reported failure. Fix the build, then ship again.",
-  );
-}
-
-// ---- verify production ----------------------------------------------------
-step("Verify production");
-const freshCmd = npmCommand(["run", "check:production-freshness"]);
-const fresh = spawnSync(freshCmd.exe, freshCmd.args, {
-  cwd: REPO,
-  stdio: "inherit",
-  env: { ...process.env, EXPECTED_COMMIT_SHA: sha },
-  shell: freshCmd.shell,
-});
-if (fresh.status !== 0) fail("Production freshness check failed.");
-
-console.log(`\n✔ Shipped ${sha.slice(0, 7)} — production is READY and serving it.\n`);

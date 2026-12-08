@@ -70,14 +70,17 @@ src/
 
 ## 🚀 Deployment
 
-### Vercel Deployment (Recommended)
+The site is a standard Next.js app hosted on **HostAfrica hCode**. Netlify and Vercel are no longer used.
 
-1. **Connect to Vercel**
-2. **Environment Variables** - Add AdSense and Analytics IDs if applicable.
-3. **Build Command** - `npm run build`
-4. **Output Directory** - `.next` (default)
+- **Build command:** `npm run build`
+- **Start command:** `npm start` (Next.js listens on `PORT`, default 3000)
+- **Node:** 22
+- **Public URL:** the platform hostname, e.g. `https://sassa-help-hub.hcode.site` — **not** `www.` and **not** `:3000`
+- **Environment variables:** set `NEXT_PUBLIC_GA_ID` (and any AdSense IDs) in the hCode dashboard.
 
-The homepage, payment calendar, and status-check page revalidate every 15 minutes. The GitHub Actions **Production freshness** workflow checks that production serves the latest `main` commit and matching schedule/update data, and reports stale deployments or content in the Actions tab. It runs after pushes to `main` and every 30 minutes.
+The app binds to `0.0.0.0`, so hCode's reverse proxy can reach it; HTTPS is terminated by the platform/CDN. The only redirect the app performs is the real custom-domain apex (`sassahelphub.co.za` → `www.sassahelphub.co.za`). Platform hosts and `:3000` are served as-is — see `src/middleware.ts`.
+
+The homepage, payment calendar, and status-check page revalidate every 15 minutes.
 
 ## 📄 Legal & Compliance
 

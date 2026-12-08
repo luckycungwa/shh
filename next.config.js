@@ -1,6 +1,16 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // Hosting platforms expose the deployed commit under different names
+  // (hCode/Coolify: SOURCE_COMMIT or GIT_COMMIT). Inline it so
+  // /api/deployment-status can prove which commit production is serving.
+  env: {
+    NEXT_PUBLIC_BUILD_COMMIT_SHA:
+      process.env.NEXT_PUBLIC_BUILD_COMMIT_SHA ||
+      process.env.SOURCE_COMMIT ||
+      process.env.GIT_COMMIT ||
+      "",
+  },
   images: {
     remotePatterns: [
       { protocol: 'https', hostname: 'www.sassahelphub.co.za' },

@@ -161,7 +161,7 @@
   },
   {
     "id": "appeal-guide",
-    "title": "SASSA Appeal: Declined SRD Grant Guide",
+    "title": "SASSA Appeal 2026: Declined Grant Steps",
     "description": "Appealing a declined SASSA SRD grant: check the declined month, lodge within 90 days, then track the tribunal outcome. Steps, official links and status help.",
     "category": "Appeals & Reconsideration",
     "difficulty": "intermediate",
@@ -1724,7 +1724,7 @@
   },
   {
     "id": "document-checklist",
-    "title": "SASSA Grant Documents Checklist: What You Need for Every Grant Type 2026",
+    "title": "SASSA Documents Checklist 2026: Every Grant",
     "description": "Complete checklist of documents required for every SASSA grant. Print this list before visiting your SASSA office to avoid being turned away.",
     "category": "Apply for a Grant",
     "difficulty": "beginner",
@@ -1850,8 +1850,8 @@
   },
   {
     "id": "sassa-payment-methods",
-    "title": "SASSA Payment Methods 2026: Bank Transfer vs Postbank vs Cash Send vs Retail",
-    "description": "Compare all SASSA payment methods: bank account deposit, Postbank Black Card, Cash Send at Pick n Pay/Boxer, and Post Office collection. Find the fastest and safest option.",
+    "title": "SASSA Payment Methods 2026: Fastest Options",
+    "description": "Compare SASSA payment methods: bank deposit, Postbank Black Card, Cash Send at Pick n Pay/Boxer and Post Office collection. Find the fastest, safest option.",
     "category": "Banking & Payments",
     "difficulty": "beginner",
     "estimatedTime": "8 minutes",

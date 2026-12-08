@@ -12,8 +12,8 @@ import HeroCarousel from "../components/HeroCarousel";
 export const revalidate = 900;
 
 export const metadata = buildMetadata({
-  title: "SASSA Help Hub — 2026 Payment Dates, SRD R370 Status Check & Grant Guides",
-  description: `Independent, unofficial SASSA guides for South Africans: 2026 grant payment dates, SRD R370 status checks, application steps, appeal help, and scam alerts — simplified and free.`,
+  title: "SASSA Payment Dates 2026 & SRD R370 Status Check",
+  description: `SASSA payment dates for 2026, SRD R370 status checks, grant amounts and application steps — clear, independent guides updated when SASSA changes the rules.`,
   path: "",
   ogType: "website",
   noTemplate: true,
