@@ -113,3 +113,37 @@ records a ranking result — only the change made and the evidence behind it.
   `.next/routes-manifest.json`; sitemap 198 → 187 URLs, no duplicate `<loc>`; /updates hub
   delists all 12; `/status-check` untouched.
 - **Note:** the DNS/apex-www item is being handled by the owner outside this repo.
+
+
+## 2026-12-09 — December 2026 SRD R370 dates confirmed (21–23 December)
+
+Owner supplied the dates from SASSA's December 2026 SRD announcement. Published on the evergreen
+pages that own the query (no new thin news post — see the Phase 5 prune the same day).
+
+**Data:** `public/data/payment-schedule-forecast.json` — `december-2026.srd` moved from
+`status: "projected"` / `date: "TBC"` to `status: "confirmed"`, `date: 2026-12-21`,
+`endDate: 2026-12-23`, `day: "Monday 21, Tuesday 22 & Wednesday 23 December"`.
+`governance.lastVerified` 2026-11-12 → **2026-12-09**; note now states these are
+batch-processing dates and the personal Pay Day on srd.sassa.gov.za can differ.
+
+| URL | Before | After |
+| --- | --- | --- |
+| `/dates/december-2026` title | SASSA December 2026 Grant Payment Dates \| SASSA Help Hub | SASSA December 2026 Payments: SRD 21–23 Dec \| SASSA Help Hub |
+| `/dates/december-2026` meta | …Fourth day 7 Dec, SRD R370 not yet announced. | …Fourth day 7 Dec, SRD R370 21, 22 & 23 December. |
+| `/dates/december-2026` H1 | SASSA December 2026 Grant Payment Dates | SASSA December 2026 Payment Dates: SRD 21–23 Dec |
+| `/payment-calendar` title | SASSA Payment Dates December 2026 & January 2027 \| SRD R370 | *(unchanged)* |
+| `/payment-calendar` meta | SASSA payment dates for December 2026 and January 2027: Older Persons, Disability, Children's and SRD R370, plus the full 2026/2027 grant calendar. SRD R370 dates are announced monthly. | SRD R370 21, 22 & 23 December. SASSA payment dates for December 2026 and January 2027, with the full 2026/2027 grant calendar. |
+| `/payment-calendar` H1 | SASSA Payment Dates: December 2026 & January 2027 | *(unchanged)* |
+| `/` (home) | "The SRD R370 payment date for December is announced later in the month" | "SASSA has confirmed the SRD R370 payment dates of Monday 21, Tuesday 22 & Wednesday 23 December." |
+| `/updates/sassa-festive-office-closures-2026` | FAQ: "December grants were paid from 2 December 2026, and January grants start on 5 January 2027…" | FAQ now adds: "SASSA's December SRD R370 payments run from 21 to 23 December, all before offices close." Title/meta/H1 unchanged. |
+
+- Body headings unchanged on every URL above.
+- `/dates/december-2026` FAQ answer no longer says confirmed SRD payments land "in the last week
+  of the month" (false for a 21–23 December window); it now names the confirmed days.
+- `/status-check` **not touched** — still held to 15 December.
+- Verified: `npx tsc --noEmit` clean, `npm run validate:content` 0 errors (2 stale Sep/Oct
+  governance warnings), `npm run build` succeeds. Rendered titles are 60/59 characters, in range.
+- **Source note:** no published SASSA/DSD article was live for these dates when this shipped
+  (DSD News' newest SASSA item is the Meyerton reopening, 9 Dec). The governance block attributes
+  the dates to SASSA's December 2026 announcement and points at sassa.gov.za; a direct statement
+  link should be added to `sourceURL` if the owner has one.

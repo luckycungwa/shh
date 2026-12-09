@@ -21,6 +21,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const next = index >= 0 ? months[index + 1] : undefined;
   const nextLabel = next?.label;
   const srdConfirmed = month?.srd.status === "confirmed";
+  const srdDays = month?.srd.day
+    ? month.srd.day.replace(/\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b\s*/gi, "").replace(/\s{2,}/g, " ").trim()
+    : "";
 
   return buildMetadata({
     title: nextLabel
@@ -28,7 +31,9 @@ export async function generateMetadata(): Promise<Metadata> {
       : `SASSA Payment Dates ${label} & SRD R370`,
     description: month
       ? nextLabel
-        ? `SASSA payment dates for ${label} and ${nextLabel}: Older Persons, Disability, Children's and SRD R370, plus the full 2026/2027 grant calendar.${srdConfirmed ? "" : " SRD R370 dates are announced monthly."}`
+        ? srdConfirmed
+          ? `SRD R370 ${srdDays}. SASSA payment dates for ${label} and ${nextLabel}, with the full 2026/2027 grant calendar.`
+          : `SASSA payment dates for ${label} and ${nextLabel}: Older Persons, Disability, Children's and SRD R370, plus the full 2026/2027 grant calendar. SRD R370 dates are announced monthly.`
         : `SASSA payment dates for ${label}: Older Persons ${shortDate(month.older_persons.date)}, Disability ${shortDate(month.disability.date)}, Children's ${shortDate(month.children.date)}. ${srdConfirmed ? `SRD R370 ${shortDate(month.srd.date)}.` : "SRD R370 not announced yet."}`
       : "Full SASSA 2026/2027 payment calendar for Older Persons, Disability, Children's and SRD R370 grants.",
     path: "/payment-calendar",

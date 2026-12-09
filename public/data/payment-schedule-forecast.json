@@ -141,16 +141,17 @@
       "status": "confirmed"
     },
     "srd": {
-      "date": "TBC",
-      "day": "Expected in the last week of December — confirmed after mid-month",
-      "status": "projected"
+      "date": "2026-12-21",
+      "endDate": "2026-12-23",
+      "day": "Monday 21, Tuesday 22 & Wednesday 23 December",
+      "status": "confirmed"
     },
-    "note": "SASSA's official 2026/2027 annual payment schedule lists Older Persons on Wednesday 2026-12-02, Disability on Thursday 2026-12-03, Children's Grants on Friday 2026-12-04, and the additional/exception payment day for all grants on Monday 2026-12-07. SRD dates are announced separately each month; check your personal Pay Day on the official SRD portal.",
+    "note": "SASSA's official 2026/2027 annual payment schedule lists Older Persons on Wednesday 2026-12-02, Disability on Thursday 2026-12-03, Children's Grants on Friday 2026-12-04, and the additional/exception payment day for all grants on Monday 2026-12-07. SASSA's December 2026 SRD announcement gives R370 processing days of Monday 21, Tuesday 22 and Wednesday 23 December 2026. Beneficiaries are paid in a batch on their own Pay Day, not on all three dates; check your personal Pay Day on the official SRD portal.",
     "governance": {
-      "source": "SASSA official annual payment schedule for financial year 2026/2027 (user-provided SASSA graphic)",
+      "source": "SASSA 2026/2027 annual payment schedule and SASSA's December 2026 SRD announcement",
       "sourceURL": "https://www.sassa.gov.za/",
-      "lastVerified": "2026-11-12",
-      "notes": "Dates transcribed from the SASSA annual payment schedule graphic for FY 2026/2027 supplied for this update. The fourth column is labelled 'Exceptions all grants' in the graphic. SRD dates are separate and are not included in this annual permanent-grant schedule."
+      "lastVerified": "2026-12-09",
+      "notes": "Permanent-grant dates are transcribed from the SASSA annual payment schedule graphic for FY 2026/2027 supplied for this update; the fourth column is labelled 'Exceptions all grants'. The SRD R370 dates are separate and were announced by SASSA in December 2026. SRD dates are batch-processing windows — your personal Pay Day on srd.sassa.gov.za can differ, so re-check the SRD portal before relying on them."
     }
   },
   {

@@ -96,9 +96,12 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   const s = readAll().find((x) => x.month_key === params["month-year"]);
   if (!s) return { title: "Payment Dates Not Found" };
   const electionMonth = s.month_key === "november-2026";
+  const srdConfirmedMonth = s.month_key === "december-2026" && s.srd.status === "confirmed";
   const title = electionMonth
     ? "SASSA November 2026 Dates: Election Clash"
-    : clampTitle(`SASSA ${s.label} Grant Payment Dates`);
+    : srdConfirmedMonth
+      ? clampTitle("SASSA December 2026 Payments: SRD 21–23 Dec")
+      : clampTitle(`SASSA ${s.label} Grant Payment Dates`);
   const summary = confirmedSummary(s);
   const description = electionMonth
     ? clampDescription("SASSA November 2026 dates: Older Persons 30 Oct, Disability 2 Nov, Children 3 Nov, fourth day 5 Nov; SRD processing 23 and 25 Nov.")
@@ -122,9 +125,12 @@ export default async function PaymentDatesPage({ params: paramsPromise }: { para
   if (!schedule) notFound();
 
   const electionMonth = schedule.month_key === "november-2026";
+  const srdConfirmedMonth = schedule.month_key === "december-2026" && schedule.srd.status === "confirmed";
   const title = electionMonth
     ? "SASSA November 2026 Dates: Election Clash"
-    : `SASSA ${schedule.label} Grant Payment Dates`;
+    : srdConfirmedMonth
+      ? "SASSA December 2026 Payment Dates: SRD 21–23 Dec"
+      : `SASSA ${schedule.label} Grant Payment Dates`;
   const summary = confirmedSummary(schedule);
   const description = electionMonth
     ? "SASSA moved the November 2026 grant dates because 4 November is the Local Government Elections holiday. Older Persons 30 Oct, Disability 2 Nov, Children 3 Nov."
@@ -163,8 +169,8 @@ export default async function PaymentDatesPage({ params: paramsPromise }: { para
     : [];
 
   const faqs = [
-    { q: `What is the SRD R370 payment date for ${schedule.label}?`, a: `For ${schedule.label}, the SRD R370 grant is ${schedule.srd.status === "confirmed" ? `paid in batches in the last week of the month on ${schedule.srd.day}` : "expected to be paid in the last week of the month, but SASSA has not yet officially confirmed the exact date"}. Check the official SRD portal (srd.sassa.gov.za) for your own 'Pay Day' date — it is more reliable than any general schedule.` },
-    { q: "Why is the SRD payment date different from the permanent grants?", a: "Unlike permanent grants which are paid in the first week of each month, the SRD R370 is paid in batches during the last week of the month. Beneficiaries are not all paid on the same day — your personal 'Pay Day' appears on your status check." },
+    { q: `What is the SRD R370 payment date for ${schedule.label}?`, a: `For ${schedule.label}, the SRD R370 grant is ${schedule.srd.status === "confirmed" ? `paid in batches on ${schedule.srd.day}` : "expected to be paid in the last week of the month, but SASSA has not yet officially confirmed the exact date"}. Check the official SRD portal (srd.sassa.gov.za) for your own 'Pay Day' date — it is more reliable than any general schedule.` },
+    { q: "Why is the SRD payment date different from the permanent grants?", a: "Unlike permanent grants which are paid in the first week of each month, the SRD R370 is paid in batches late in the month. Beneficiaries are not all paid on the same day — your personal 'Pay Day' appears on your status check." },
     { q: "Can my payment date change after it appears?", a: "Yes. Payment dates can shift between batches or if your application needs additional verification. Check your status again after the 15th of the month, and use the official SRD portal as your source of truth." },
   ];
 
