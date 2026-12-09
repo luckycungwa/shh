@@ -5,6 +5,7 @@ import { LinkButton, Chip, Card, CardBody, Divider } from "@/components/ui/nextu
 import { FaQuestionCircle, FaCheckCircle } from "react-icons/fa";
 import NextLink from "next/link";
 import JsonLd from "../../components/JsonLd";
+import EditorialMeta from "../../components/EditorialMeta";
 import { buildMetadata } from "../../lib/seo";
 import { breadcrumbSchema, faqPageSchema, paymentScheduleSchema } from "../../lib/schema";
 import { SITE_CONFIG } from "../../lib/config";
@@ -13,14 +14,22 @@ import { readForecast, srdDisplay, underReviewDisplay, getDisplayedMonth, type G
 export const revalidate = 900;
 
 export async function generateMetadata(): Promise<Metadata> {
-  const month = getDisplayedMonth(readForecast());
+  const months = readForecast();
+  const month = getDisplayedMonth(months);
   const label = month?.label ?? "2026";
+  const index = month ? months.findIndex((m) => m.month_key === month.month_key) : -1;
+  const next = index >= 0 ? months[index + 1] : undefined;
+  const nextLabel = next?.label;
   const srdConfirmed = month?.srd.status === "confirmed";
 
   return buildMetadata({
-    title: `SASSA Payment Dates ${label} & SRD R370`,
+    title: nextLabel
+      ? `SASSA Payment Dates ${label} & ${nextLabel} | SRD R370`
+      : `SASSA Payment Dates ${label} & SRD R370`,
     description: month
-      ? `SASSA payment dates for ${label}: Older Persons ${shortDate(month.older_persons.date)}, Disability ${shortDate(month.disability.date)}, Children's ${shortDate(month.children.date)}, fourth day ${shortDate(month.under_review.date)}. ${srdConfirmed ? `SRD R370 ${shortDate(month.srd.date)}.` : "SRD R370 not announced yet."}`
+      ? nextLabel
+        ? `SASSA payment dates for ${label} and ${nextLabel}: Older Persons, Disability, Children's and SRD R370, plus the full 2026/2027 grant calendar.${srdConfirmed ? "" : " SRD R370 dates are announced monthly."}`
+        : `SASSA payment dates for ${label}: Older Persons ${shortDate(month.older_persons.date)}, Disability ${shortDate(month.disability.date)}, Children's ${shortDate(month.children.date)}. ${srdConfirmed ? `SRD R370 ${shortDate(month.srd.date)}.` : "SRD R370 not announced yet."}`
       : "Full SASSA 2026/2027 payment calendar for Older Persons, Disability, Children's and SRD R370 grants.",
     path: "/payment-calendar",
     noTemplate: true,
@@ -108,6 +117,8 @@ export default function PaymentCalendarPage() {
   const months = readAll();
   const month = getDisplayedMonth(months) ?? months[0];
   if (!month) return null;
+  const monthIndex = months.findIndex((m) => m.month_key === month.month_key);
+  const nextLabel = monthIndex >= 0 ? months[monthIndex + 1]?.label : undefined;
 
   const srd = srdDisplay(month.srd, month.label);
   const underReview = underReviewDisplay(month.under_review);
@@ -155,12 +166,15 @@ export default function PaymentCalendarPage() {
       <header className="space-y-6 mb-12">
         <Chip color="primary" variant="flat" className="font-bold uppercase text-xs">Payment Calendar</Chip>
         <h1 className="text-4xl md:text-5xl font-black tracking-tight leading-tight">
-          SASSA Payment Calendar: {month.label} Dates
+          SASSA Payment Dates: {month.label}{nextLabel ? ` & ${nextLabel}` : ""}
         </h1>
         <p className="text-xl text-gray-600 dark:text-gray-400 leading-relaxed max-w-3xl">
           Check when SASSA pays the Older Persons, Disability, Children's and SRD R370 grants.
           The {permanentConfirmed ? "confirmed" : "latest"} {month.label} dates are below, with every other month in one place.
         </p>
+        <div className="max-w-3xl">
+          <EditorialMeta lastVerified={month.governance?.lastVerified ?? "2026-11-12"} />
+        </div>
         <figure className="mt-8 overflow-hidden rounded-3xl border border-gray-200 dark:border-gray-700 bg-white shadow-sm">
           <Image
             src="/images/sassa-payment-calendar-2026-2027.svg"
@@ -183,7 +197,7 @@ export default function PaymentCalendarPage() {
             {permanentConfirmed ? "Confirmed" : "Partly confirmed"}
           </Chip>
           {month.governance?.lastVerified && (
-            <span className="text-xs text-gray-500">Last verified: {prettyDate(month.governance.lastVerified)}</span>
+            <span className="text-xs text-gray-500">Schedule checked {prettyDate(month.governance.lastVerified)} — source below</span>
           )}
         </div>
         <h2 className="text-3xl font-black mb-3">{month.label} SASSA payment dates</h2>

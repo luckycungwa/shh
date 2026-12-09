@@ -151,6 +151,17 @@ export default async function PaymentDatesPage({ params: paramsPromise }: { para
   const prevMonth = monthIdx > 0 ? monthsByTime[monthIdx - 1] : null;
   const nextMonth = monthIdx >= 0 && monthIdx < monthsByTime.length - 1 ? monthsByTime[monthIdx + 1] : null;
 
+  // Past SRD R370 processing windows, shown only on the two months this
+  // campaign targets (December 2026 and January 2027) so the table does not
+  // repeat across every month page. Built from our own confirmed data.
+  const showRecentSrd = ["december-2026", "january-2027"].includes(schedule.month_key);
+  const pastSrdMonths = showRecentSrd
+    ? monthsByTime
+        .filter((m) => monthsByTime.indexOf(m) <= monthIdx && m.srd.status === "confirmed" && /^\d{4}-\d{2}-\d{2}$/.test(m.srd.date))
+        .slice(-6)
+        .reverse()
+    : [];
+
   const faqs = [
     { q: `What is the SRD R370 payment date for ${schedule.label}?`, a: `For ${schedule.label}, the SRD R370 grant is ${schedule.srd.status === "confirmed" ? `paid in batches in the last week of the month on ${schedule.srd.day}` : "expected to be paid in the last week of the month, but SASSA has not yet officially confirmed the exact date"}. Check the official SRD portal (srd.sassa.gov.za) for your own 'Pay Day' date — it is more reliable than any general schedule.` },
     { q: "Why is the SRD payment date different from the permanent grants?", a: "Unlike permanent grants which are paid in the first week of each month, the SRD R370 is paid in batches during the last week of the month. Beneficiaries are not all paid on the same day — your personal 'Pay Day' appears on your status check." },
@@ -268,13 +279,45 @@ export default async function PaymentDatesPage({ params: paramsPromise }: { para
                   schedule.governance.source
                 )}
               </p>
-              <p><span className="font-bold">Last verified:</span> {schedule.governance.lastVerified}</p>
+              <p><span className="font-bold">Dates checked:</span> {schedule.governance.lastVerified}</p>
             </div>
           )}
           {schedule.governance?.notes && (
             <p className="text-xs italic text-amber-700 dark:text-amber-300 mt-2">Note: {schedule.governance.notes}</p>
           )}
         </section>
+
+        {pastSrdMonths.length >= 2 && (
+          <section className="bg-gray-50 dark:bg-gray-900 p-6 rounded-2xl border border-gray-200 dark:border-gray-700">
+            <h2 className="text-xl font-bold mb-2">Recent SRD R370 payment windows</h2>
+            <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">
+              SRD R370 is paid in batches in the last week of the month. These are the processing windows SASSA has announced for recent months, from our own records. They show the pattern — they are not a prediction of the next date.
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border-collapse">
+                <thead>
+                  <tr className="text-left text-gray-500 border-b border-gray-200 dark:border-gray-700">
+                    <th className="py-2 pr-4 font-bold">Month</th>
+                    <th className="py-2 pr-4 font-bold">SRD R370 processing window</th>
+                    <th className="py-2 font-bold">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {pastSrdMonths.map((m) => (
+                    <tr key={m.month_key} className="border-b border-gray-100 dark:border-gray-800">
+                      <td className="py-2 pr-4 font-semibold">{m.label}</td>
+                      <td className="py-2 pr-4">{m.srd.day}</td>
+                      <td className="py-2"><span className="text-xs font-bold text-green-700 dark:text-green-400">SASSA confirmed</span></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-gray-500 mt-4">
+              Your own Pay Day is shown on the official <a href="https://srd.sassa.gov.za" className="underline font-semibold">SRD status portal</a> and can differ from the batch window.
+            </p>
+          </section>
+        )}
 
         {electionMonth && (
           <section className="bg-amber-50 dark:bg-amber-900/10 p-6 rounded-2xl border border-amber-200 dark:border-amber-700/50">

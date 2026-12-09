@@ -99,13 +99,13 @@ export default function HomePage() {
               Updated for {monthLabel}
             </div>
             <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black text-white mb-6 sm:mb-8 tracking-tight leading-[1.05]">
-              Navigate SASSA with{" "}
+              SASSA SRD status check{" "}
               <span className="text-gradient underline decoration-primary-gold/30 underline-offset-8 decoration-2">
-                Clarity
+                &amp; payment dates
               </span>
             </h1>
             <p className="text-lg md:text-xl text-secondary-gray/80 mb-8 sm:mb-12 max-w-2xl mx-auto leading-relaxed">
-              Your friendly, independent guide to South African social grants, payment dates, and fraud protection.
+              Independent, unofficial help for South Africans: check your SRD R370 status, see grant payment dates, and avoid scams.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <LinkButton

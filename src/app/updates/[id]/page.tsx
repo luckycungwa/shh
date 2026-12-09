@@ -90,6 +90,22 @@ export default async function UpdatePage({ params: paramsPromise }: { params: Pr
 
   const readingTime = Math.ceil(update.content.split(/\s+/).length / 200);
 
+  // Each update lists its own sources where available. Fall back to the two
+  // primary portals only when an older entry has none, so a page never presents
+  // a source it did not actually use.
+  const sourceLinks = (update.sources && update.sources.length
+    ? update.sources
+    : ["https://srd.sassa.gov.za", "https://www.dsd.gov.za"]
+  ).map((url) => {
+    let label = url;
+    try {
+      label = new URL(url).hostname.replace(/^www\./, "");
+    } catch {
+      /* keep the raw string */
+    }
+    return { url, label };
+  });
+
   // Extract TOC (H2s)
   const headings = update.content.match(/^##\s+(.*)$/gm) || [];
   const toc = headings.map(h => h.replace(/^##\s+/, ''));
@@ -234,18 +250,14 @@ export default async function UpdatePage({ params: paramsPromise }: { params: Pr
                  <FaLink className="text-primary-gold" /> Sources & References
               </h3>
               <ul className="space-y-4">
-                 <li className="flex items-center justify-between text-sm bg-white dark:bg-gray-800 p-4 rounded-xl shadow-sm">
-                     <span>SASSA SRD Portal</span>
-                    <LinkButton href="https://srd.sassa.gov.za" target="_blank" size="sm" variant="flat" color="primary">
-                       Verify Source <FaExternalLinkAlt className="ml-2 text-xs" />
-                    </LinkButton>
-                 </li>
-                 <li className="flex items-center justify-between text-sm bg-white dark:bg-gray-800 p-4 rounded-xl shadow-sm">
-                    <span>Department of Social Development</span>
-                    <LinkButton href="https://www.dsd.gov.za" target="_blank" size="sm" variant="flat" color="primary">
-                       Verify Source <FaExternalLinkAlt className="ml-2 text-xs" />
-                    </LinkButton>
-                 </li>
+                 {sourceLinks.map((source, i) => (
+                   <li key={`${source.url}-${i}`} className="flex items-center justify-between gap-3 text-sm bg-white dark:bg-gray-800 p-4 rounded-xl shadow-sm">
+                     <span className="break-all">{source.label}</span>
+                     <LinkButton href={source.url} target="_blank" size="sm" variant="flat" color="primary">
+                        Verify Source <FaExternalLinkAlt className="ml-2 text-xs" />
+                     </LinkButton>
+                   </li>
+                 ))}
               </ul>
            </section>
 
