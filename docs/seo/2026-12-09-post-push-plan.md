@@ -120,7 +120,7 @@ that *intersect* SASSA (NSFAS/UIF causing declines — already covered). Own SAS
 | --- | --- | --- |
 | Now–12 Dec | (Optional) Meyerton office reopening note | DSD News, 9 Dec 2026 — only if we want the local long-tail |
 | **15 Dec** | `/status-check` title/meta test (R350/R370 + "ID number" bridge) | Held by the 7-day rule; single change, 7-day read |
-| When SASSA announces (likely ~mid/late Dec) | December SRD dates → update `/dates/december-2026` + short post | **Exact dates + link from Lucky/an official source — no guessing** |
+| When SASSA announces (likely ~mid/late Dec) | December SRD dates → update `/dates/december-2026` + short post | **Shipped 9 Dec: 21–23 December**, owner-supplied SASSA announcement. Published on `/dates/december-2026`, `/payment-calendar`, the homepage and the festive-closure FAQ — deliberately **no new news post**, to avoid re-creating the thin month posts the Phase 5 prune just retired. |
 | Late Dec | January 2027 permanent-grant dates are live (5–8 Jan) | Already published: `/updates/sassa-january-2027-payment-dates` |
 | ~20 Jan | January SRD dates → update `/dates/january-2027` | SASSA announcement only |
 | Jan | "SASSA grant amounts 2027" / April increase | Budget/DSD announcement |
@@ -151,3 +151,6 @@ untouched until 15 Dec so we can measure cleanly.
 2. **`/status-check` timing** — keep the 15 Dec hold (recommended) or ship the title test now?
 3. **Scope** — confirm we stay SASSA-first rather than adding generic "beyond SASSA" content.
 4. **Author profiles** — any real URLs (X/LinkedIn/etc.) for `sameAs`; none invented.
+   *Status 9 Dec: `44tagstudios.co.za` returns **HTTP 402 (Payment Required)** from the domain
+   itself, so the portfolio cannot be read; web search returned nothing usable. `sameAs` stays
+   empty until real URLs are supplied.*
