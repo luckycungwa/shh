@@ -5,6 +5,21 @@ export const SITE_CONFIG = {
   defaultOgImage: "/logo.png",
 };
 
+// Single source of truth for the public author identity. Used by bylines,
+// Person schema and the /authors page so they can never drift apart.
+// Only facts already published on this site are asserted here: no credentials,
+// qualifications or membership claims. `sameAs` is intentionally empty until
+// the owner supplies real, verifiable profile URLs.
+export const AUTHOR_CONFIG = {
+  name: "Lucky Cungwa",
+  role: "Founder & Editor",
+  url: "https://www.sassahelphub.co.za/authors",
+  location: "Johannesburg, South Africa",
+  email: "support@sassahelphub.co.za",
+  publisher: "44Tag Studios",
+  sameAs: [] as string[],
+};
+
 export const GRANT_CONFIG = {
   helpline: "0800 60 10 11",
   ussdCode: "*120*69277#",

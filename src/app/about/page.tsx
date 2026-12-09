@@ -9,8 +9,9 @@ import {
 import NextLink from "next/link";
 import type { Metadata } from "next";
 import { buildMetadata } from "../../lib/seo";
+import { AUTHOR_CONFIG } from "../../lib/config";
 import JsonLd from "../../components/JsonLd";
-import { breadcrumbSchema } from "../../lib/schema";
+import { breadcrumbSchema, organizationSchema, personSchema } from "../../lib/schema";
 
 export const metadata: Metadata = buildMetadata({
   title: "About SASSA Help Hub \u2014 Independent Unofficial Resource",
@@ -26,13 +27,15 @@ export default function AboutPage() {
         { name: "Home", slug: "/" },
         { name: "About", slug: "/about" },
       ])} />
+      <JsonLd data={organizationSchema()} />
+      <JsonLd data={personSchema()} />
       <header className="text-center mb-16">
         <h1 className="text-5xl font-extrabold text-gray-900 dark:text-white mb-6">
           About SASSA Help Hub
         </h1>
         <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-          Empowering South Africans with clear, practical, and reliable
-          information about SASSA grants.
+          An independent, unofficial guide to South African social grants,
+          written to be clear, checkable and free.
         </p>
       </header>
 
@@ -64,13 +67,13 @@ export default function AboutPage() {
           <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
             Navigating social security can be overwhelming. Complex paperwork,
             technical language, and long queues often prevent the most
-            vulnerable from getting the support they need. Our mission is to
-            bridge this gap by providing simple, human-written guides, real-time
-            payment calendars, and fraud alerts.
+            vulnerable from getting the support they need. The mission here is
+            to close that gap with plain-language guides, checked payment
+            calendars, and fraud alerts.
           </p>
           <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-            We believe that every South African has the right to access social
-            support with dignity and clarity.
+            Every South African has the right to understand social support
+            clearly and to check the source behind any claim made about it.
           </p>
         </section>
 
@@ -84,9 +87,9 @@ export default function AboutPage() {
             <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
               SASSA Help Hub is published by{" "}
               <NextLink href="/authors" className="text-primary-gold font-semibold hover:underline">
-                Lucky Cungwa
+                {AUTHOR_CONFIG.name}
               </NextLink>
-              , an independent publisher and editor. The site is
+              {" "}under {AUTHOR_CONFIG.publisher}, an independent studio. The site is
               reader-focused: it carries no paid promotional articles, accepts
               no money from government departments or third parties for
               coverage, and is not affiliated with any grant or banking
@@ -129,7 +132,7 @@ export default function AboutPage() {
               <p className="flex items-start gap-2">
                 <FaCheckCircle className="text-primary-gold mt-1 flex-shrink-0" />
                 <span>
-                  <strong>Page last reviewed:</strong> 10 August 2026
+                  <strong>Page last updated:</strong> 9 December 2026
                 </span>
               </p>
             </div>

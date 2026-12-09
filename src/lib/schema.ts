@@ -1,14 +1,80 @@
-import { SITE_CONFIG } from "./config";
+import { SITE_CONFIG, AUTHOR_CONFIG } from "./config";
 
-export function personSchema(name: string, url: string, jobTitle: string, description: string, sameAs: string[]) {
+/**
+ * Person schema for the named editor. Only fields verified on this site are
+ * emitted; `sameAs` is omitted entirely when no real profile URLs exist, so we
+ * never assert a social presence we cannot prove.
+ */
+export function personSchema(input?: {
+  name?: string;
+  url?: string;
+  jobTitle?: string;
+  description?: string;
+  sameAs?: string[];
+  worksFor?: { name: string; url?: string };
+  email?: string;
+  location?: string;
+}) {
+  const {
+    name = AUTHOR_CONFIG.name,
+    url = AUTHOR_CONFIG.url,
+    jobTitle = AUTHOR_CONFIG.role,
+    description,
+    sameAs = AUTHOR_CONFIG.sameAs,
+    worksFor = { name: AUTHOR_CONFIG.publisher },
+    email = AUTHOR_CONFIG.email,
+    location = AUTHOR_CONFIG.location,
+  } = input ?? {};
   return {
     "@context": "https://schema.org",
     "@type": "Person",
     name,
     url,
     jobTitle,
+    ...(description ? { description } : {}),
+    ...(sameAs.length ? { sameAs } : {}),
+    ...(worksFor ? { worksFor: { "@type": "Organization", ...worksFor } } : {}),
+    ...(email ? { email } : {}),
+    ...(location ? { address: { "@type": "PostalAddress", addressLocality: location, addressCountry: "ZA" } } : {}),
+  };
+}
+
+/** Site-level publisher entity, consistent with the Organization emitted in the root layout. */
+export function organizationSchema(input?: {
+  name?: string;
+  url?: string;
+  description?: string;
+  email?: string;
+  founderName?: string;
+  founderUrl?: string;
+  sameAs?: string[];
+}) {
+  const {
+    name = SITE_CONFIG.name,
+    url = SITE_CONFIG.url,
+    description = "Independent, unofficial information resource about South African social grants.",
+    email = AUTHOR_CONFIG.email,
+    founderName = AUTHOR_CONFIG.name,
+    founderUrl = AUTHOR_CONFIG.url,
+    sameAs = AUTHOR_CONFIG.sameAs,
+  } = input ?? {};
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name,
+    url,
     description,
-    sameAs,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_CONFIG.url}/logo.png`,
+    },
+    ...(email ? { email } : {}),
+    founder: {
+      "@type": "Person",
+      name: founderName,
+      url: founderUrl,
+    },
+    ...(sameAs.length ? { sameAs } : {}),
   };
 }
 
@@ -41,10 +107,12 @@ export function articleSchema(title: string, description: string, slug: string, 
     author: {
       "@type": "Person",
       name: author,
+      url: `${SITE_CONFIG.url}/authors`,
     },
     publisher: {
       "@type": "Organization",
       name: SITE_CONFIG.name,
+      url: SITE_CONFIG.url,
       logo: {
         "@type": "ImageObject",
         url: `${SITE_CONFIG.url}/logo.png`,

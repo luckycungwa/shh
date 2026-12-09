@@ -8,6 +8,7 @@ import FooterComponent from "../components/Layout/Footer";
 import AlertBanner from "../components/Layout/AlertBanner";
 import PageLoadingBar from "../components/Layout/PageLoadingBar";
 import CookieConsent from "../components/CookieConsent";
+import { AUTHOR_CONFIG } from "../lib/config";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -19,15 +20,9 @@ export const metadata: Metadata = {
   },
   description:
     "Independent, unofficial SASSA guides for South Africans: 2026 grant payment dates, SRD R370 status checks, application steps, appeal help, and scam alerts — simplified and free.",
-  keywords: [
-    "SASSA news 2026",
-    "SASSA payment dates 2026",
-    "avoid SASSA scams",
-    "SASSA grant application",
-    "South African social security",
-    "SASSA status check",
-  ],
-  authors: [{ name: "SASSA Help Hub Editorial Team" }],
+  authors: [{ name: "Lucky Cungwa", url: "https://www.sassahelphub.co.za/authors" }],
+  creator: "Lucky Cungwa",
+  publisher: "SASSA Help Hub",
   verification: {
     google: "SKlM_MFnb6YY5C-1Ma3k5ETqJBwJSnicqxaqTYzp7HU",
   },
@@ -90,6 +85,12 @@ export default function RootLayout({
             name: "SASSA Help Hub",
             url: "https://www.sassahelphub.co.za",
             description: "Your independent unofficial guide to SASSA grants, payment dates, and applications in South Africa.",
+            inLanguage: "en-ZA",
+            publisher: {
+              "@type": "Organization",
+              name: "SASSA Help Hub",
+              url: "https://www.sassahelphub.co.za",
+            },
           }),
         }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -99,6 +100,17 @@ export default function RootLayout({
             name: "SASSA Help Hub",
             url: "https://www.sassahelphub.co.za",
             description: "Independent unofficial guide to SASSA grants, payment dates, and applications in South Africa.",
+            logo: {
+              "@type": "ImageObject",
+              url: "https://www.sassahelphub.co.za/logo.png",
+            },
+            email: AUTHOR_CONFIG.email,
+            founder: {
+              "@type": "Person",
+              name: AUTHOR_CONFIG.name,
+              url: AUTHOR_CONFIG.url,
+            },
+            ...(AUTHOR_CONFIG.sameAs.length ? { sameAs: AUTHOR_CONFIG.sameAs } : {}),
           }),
         }} />
         <script dangerouslySetInnerHTML={{

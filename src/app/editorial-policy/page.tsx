@@ -4,6 +4,7 @@ import { Card, CardBody, Divider } from "@/components/ui/nextui";
 import { FaPenFancy, FaClock, FaLink, FaUsers } from "react-icons/fa";
 import NextLink from "next/link";
 import { buildMetadata } from "../../lib/seo";
+import { AUTHOR_CONFIG } from "../../lib/config";
 import JsonLd from "../../components/JsonLd";
 import { breadcrumbSchema } from "../../lib/schema";
 
@@ -64,10 +65,10 @@ export default function EditorialPolicyPage() {
             <h2 className="text-3xl font-bold">Who Creates Our Content</h2>
           </div>
           <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-            Our content is created and edited by the SASSA Help Hub editorial team, which researches publicly available information published by SASSA, the Department of Social Development, and other official sources. Where a fact cannot be confirmed against an official source, it is clearly marked as unverified rather than presented as confirmed.
+            Content is written and edited by {AUTHOR_CONFIG.name}, the site&apos;s founder and editor. He researches publicly available information published by SASSA, the Department of Social Development and other official sources. Where a fact cannot be confirmed against an official source, it is marked as unverified rather than presented as confirmed.
           </p>
           <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-            Every article includes the SASSA Help Hub editorial team attribution and the date it was last updated, so you can see when the information was reviewed.
+            Every article carries a &quot;Written by{" "}{AUTHOR_CONFIG.name}&quot; byline and the date it was last updated, so you can see who wrote it and when it changed.
           </p>
         </section>
 
@@ -88,11 +89,11 @@ export default function EditorialPolicyPage() {
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 bg-primary-gold rounded-full mt-2 flex-shrink-0"></span>
-              <p><strong>Event-driven updates:</strong> When SASSA announces policy changes, budget adjustments, or system updates, affected pages are updated within 7 days.</p>
+              <p><strong>Event-driven updates:</strong> When SASSA announces policy changes, budget adjustments, or system updates, affected pages are updated as soon as the change is confirmed.</p>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 bg-primary-gold rounded-full mt-2 flex-shrink-0"></span>
-              <p><strong>User feedback:</strong> If a reader reports an error via our <NextLink href="/corrections-policy" className="text-primary-gold underline">corrections page</NextLink>, we investigate and update within 48 hours.</p>
+              <p><strong>User feedback:</strong> If a reader reports an error via our <NextLink href="/corrections-policy" className="text-primary-gold underline">corrections page</NextLink>, we investigate and correct confirmed errors promptly.</p>
             </li>
           </ul>
         </section>

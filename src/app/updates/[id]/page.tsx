@@ -103,7 +103,8 @@ export default async function UpdatePage({ params: paramsPromise }: { params: Pr
     "dateModified": update.date,
     "author": {
       "@type": "Person",
-      "name": update.author || "Lucky Cungwa"
+      "name": update.author || "Lucky Cungwa",
+      "url": "https://www.sassahelphub.co.za/authors"
     },
     "publisher": {
       "@type": "Organization",
@@ -165,9 +166,9 @@ export default async function UpdatePage({ params: paramsPromise }: { params: Pr
 
               <div className="flex flex-wrap items-center gap-6 text-sm text-gray-500 border-y border-gray-100 py-6">
                  <div className="flex items-center gap-3">
-                    <Avatar name="SHH" size="sm" className="bg-primary-gold text-primary-black font-bold" />
+                    <Avatar name="LC" size="sm" className="bg-primary-gold text-primary-black font-bold" />
                     <div>
-                       <p className="font-bold text-gray-900">By SASSA Help Hub Team</p>
+                       <p className="font-bold text-gray-900">By {update.author || "Lucky Cungwa"}</p>
                        <p className="text-xs">Independent Unofficial Resource</p>
                     </div>
                  </div>

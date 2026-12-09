@@ -21,7 +21,7 @@ export default function EditorialMeta({ lastVerified, author = "Lucky Cungwa" }:
       <span className="hidden md:inline text-gray-300 dark:text-gray-700">|</span>
       <div className="flex items-center gap-2">
         <FaCalendarCheck className="text-primary-gold" />
-        <span>Fact-checked & last verified:{" "}
+        <span>Updated:{" "}
           <strong className="text-gray-900 dark:text-white">{lastVerified}</strong>
         </span>
       </div>

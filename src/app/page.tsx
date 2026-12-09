@@ -76,7 +76,7 @@ export default function HomePage() {
 
   const stats = [
     { label: "Grants Covered", value: "8", icon: <FaUsers /> },
-    { label: "Independent Resource", value: "Reliable", icon: <FaShieldAlt /> },
+    { label: "Independent Resource", value: "Unofficial", icon: <FaShieldAlt /> },
     { label: "Payment Calendar", value: "Monthly", icon: <FaCalendarAlt /> },
     { label: "latest updates", value: getCurrentYearString(), icon: <FaClock /> },
   ];
