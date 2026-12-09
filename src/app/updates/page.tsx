@@ -125,9 +125,9 @@ export default function UpdatesListPage() {
       <section className="max-w-4xl mx-auto text-center space-y-6">
         <div className="p-8 bg-blue-50 dark:bg-blue-900/10 rounded-3xl border border-blue-100 dark:border-blue-800">
           <FaInfoCircle className="text-3xl text-blue-500 mx-auto mb-4" />
-          <h2 className="text-2xl font-bold mb-4">How We Source Our Updates</h2>
+          <h2 className="text-2xl font-bold mb-4">How These Updates Are Sourced</h2>
           <p className="text-blue-800 dark:text-blue-300 leading-relaxed max-w-2xl mx-auto">
-            Our editorial team monitors official SASSA communication channels, the Department of Social Development, National Treasury budget announcements, and reputable South African news sources. Every update includes links to official sources where possible. See our <NextLink href="/sources-policy" className="underline font-bold">Sources Policy</NextLink> for details.
+            Lucky Cungwa monitors official SASSA communication channels, the Department of Social Development, National Treasury budget announcements, and reputable South African news sources. Every update links to the sources it used. See the <NextLink href="/sources-policy" className="underline font-bold">Sources Policy</NextLink> for details.
           </p>
         </div>
       </section>

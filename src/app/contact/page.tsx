@@ -7,7 +7,7 @@ import { breadcrumbSchema } from "../../lib/schema";
 
 export const metadata: Metadata = buildMetadata({
   title: "Contact Us",
-  description: "Get in touch with the SASSA Help Hub team for inquiries, feedback, or content suggestions regarding social grants in South Africa.",
+  description: "Get in touch with Lucky Cungwa, founder and editor of SASSA Help Hub, for inquiries, feedback, or content suggestions about social grants in South Africa.",
   path: "/contact",
 });
 

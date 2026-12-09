@@ -13,7 +13,7 @@ const currentYear = getCurrentYearString();
 const lastUpdated = "2026-08-31";
 
 export const metadata: Metadata = buildMetadata({
-  title: `SASSA Contact Numbers & Helpline ${currentYear}: Official Phone, WhatsApp, USSD`,
+  title: `SASSA Contact Numbers & Helpline ${currentYear}: Phone, WhatsApp, USSD`,
   description: `The official SASSA contact numbers for ${currentYear}: 0800 60 10 11 helpline, WhatsApp 082 601 0111, USSD *120*69277#, and email. Free, independent guide with scam warnings.`,
   path: "/sassa-contact",
 });

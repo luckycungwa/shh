@@ -70,8 +70,8 @@ export default function ContactContent() {
                 <FaPhoneAlt className="text-2xl text-primary-gold" />
               </div>
               <div>
-                <h3 className="text-lg font-bold">SASSA Help Hub Team</h3>
-                <p className="text-gray-600 dark:text-gray-400">Based in South Africa</p>
+                <h3 className="text-lg font-bold">Lucky Cungwa</h3>
+                <p className="text-gray-600 dark:text-gray-400">Founder &amp; Editor, South Africa</p>
                 <p className="text-sm font-medium mt-1">Johannesburg, Gauteng, ZA</p>
               </div>
             </div>
@@ -83,7 +83,7 @@ export default function ContactContent() {
               <div>
                 <h3 className="text-lg font-bold">Direct Support</h3>
                 <a href="mailto:support@sassahelphub.co.za" className="text-primary-gold hover:underline">support@sassahelphub.co.za</a>
-                <p className="text-xs text-gray-500 mt-1">We typically reply within 2 business days.</p>
+                <p className="text-xs text-gray-500 mt-1">I typically reply within 2 business days.</p>
               </div>
             </div>
 
