@@ -50,3 +50,36 @@ records a ranking result — only the change made and the evidence behind it.
   `257830c~1` build, canonical `https://www.sassahelphub.co.za/status-check`, robots
   `index, follow`; all 44 internal links on the page return 200 with no redirect;
   no month overflows (rendered titles run 48–54 chars, descriptions 149–155).
+
+
+## 2026-12-09 — Dec/Jan recovery: authorship, month pages, two updates, sitemap lastmod
+
+- **Phase 1 (authorship/trust):** single `AUTHOR_CONFIG` (Lucky Cungwa, Founder & Editor,
+  publisher 44Tag Studios); root layout author/publisher updated; honest `/authors`,
+  `/about`, `/editorial-policy` copy (no invented credentials); Person + Organization JSON-LD;
+  `sameAs` left empty until real profile URLs are supplied. Byline and source block on
+  `/updates/[id]` now use each post's own sources instead of two hard-coded portals.
+- **Phase 3 (December/January pages):** `/payment-calendar` title and H1 now lead with
+  "December 2026 & January 2027" (was "December 2026"); it links every `/dates/[month]` page.
+  `/dates/december-2026` and `/dates/january-2027` gained a "Recent SRD R370 payment windows"
+  table built only from our own confirmed data (23 & 25 Sep, 22 & 23 Oct, 23 & 25 Nov) — no
+  predicted SRD date; unannounced months still show TBA. Homepage H1 changed from
+  "Navigate SASSA with Clarity" to "SASSA SRD status check & payment dates".
+  `/status-check` not touched.
+- **Phase 4 (two original updates, descriptive slugs):**
+  `/updates/sassa-festive-office-closures-2026` (SASSA offices close 28 Dec 2026, reopen
+  4 Jan 2027) and `/updates/sassa-january-2027-payment-dates` (5–8 Jan 2027), sourced from
+  the DSD News report of 30 November 2026 plus the SASSA 2026/2027 schedule. No numeric slugs
+  were created, so no redirects were needed for these.
+- **Phase 6 (sitemap lastmod hygiene):** static/tool pages now derive `lastmod` from
+  evergreen data only (guides, grants, FAQs, payment schedule), so publishing a news update
+  no longer bumps `/status-check`, `/payment-calendar` or `/`. `/updates` keeps the newest
+  update date. Sitemap now 198 URLs.
+- **Docs:** `docs/seo/2026-12-09-decline-diagnosis.md` (Phase 0),
+  `docs/seo/2026-12-09-content-pruning-table.md` (Phase 5, proposal pending owner approval),
+  `docs/seo/2026-12-09-phase6-technical-checklist.md`.
+- **Still held:** all `/status-check` title/meta/body changes until 15 December 2026
+  (7-day rule; last change 8 Dec). Phase 2 metadata test ships then, one change at a time.
+- **Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors (2 stale
+  Sep/Oct governance warnings); `npm run build` succeeds; JSON-LD parses on every touched page;
+  canonicals/robots self-referencing on www; no `/status-check` edits.

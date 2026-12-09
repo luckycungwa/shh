@@ -2,6 +2,7 @@ import { getActiveTools } from "../lib/tools/registry";
 import { isIndexableUpdate } from "../lib/updates";
 import { officeCitySlug } from "../lib/office-indexation";
 import { getGrantData, getPublicData, grantDataFiles } from "../lib/public-data";
+import { getDisplayedMonth } from "../lib/payment-schedule";
 
 const BASE_URL = "https://www.sassahelphub.co.za";
 
@@ -150,10 +151,24 @@ export default async function sitemap() {
     }
   }
 
+  // Evergreen pages should not have their sitemap `lastmod` bumped just because a
+  // news update was published. Derive static/tool pages from evergreen data only
+  // (guides, grants, FAQs and the payment schedule), never from updateDates.
+  const evergreenDates = [
+    ...guideDates,
+    ...grantDates,
+    ...faqDates,
+    ...Object.values(scheduleMods),
+  ];
+
   const staticUrls = staticPages.map((p) => {
-    let lastMod = mostRecentDate(allContentDates);
+    let lastMod = mostRecentDate(evergreenDates);
     if (p.path === "/updates" && updateListDate) lastMod = updateListDate;
     else if (p.path === "/guides" && guideListDate) lastMod = guideListDate;
+    else if (p.path === "/payment-calendar") {
+      const displayedMonth = getDisplayedMonth(scheduleData as any);
+      lastMod = scheduleMods[displayedMonth?.month_key ?? ""] || mostRecentDate(evergreenDates);
+    }
     return { path: p.path, lastMod, priority: p.priority, changeFreq: p.changeFreq };
   });
 
@@ -162,7 +177,7 @@ export default async function sitemap() {
   // there is exactly one place where a tool's canonical path is defined.
   const toolUrls = getActiveTools().map((t) => ({
     path: t.path,
-    lastMod: mostRecentDate(allContentDates),
+    lastMod: mostRecentDate(evergreenDates),
     priority: t.priority,
     changeFreq: t.changeFreq,
   }));
