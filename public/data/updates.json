@@ -381,7 +381,8 @@
     "type": "update",
     "sources": [
       "https://www.sassa.gov.za"
-    ]
+    ],
+    "noindex": true
   },
   {
     "id": "update-2026-014",

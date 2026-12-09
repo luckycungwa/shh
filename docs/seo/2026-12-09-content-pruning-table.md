@@ -1,7 +1,7 @@
 # Content pruning review — /updates inventory (Phase 5)
 
 **Prepared:** 9 December 2026
-**Status:** PROPOSAL — nothing in this table has been shipped. Changes require owner approval.
+**Status:** SHIPPED — owner approved on 9 December 2026. Applied in commit `phase 5+6` follow-up.
 **Scope:** the 37 entries in `public/data/updates.json`.
 
 ## Why this exists
@@ -32,6 +32,12 @@ the specific row.** This document is that approval list.
 - **Noindex (de-list):** 1
 - **Already 301 (verify):** 6
 - **Total:** 37
+
+> **Pre-existing note (found during apply):** four records — `update-2026-023`,
+> `update-2026-024`, `update-2026-028` and `update-2026-029` — were **already `noindex: true`**
+> in the data before this pass. So "Keep" for 024/028/029 means *unchanged* (they stay noindex
+> and already contain the suggested internal links); `update-2026-023` was already hidden too,
+> and the 301 still consolidates any direct links into the decline page.
 
 ## The table
 
@@ -75,41 +81,50 @@ the specific row.** This document is that approval list.
 | `/updates/update-2026-003` — How to Check Your SASSA Status Online in 2026: Official Portal and Alternative Links | 2026-01-21 | update | 243 | **Merge → 301** | /guides/official-sassa-portal-guide | Duplicates the official-portal how-to guide. |
 | `/updates/update-2026-004` — SASSA Foreign National Eligibility 2026: New Guidelines for Special Permit Holders | 2026-01-20 | news | 220 | **Keep** | — | Unique, substantive, still relevant. |
 
-## Proposed 301 map (only if approved)
+## Shipped 301 map (applied 9 December 2026)
 
-```text
-/updates/update-2026-036                    -> /dates/september-2026
-/updates/update-2026-037                    -> /dates/september-2026
-/updates/update-2026-038                    -> /dates/october-2026
-/updates/update-2026-november-dates-confirmed -> /dates/november-2026
-/updates/update-2026-november-review        -> /dates/november-2026
-/updates/update-2026-012                    -> /payment-calendar
-/updates/update-2026-003                    -> /guides/official-sassa-portal-guide
-/updates/update-2026-011                    -> /guides/bank-details-pending-fix
-/updates/update-2026-010                    -> /guides/grant-verification-process
-/updates/update-2026-023                    -> /decline-reason/income-source-detected
-/updates/update-2026-020                    -> /guides/appeal-guide
-```
+All eleven added to `next.config.js` **and** `REDIRECTED_UPDATE_IDS` in `src/lib/updates.ts`.
+Verified in `.next/routes-manifest.json` — every source returns **301**; every destination
+resolves 200 and already carries the retired facts.
 
-## Before any of this ships
+| From (301) | Before `<title>` | To (200) | Destination `<title>` |
+| --- | --- | --- | --- |
+| `/updates/update-2026-036` | SASSA September 2026 Dates (Archive) | `/dates/september-2026` | SASSA September 2026 Grant Payment Dates \| SASSA Help Hub |
+| `/updates/update-2026-037` | SASSA Confirms September 2026 SRD Payment \| SASSA Help Hub | `/dates/september-2026` | SASSA September 2026 Grant Payment Dates \| SASSA Help Hub |
+| `/updates/update-2026-038` | SASSA SRD R370 Payment Dates October 2026: 22–23 October | `/dates/october-2026` | SASSA October 2026 Grant Payment Dates \| SASSA Help Hub |
+| `/updates/update-2026-november-dates-confirmed` | SASSA November 2026 Grant Dates: Election Clash | `/dates/november-2026` | SASSA November 2026 Dates: Election Clash \| SASSA Help Hub |
+| `/updates/update-2026-november-review` | October 2026 Grants Paid — SASSA \| SASSA Help Hub | `/dates/november-2026` | SASSA November 2026 Dates: Election Clash \| SASSA Help Hub |
+| `/updates/update-2026-012` | February 2026 Payment Cycle: SASSA Reports \| SASSA Help Hub | `/payment-calendar` | SASSA Payment Dates December 2026 & January 2027 \| SRD R370 |
+| `/updates/update-2026-003` | How to Check Your SASSA Status Online \| SASSA Help Hub | `/guides/official-sassa-portal-guide` | The Official SASSA Websites: SRD Portal \| SASSA Help Hub |
+| `/updates/update-2026-011` | Guide: How to Resolve SASSA 'Bank Account \| SASSA Help Hub | `/guides/bank-details-pending-fix` | How to Fix 'Bank Details Pending' on SASSA \| SASSA Help Hub |
+| `/updates/update-2026-010` | SASSA Grant Suspensions During 2026 \| SASSA Help Hub | `/guides/grant-verification-process` | SASSA Grant Reviews & Suspension \| SASSA Help Hub |
+| `/updates/update-2026-023` | Income Source Detected: The #1 Reason SRD \| SASSA Help Hub | `/decline-reason/income-source-detected` | SASSA Decline Reason: 'Income Source \| SASSA Help Hub |
+| `/updates/update-2026-020` | SRD Applications Declined in June 2026 \| SASSA Help Hub | `/guides/appeal-guide` | SASSA Appeal 2026: Declined Grant Steps \| SASSA Help Hub |
 
-1. For each **Merge → 301**, confirm the destination page actually contains the facts being
-   retired (so nothing useful is lost). The month pages already carry confirmed permanent-grant
-   dates; verify the SRD window text before retiring 036–038 and the November posts.
-2. Add the 301s to `next.config.js` **and** the id to `REDIRECTED_UPDATE_IDS` in
-   `src/lib/updates.ts`, so the hub and sitemap stop listing them the same day.
-3. For the **Noindex** row, set `noindex: true` on the record (the shared rule already honours it).
-4. Re-run `npm run validate:content`, `npx tsc --noEmit` and `npm run build`; crawl the affected
-   URLs and confirm status codes.
-5. Record the before/after title, meta, H1 and body headings for every URL whose indexability
-   changes, and note the change date in `docs/SEO_CHANGELOG.md`.
-6. Do **not** touch `/status-check` as part of this prune.
+## Shipped noindex
+
+| URL | Before | After |
+| --- | --- | --- |
+| `/updates/update-2026-034` | `SASSA August 2026: Grant Review Payments \| SASSA Help Hub` — indexable | `robots: noindex, follow`; delisted from `/updates` hub and sitemap. H1 unchanged: *SASSA August 2026: Grant Review Payments on 7 August — What to Know* |
+
+## Verification after shipping
+
+- `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds.
+- Sitemap: **198 → 187** URLs (11 redirects + 034 noindex removed from the index; 023 was
+  already noindex so its URL was already absent).
+- `/updates` hub: all 12 URLs delisted; every other post unchanged.
+- Destinations `/dates/september-2026`, `/dates/october-2026`, `/dates/november-2026`,
+  `/payment-calendar`, `/guides/official-sassa-portal-guide`, `/guides/bank-details-pending-fix`,
+  `/guides/grant-verification-process`, `/guides/appeal-guide`,
+  `/decline-reason/income-source-detected` all exist in the build and contain the retired facts
+  (checked for the specific dates before redirecting).
+- `/status-check` was not touched.
 
 ## Risks / notes
 
-- 301-ing eleven URLs into a handful of pages could look like consolidation done at scale. Ship in
-  small batches (the time-bound month posts first), watch indexing, then continue.
-- `update-2026-028` (1,191 words) genuinely overlaps the `/decline-reason/*` cluster. Keep it for
-  now; if it is later canonicalised, canonicalise toward the decline hub, not away from it.
+- 301-ing eleven URLs into a handful of pages is consolidation; watch indexing after deploy and
+  do not stack more prunes on top without a fresh look.
+- `update-2026-028` (1,191 words) genuinely overlaps the `/decline-reason/*` cluster. It was
+  already `noindex`; keep it and, if later canonicalised, canonicalise toward the decline hub.
 - Older redirected entries remain in `updates.json`. They are harmless (filtered everywhere) but
   could be cleaned up in a later housekeeping pass — not part of this approval.

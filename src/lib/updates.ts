@@ -40,6 +40,18 @@ export const REDIRECTED_UPDATE_IDS: string[] = [
   "update-2026-027",
   "update-2026-030",
   "update-2026-032",
+  // Phase 5 prune (approved 9 Dec 2026)
+  "update-2026-036",
+  "update-2026-037",
+  "update-2026-038",
+  "update-2026-november-dates-confirmed",
+  "update-2026-november-review",
+  "update-2026-012",
+  "update-2026-003",
+  "update-2026-011",
+  "update-2026-010",
+  "update-2026-023",
+  "update-2026-020",
 ];
 
 const REDIRECTED = new Set(REDIRECTED_UPDATE_IDS);

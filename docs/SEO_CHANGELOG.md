@@ -83,3 +83,33 @@ records a ranking result — only the change made and the evidence behind it.
 - **Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors (2 stale
   Sep/Oct governance warnings); `npm run build` succeeds; JSON-LD parses on every touched page;
   canonicals/robots self-referencing on www; no `/status-check` edits.
+
+
+## 2026-12-09 — Phase 5 prune: 11 redirects + 1 noindex (owner-approved)
+
+- **Approved by owner on 9 December 2026.** Nothing else changed except the rows below.
+- **301s added** to `next.config.js` and `REDIRECTED_UPDATE_IDS` (`src/lib/updates.ts`):
+  - `/updates/update-2026-036` → `/dates/september-2026`
+  - `/updates/update-2026-037` → `/dates/september-2026`
+  - `/updates/update-2026-038` → `/dates/october-2026`
+  - `/updates/update-2026-november-dates-confirmed` → `/dates/november-2026`
+  - `/updates/update-2026-november-review` → `/dates/november-2026`
+  - `/updates/update-2026-012` → `/payment-calendar`
+  - `/updates/update-2026-003` → `/guides/official-sassa-portal-guide`
+  - `/updates/update-2026-011` → `/guides/bank-details-pending-fix`
+  - `/updates/update-2026-010` → `/guides/grant-verification-process`
+  - `/updates/update-2026-023` → `/decline-reason/income-source-detected`
+  - `/updates/update-2026-020` → `/guides/appeal-guide`
+- **Noindex:** `update-2026-034` (`/updates/update-2026-034`) now `robots: noindex, follow`
+  and is delisted from the /updates hub and sitemap. It stays reachable.
+- **Already noindex (unchanged):** 023, 024, 028, 029 were already `noindex: true`; the two
+  "cross-link" posts (016 → /guides/stokvel-e-wallet, 024 → /guides/grant-comparison-overview)
+  already contained the suggested internal links, so no content edits were needed.
+- **Facts check:** every destination exists and already carries the retired facts — checked the
+  specific dates on the September/October/November month pages and the guide/decline targets
+  before redirecting.
+- **Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors (2 stale
+  Sep/Oct governance warnings); `npm run build` succeeds; all 11 sources return 301 in
+  `.next/routes-manifest.json`; sitemap 198 → 187 URLs, no duplicate `<loc>`; /updates hub
+  delists all 12; `/status-check` untouched.
+- **Note:** the DNS/apex-www item is being handled by the owner outside this repo.

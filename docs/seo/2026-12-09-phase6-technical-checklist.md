@@ -35,7 +35,9 @@ the tools and every other static page — even though none of them changed. An u
 | `/updates/sassa-festive-office-closures-2026` | 2026-12-09 |
 | `/updates/sassa-january-2027-payment-dates` | 2026-12-09 |
 
-Sitemap now has **198** URLs (was 196; the two new updates were added). No duplicate `<loc>`.
+Sitemap now has **187** URLs (198 before the Phase 5 prune; the 11 redirected updates and the
+`update-2026-034` noindex were removed, and `update-2026-023` was already noindex). No duplicate
+`<loc>`.
 
 > Honesty note: `/status-check` last content change on disk is 8 Dec (metadata migration),
 > but its `lastmod` now reads 2026-11-12 because it is an evergreen page and has not been
@@ -84,7 +86,10 @@ No invalid JSON. `sameAs` on the author stays empty until real profile URLs are 
 
 ---
 
-## 4. Host / apex consistency — **owner action required**
+## 4. Host / apex consistency — **owner handling (DNS)**
+
+> **Update 9 Dec 2026:** the owner has taken the DNS/hosting part on themselves. No code action
+> here; the notes below are kept for reference.
 
 State confirmed in Phase 0:
 
