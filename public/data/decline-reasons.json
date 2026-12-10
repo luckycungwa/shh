@@ -38,7 +38,8 @@
     "related_statuses": [
       "/status/declined",
       "/guides/grant-comparison-overview"
-    ]
+    ],
+    "seo_title": "SASSA Declined: 'Existing SASSA Grant'"
   },
   {
     "slug": "government-payroll",
@@ -79,7 +80,8 @@
     "related_statuses": [
       "/status/declined",
       "/status/means-test-failed"
-    ]
+    ],
+    "seo_title": "SASSA Declined: 'Government Payroll'"
   },
   {
     "slug": "age-outside-range",
@@ -121,7 +123,8 @@
       "/status/declined",
       "/grants/old-age-pension",
       "/grants/child-support-grant"
-    ]
+    ],
+    "seo_title": "SASSA Declined: 'Age Outside Range'"
   },
   {
     "slug": "deceased-dha-record",
@@ -165,7 +168,8 @@
     "related_statuses": [
       "/status/identity-verification",
       "/status/declined"
-    ]
+    ],
+    "seo_title": "SASSA Declined: 'Deceased Record on DHA'"
   },
   {
     "slug": "self-correction-required",
@@ -210,7 +214,8 @@
     "related_statuses": [
       "/status/identity-verification",
       "/status/declined"
-    ]
+    ],
+    "seo_title": "SASSA Declined: 'Self-Correction Required'"
   },
   {
     "slug": "duplicate-application",
@@ -250,7 +255,8 @@
     "related_statuses": [
       "/status/pending",
       "/status/declined"
-    ]
+    ],
+    "seo_title": "SASSA Declined: 'Duplicate Application'"
   },
   {
     "slug": "income-not-proven",
@@ -290,6 +296,7 @@
     "related_statuses": [
       "/status/means-test-failed",
       "/status/declined"
-    ]
+    ],
+    "seo_title": "SASSA Declined: 'Income Not Proven'"
   }
 ]

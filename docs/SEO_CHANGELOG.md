@@ -266,3 +266,47 @@ files: **0 links to any merged URL.**
 - All 5 redirects present in `.next/routes-manifest.json` at 301.
 - Rendered title 54 chars and meta 157 chars, both in range and not truncated.
 - `/status-check` **not touched** — still held to 15 December.
+
+## 2026-12-10 — Fix 8 truncated SERP titles (titles cut mid-phrase by the brand suffix)
+
+`clampTitle` reserves 17 characters for ` | SASSA Help Hub`, leaving 43 for the title itself. Any
+authored title longer than that gets cut at a word boundary — which is fine when the cut lands after
+a complete phrase, and broken when it does not. Eight pages were rendering a title that stops
+mid-phrase, including a dangling opening quote:
+
+| URL | Before (rendered) | After |
+| --- | --- | --- |
+| `/status/alternative-income-detected` | SASSA Status: 'Alternative Income | SASSA Status: 'Alternative Income Detected' |
+| `/status/self-exclusion` | SASSA Status: 'Self-Exclusion Response | SASSA Status: 'Self-Exclusion Response' |
+| `/decline-reason/deceased-dha-record` | SASSA Decline Reason: 'Deceased Record | SASSA Declined: 'Deceased Record on DHA' |
+| `/decline-reason/duplicate-application` | SASSA Decline Reason: 'Duplicate | SASSA Declined: 'Duplicate Application' |
+| `/decline-reason/existing-sassa-grant` | SASSA Decline Reason: 'Existing SASSA | SASSA Declined: 'Existing SASSA Grant' |
+| `/decline-reason/government-payroll` | SASSA Decline Reason: 'Government Payroll | SASSA Declined: 'Government Payroll' |
+| `/decline-reason/self-correction-required` | SASSA Decline Reason: 'Self-Correction | SASSA Declined: 'Self-Correction Required' |
+| `/guides/sassa-grant-renewal` | Why Your SASSA Grant Is Checked Every | Why SASSA Rechecks Your Grant Every Month |
+
+**How:** added an optional short-title field rather than rewriting the long ones — `seo_title` in
+`status-meanings.json` and `decline-reasons.json`, `seoTitle` in `guides.json` — and each template now
+prefers it (`clampTitle(x.seo_title || x.title)`). The long `title` still drives the H1 and the
+`Article` headline, so the on-page heading keeps the full phrasing:
+
+| URL | H1 (unchanged) |
+| --- | --- |
+| `/guides/sassa-grant-renewal` | Why Your SASSA Grant Is Checked Every Month (Reassessment Guide 2026) |
+| `/decline-reason/duplicate-application` | SASSA Decline Reason: 'Duplicate Application' — What It Means & How to Fix |
+
+The two `/decline-reason` pages that already fitted (`age-outside-range`, `income-not-proven`) were
+re-titled to `SASSA Declined: '…'` as well, so the seven-page family reads consistently in the SERP.
+All eight titles are now 35–43 characters plus the suffix, and every one is balanced (no dangling
+quote).
+
+**Meta description fixed on one page.** `/guides/biometric-fix-guide` ended mid-phrase at 155
+characters — `…and clear your 'Self-Correction`. Rewritten to 142 characters and complete. Site-wide
+check: all **259** rendered descriptions are unique and none is cut mid-phrase.
+
+**Not changed:** `/updates/update-2026-011` still has a cut title in its generated HTML, but the URL
+is a 301 to `/guides/bank-details-pending-fix` (Phase 5), so the title never reaches a search result.
+
+**Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
+re-ran the title audit across all 260 built pages — no unbalanced-quote or stop-word endings remain
+except the `Terms of Service` possessive and the redirected update above. `/status-check` untouched.

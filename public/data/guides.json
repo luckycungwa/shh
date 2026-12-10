@@ -1450,7 +1450,8 @@
         "url": "/guides/grant-verification-process",
         "isExternal": false
       }
-    ]
+    ],
+    "seoTitle": "Why SASSA Rechecks Your Grant Every Month"
   },
   {
     "id": "grant-comparison-overview",
@@ -2056,7 +2057,7 @@
   {
     "id": "biometric-fix-guide",
     "title": "SASSA Biometric Verification Not Working? 7 Common Fixes for 2026",
-    "description": "Your SASSA biometric (eKYC) verification keeps failing? Fix liveness detection errors, link expiry issues, camera problems, and clear your 'Self-Correction Required' status.",
+    "description": "SASSA biometric (eKYC) verification keeps failing? Fix liveness errors, expired links and camera problems, and clear a Self-Correction status.",
     "category": "Apps, USSD & WhatsApp",
     "difficulty": "intermediate",
     "estimatedTime": "10 minutes",

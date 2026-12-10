@@ -47,6 +47,7 @@ interface Guide {
   author: string;
   relatedLinks?: { title: string; url: string; isExternal?: boolean }[];
   sources?: { title: string; url: string }[];
+  seoTitle?: string;
   monetization?: { vertical: string };
   nextSteps?: NextStepItem[];
 }
@@ -70,7 +71,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   }
 
   const url = `https://www.sassahelphub.co.za/guides/${id}`;
-  const title = clampTitle(guide.title);
+  const title = clampTitle(guide.seoTitle || guide.title);
   const description = clampDescription(guide.description);
   return {
     title,

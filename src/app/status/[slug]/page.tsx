@@ -34,6 +34,7 @@ interface StatusMeaning {
   related: string[];
   last_updated: string;
   author: string;
+  seo_title?: string;
 }
 
 const DEFAULT_CHECK_METHODS = [
@@ -55,7 +56,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   const status = data.find((s) => s.slug === params.slug);
   if (!status) return { title: "Status Not Found" };
   const url = `https://www.sassahelphub.co.za/status/${params.slug}`;
-  const title = clampTitle(resolveTemplates(status.title));
+  const title = clampTitle(resolveTemplates(status.seo_title || status.title));
   const description = clampDescription(resolveTemplates(status.description));
   return {
     title,
