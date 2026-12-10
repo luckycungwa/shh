@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { LinkButton, Chip, Card, CardBody, Divider } from "@/components/ui/nextui";
 import {
   FaQuestionCircle, FaInfoCircle, FaCheckCircle, FaExclamationTriangle,
-  FaClock, FaMobileAlt, FaBan, FaArrowRight, FaHospital, FaPhone,
+  FaClock, FaMobileAlt, FaBan, FaArrowRight, FaPhone,
   FaIdCard, FaUniversity,
 } from "react-icons/fa";
 import NextLink from "next/link";
