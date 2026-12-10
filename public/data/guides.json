@@ -371,6 +371,219 @@
     ]
   },
   {
+    "id": "sassa-srd-r624-income-threshold",
+    "title": "SASSA R624 Income Limit: How the SRD Means Test Works",
+    "seoTitle": "SASSA R624 Income Limit: SRD Means Test",
+    "description": "The R624 income limit decides whether your SRD grant is approved each month. What counts as a deposit, what does not, and what to do if you are declined.",
+    "category": "Eligibility & Requirements",
+    "difficulty": "beginner",
+    "estimatedTime": "9 minutes",
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=400&fit=crop&auto=format",
+    "imageAlt": "Bank card and South African rand notes on a desk",
+    "steps": [
+      {
+        "title": "The short answer: R624 a month, tested every month",
+        "content": "R624 is the monthly income limit for the SRD grant. SASSA tests it every month, not once when you apply. If the money coming into accounts linked to your ID number stays under R624 for a month, the income part of the test passes for that month. If it goes over, that month can be declined even though nothing else about your situation changed. R624 is not what you are paid — the payment is R370.",
+        "tips": [
+          "R624 is the limit. R370 is the payment. They are different numbers and they change for different reasons.",
+          "The test runs on deposits, not on what you earn on paper and not on what you spend."
+        ]
+      },
+      {
+        "title": "Why the limit is R624 and not R370",
+        "content": "They answer two different questions. R370 is how much SASSA pays an approved beneficiary. R624 is the amount of income above which you are treated as not needing the grant. If R624 looks low, that is the objection people raise most often — a single week of minimum-wage work already exceeds it. The rule is what it is: an SRD applicant has to fall below R624 of income a month, which in practice means a month containing one ordinary payslip will almost always fail the income test.",
+        "tips": [
+          "Being paid R370 does not make your limit R370. The limit stays R624 regardless of the grant amount."
+        ]
+      },
+      {
+        "title": "What SASSA actually looks at: deposits, not salary",
+        "content": "The check is run against money entering bank accounts linked to your ID number, through the Payments Association of South Africa (PASA) and the banks. SASSA does not read your payslip. It sees the money arriving in the account. That is why the wording on your status talks about an income <em>source</em> rather than a salary: any deposit can be read as income, whoever sent it.",
+        "tips": [
+          "SASSA can see accounts you never declared, as long as they are linked to your ID number.",
+          "The system looks at money in only. It does not look at what you spend."
+        ]
+      },
+      {
+        "title": "What counts toward the R624 total",
+        "content": "Any money that lands in an account linked to your ID during the month:<ul><li>Salary or wages paid into an account</li><li>A UIF payment</li><li>Money sent by a family member or a friend</li><li>A stokvel payout</li><li>An eWallet, CashSend or instant money transfer</li><li>A refund, a once-off sale, or money for goods you sold</li><li>The SRD grant itself, once it is paid into an account</li></ul>Treat the grant as part of the total. It is a deposit into a linked account like any other, and assuming it counts leaves roughly R254 of headroom in a month — which is the safe number to plan around.",
+        "tips": [
+          "A deposit of a few hundred rand is enough to breach the limit if the grant is already in the account.",
+          "Money that goes into a savings account is just as visible as money going into a current account."
+        ]
+      },
+      {
+        "title": "What does not count",
+        "content": "Cash you keep at home, money that never enters a South African bank account, airtime, vouchers or app credit, and money you spend rather than receive. None of it appears in the deposit data, so none of it can be read as income. That is simply how the check works, not a loophole to lean on — the moment any of it is banked, it becomes visible.",
+        "tips": [
+          "Cash earnings only matter to the R624 test once they are deposited.",
+          "If a shop pays you in airtime or vouchers and it never reaches a bank account, it does not appear in the data."
+        ]
+      },
+      {
+        "title": "The awkward cases: gifts, stokvels and money you hold for someone else",
+        "content": "These three produce most of the complaints about the R624 rule. A gift from a relative, a stokvel payout that is really your own savings coming back, and money a friend asks you to keep in your account all arrive as deposits, and the system cannot tell any of them apart from a wage. SASSA has not published a list of deposit types it excludes. In practice the total is treated as the total — which is why an appeal exists for months where the record is genuinely wrong, and why the habits at the end of this page matter more than arguing about the definition.",
+        "tips": [
+          "Never lend your bank account or card to someone else. Their deposits become your income on the record.",
+          "Screenshot the deposits with dates visible if you plan to appeal a month."
+        ]
+      },
+      {
+        "title": "Exactly R624: what happens on the boundary",
+        "content": "SASSA publishes the limit as R624 a month. Read literally, income above R624 is what fails the test, so R624 itself should pass. The check is not run by a person reading your statement, and the boundary is not something SASSA explains in public. Plan to stay clearly under the number rather than landing exactly on it and hoping the system rounds the same way you do."
+      },
+      {
+        "title": "Three months, three different outcomes",
+        "content": "The same person, the same grant, three months: January — the R370 grant lands, nothing else, total R370, under the limit, approved. February — the grant plus R300 sent by a cousin, total R670, over the limit, declined. March — grant only, and a R1,200 stokvel payout that lands in the first week of <em>April</em>, so March passes and April fails. Nothing about the person changed across those three months. Only the timing of deposits did. That is the entire mechanic, and it is why \"I passed last month, so why not this month?\" has no useful answer — the months are not the same month.",
+        "tips": [
+          "The check does not average the year. One month stands or falls on its own."
+        ]
+      },
+      {
+        "title": "Which accounts the check can actually see",
+        "content": "Any account opened with your ID number: current, savings, transmission, and accounts at banks you no longer use. A closed account can still appear in the data for a period after it is closed, which is one of the few ways to get a decline with no deposit you can point to. Before you conclude the record is wrong, ask your bank for a statement covering every account linked to your ID — not just the one you think you use.",
+        "tips": [
+          "If a statement shows an account you never opened, stop treating it as an administrative error.",
+          "The SRD portal shows your status, not a list of accounts. The bank is where the account history lives."
+        ]
+      },
+      {
+        "title": "If someone else is using your ID",
+        "content": "An account you did not open, a UIF record from a job you never had, or a payroll entry from a department you never worked for are not administrative errors — they are identity misuse, and they produce declines that look exactly like real income. Handle it as fraud: open a case at SAPS and report it to SASSA. Keep the case number. An appeal on its own will not remove a record created by someone else, because the appeal can only reassess information SASSA already had, and that information includes the fraudulent record.",
+        "tips": [
+          "Report it rather than arguing with the number. The record has to be deleted, not explained.",
+          "Never pay anyone who offers to 'clear' a SASSA record for a fee."
+        ]
+      },
+      {
+        "title": "Why the same account can pass one month and fail the next",
+        "content": "The test is monthly and looks at one month at a time. A month with no deposits beyond the grant passes. A month with a R700 payout fails, even if the eleven months around it were empty. That is why a single good month in an otherwise empty year can produce a decline, and equally why a decline in one month does not carry into the next — the following month is assessed from scratch.",
+        "tips": [
+          "A decline is a decision about one month, not a verdict about you."
+        ]
+      },
+      {
+        "title": "The words you will see on your status",
+        "content": "The income parts of the automated check show up under several different phrases, and they are not all the same thing. <strong>Income Source Detected</strong> and <strong>Alternative Income Detected</strong> mean the check found money it read as income. <strong>Source Limit Exceeded</strong> means the total went past the limit for that month. <strong>Means Test Failed</strong> is the umbrella phrase for a failed check. <strong>Self-Exclusion Response Found</strong> is a generic decline that does not name the factor. <strong>Income Not Proven</strong> is different again: the check could not establish your position either way, so the month was not approved rather than actively rejected.",
+        "tips": [
+          "Check the exact wording before you act, because not every decline is an income decline.",
+          "Our decline reasons hub lists every code with the fix for each."
+        ]
+      },
+      {
+        "title": "If you are declined over R624, appeal the month",
+        "content": "An income decline is appealable within 90 days of the decision. Lodge it on the SASSA SRD appeals portal using your ID number, the phone number on the application and the PIN sent to that phone. Each declined month is appealed separately. The important limit: the SRD appeal does not allow you to upload new evidence. The tribunal reassesses the information SASSA already had, so an appeal works when the record was wrong at the time — for example a deposit that was not yours, or a duplicate account — and does not work as a way to explain things after the fact.",
+        "tips": [
+          "The Independent Tribunal for Social Assistance Appeals must finalise an appeal within 90 days of receiving it.",
+          "Missing your 90 days does not stop you applying again for a new month, but it closes that month for good."
+        ]
+      },
+      {
+        "title": "Keeping under R624: what actually works",
+        "content": "The rules are blunt, so the habits have to be too.<ul><li>Use one account for the grant and keep other deposits out of it.</li><li>Do not let family route money through your account, and never lend the card.</li><li>Keep deposits small and infrequent rather than lumping a payout into one month.</li><li>Do not open a business or stokvel account in your own name while relying on the SRD grant.</li><li>If your income is regular and above R624, the SRD grant is not the right grant for your situation — plan around that rather than around an appeal.</li></ul>"
+      },
+      {
+        "title": "R624 is not the limit for permanent grants",
+        "content": "Permanent grants use much higher thresholds — for the Older Persons and Disability grants the income limit is R9,350 a month for a single person, alongside an asset test. The R624 figure applies to the SRD grant only. If someone in your household receives a permanent grant, that grant is tested under its own rules and does not drag the SRD threshold up or down for you.",
+        "tips": [
+          "Do not use R9,350 as a target for SRD — it is a different test for a different grant."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is the R624 limit per person or per household?",
+        "a": "Per person. The check runs on deposits into accounts linked to the applicant's own ID number. Another adult in the house earning an income does not, by itself, push you over the limit — but money they transfer into your account does."
+      },
+      {
+        "q": "Does the SRD grant itself count toward the R624 limit?",
+        "a": "Treat it as counting. The grant is a deposit into a linked account like any other, and assuming it counts leaves roughly R254 of room in a month. That is the number to plan around."
+      },
+      {
+        "q": "Does a gift from a family member count as income?",
+        "a": "It arrives as a deposit, and the system cannot tell a gift from a wage. SASSA has not published a list of deposit types it excludes. If the only deposits in a declined month were gifts, that is the situation an appeal is for."
+      },
+      {
+        "q": "Does a stokvel payout count toward R624?",
+        "a": "Yes. A stokvel payout is a deposit into your account, even though it is your own savings coming back to you. It counts in the month it lands."
+      },
+      {
+        "q": "I earn cash — does that count?",
+        "a": "Only once it enters a bank account. The check reads deposits, so cash you keep and spend without banking it does not appear. Banking it later moves it into the month you banked it, not the month you earned it."
+      },
+      {
+        "q": "Does a Child Support Grant count as income for the SRD?",
+        "a": "The check runs on deposits into accounts linked to your own ID. If another grant is paid into that same account, it is visible to the check, and SASSA has not published how it treats grant deposits in the SRD test. If the only money in a declined month was grant payments, that is exactly the case to appeal."
+      },
+      {
+        "q": "I was declined but my deposits were under R624 — what now?",
+        "a": "Appeal that month within 90 days. A decline with no deposit to explain it usually means the record is wrong: another account linked to your ID, someone else using your identity, or a stale entry from a database check. The appeal is free and does not require documents."
+      },
+      {
+        "q": "Will the R624 limit increase?",
+        "a": "There is no announced increase. The threshold changes only when National Treasury and SASSA say so, usually around the February Budget. Until then, any other figure you see online is speculation."
+      },
+      {
+        "q": "Does one decline affect my next month's application?",
+        "a": "No. SRD eligibility is assessed fresh every month against current data. A decline in one month does not disqualify you for the next and does not remove the grant permanently."
+      },
+      {
+        "q": "What if my income is genuinely above R624?",
+        "a": "Then the decision is correct and an appeal will not change it. The SRD grant is aimed at people below that limit, and the honest move is to plan around your actual income rather than around an appeal."
+      }
+    ],
+    "tags": [
+      "r624",
+      "srd income limit",
+      "means test",
+      "sassa income threshold",
+      "srd decline",
+      "bank deposits"
+    ],
+    "lastUpdated": "2026-12-10",
+    "author": "Lucky Cungwa",
+    "sources": [
+      {
+        "title": "SASSA SRD Grant Portal",
+        "url": "https://srd.sassa.gov.za"
+      },
+      {
+        "title": "Official SASSA Website",
+        "url": "https://www.sassa.gov.za"
+      },
+      {
+        "title": "National Treasury",
+        "url": "https://www.treasury.gov.za"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "title": "All SASSA decline reasons explained",
+        "url": "/decline-reasons"
+      },
+      {
+        "title": "Income Source Detected: appeal guide",
+        "url": "/guides/income-source-detected-appeal"
+      },
+      {
+        "title": "SASSA Bulk Means Test explained",
+        "url": "/guides/bulk-means-test"
+      },
+      {
+        "title": "Working while on the R370 SRD grant",
+        "url": "/guides/micro-business-srd"
+      },
+      {
+        "title": "SASSA Means Test Calculator",
+        "url": "/tools/means-test-calculator"
+      },
+      {
+        "title": "Check your SASSA SRD status",
+        "url": "/status-check"
+      }
+    ]
+  },
+  {
     "id": "apply-child-support-grant",
     "title": "How to Apply for the SASSA Child Support Grant in 2026",
     "description": "Step-by-step guide to applying for the SASSA Child Support Grant in 2026: eligibility rules and the income means test, the documents you need, how to apply online, in person or by post, what happens after you apply, the payment amount and dates, common mistakes that cause delays, and what to do if your application is declined.",
@@ -2309,6 +2522,10 @@
         "title": "Stokvel & e-Wallet Decline Guide",
         "url": "/guides/stokvel-e-wallet",
         "isExternal": false
+      },
+      {
+        "title": "How the R624 income check works",
+        "url": "/guides/sassa-srd-r624-income-threshold"
       }
     ],
     "monetization": {
@@ -2444,6 +2661,10 @@
         "title": "How to Appeal",
         "url": "/appeals/how-to-appeal",
         "isExternal": false
+      },
+      {
+        "title": "The R624 income limit explained",
+        "url": "/guides/sassa-srd-r624-income-threshold"
       }
     ]
   },
@@ -2468,7 +2689,8 @@
         "content": "SASSA's mandate is to pay grants only to people who genuinely qualify. The bulk means test ensures that beneficiaries who have income from other sources are not receiving grants they are not entitled to. The system specifically looks for: bank accounts that receive regular deposits not declared in your application, income from part-time or informal work, rental income, pension income from other sources (like a private pension or retirement annuity), and any deposits that push your total monthly income over the threshold for your grant type. For the SRD R370 grant, the threshold is R624 per month total deposits. For permanent grants like Old Age, the income threshold is much higher (R9,350/month for a single person). The system does not look at your spending — only deposits. SASSA cannot see what you spend your money on, only what comes into your accounts.",
         "tips": [
           "A single deposit of R625 or more in a month can trigger an SRD decline — even if it is a gift.",
-          "SASSA does not check cash in your home or money held outside the banking system."
+          "SASSA does not check cash in your home or money held outside the banking system.",
+          "The R624 rule is explained in full in our SRD income limit guide."
         ]
       },
       {
@@ -2543,9 +2765,8 @@
     "author": "Lucky Cungwa",
     "relatedLinks": [
       {
-        "title": "Understanding the SASSA Means Test",
-        "url": "/guides/bulk-means-test",
-        "isExternal": false
+        "title": "The R624 income limit explained",
+        "url": "/guides/sassa-srd-r624-income-threshold"
       },
       {
         "title": "Why Your Grant Is Checked Every Month",
@@ -5340,6 +5561,10 @@
       {
         "title": "Payment dates and calendar",
         "url": "/payment-calendar"
+      },
+      {
+        "title": "The R624 income limit explained",
+        "url": "/guides/sassa-srd-r624-income-threshold"
       }
     ]
   }

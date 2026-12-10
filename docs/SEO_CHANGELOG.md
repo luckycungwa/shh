@@ -353,3 +353,43 @@ in the 15 December pass. `/updates/update-2026-011` still renders a cut title bu
 **Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
 programmatic audit of all 260 built pages finds no rendered title above 43 characters plus suffix and
 no title cut mid-phrase in guides (0 remaining), grants or banking.
+
+## 2026-12-10 — New guide: `/guides/sassa-srd-r624-income-threshold` (competitor gap #3)
+
+Both competitors target the R624 query and we had no explainer — only a calculator. This is the page
+that owns the term.
+
+| | |
+| --- | --- |
+| URL | `/guides/sassa-srd-r624-income-threshold` |
+| SERP title | `SASSA R624 Income Limit: SRD Means Test \| SASSA Help Hub` (56 total, 39 before suffix) |
+| H1 | SASSA R624 Income Limit: How the SRD Means Test Works |
+| Meta | `The R624 income limit decides whether your SRD grant is approved each month. What counts as a deposit, what does not, and what to do if you are declined.` (153) |
+| Canonical | `https://www.sassahelphub.co.za/guides/sassa-srd-r624-income-threshold` |
+| Length | 2,301 words, 15 sections, 10 FAQs |
+| Schema | `HowTo` + `FAQPage` + `BreadcrumbList` + `Article` |
+
+Sections: R624 vs R370 → why the limit is R624 → deposits not salary → what counts → what does not →
+gifts/stokvels/money you hold for others → the exact-R624 boundary → three months, three outcomes
+(worked arithmetic) → which accounts the check can see → why a month passes then fails → the status
+wording you will actually see → identity misuse as fraud → the 90-day appeal and its no-new-evidence
+limit → habits that work → R624 is not the permanent-grant threshold.
+
+**Deliberate omissions.** No invented list of excluded deposit types — SASSA has not published one, so
+the page says so and routes the reader to the appeal. No case law or litigation claims. The R9,350
+permanent-grant figure is reused from `/guides/bulk-means-test`, where it is already published.
+
+**Duplicate control.** Three existing pages touch this topic, so the split is explicit: this page owns
+the *definition and mechanics* of the threshold; `/guides/micro-business-srd` keeps the "can I work"
+angle; `/guides/bulk-means-test` keeps the enforcement/flagging angle. `/guides/bulk-means-test`
+now links here and no longer links to itself — its `relatedLinks` contained its own URL, so one of its
+four related links was a no-op.
+
+**Inbound links added:** `/guides/bulk-means-test`, `/guides/micro-business-srd`,
+`/guides/income-source-detected-appeal`, `/guides/srd-r350-vs-r370`, plus the three status pages in the
+income-check family — `/status/alternative-income-detected`, `/status/source-limit-exceeded`,
+`/status/means-test-failed`.
+
+**Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
+sitemap 184 → 185 with the new URL; all 42 internal links on the page resolve (only `/logo.png` and
+`/search`, which are site chrome, are not sitemap URLs); 46 pages link to it. `/status-check` untouched.
