@@ -40,6 +40,7 @@ interface GrantSection {
 
 interface GrantData {
   title: string;
+  seo_title?: string;
   description: string;
   slug: string;
   last_updated: string;
@@ -61,7 +62,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   try {
     const data: GrantData = getGrantData(`${params.slug}.json`);
     const url = `https://www.sassahelphub.co.za/grants/${params.slug}`;
-    const title = clampTitle(resolveTemplates(data.title));
+    const title = clampTitle(resolveTemplates(data.seo_title || data.title));
     const description = clampDescription(resolveTemplates(data.description));
     return {
       title,

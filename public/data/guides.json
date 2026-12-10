@@ -507,7 +507,8 @@
         "isExternal": false
       }
     ],
-    "last_updated": "2026-10-23"
+    "last_updated": "2026-10-23",
+    "seoTitle": "Apply for the SASSA Child Support Grant"
   },
   {
     "id": "guide-reinstate-grant",
@@ -549,7 +550,8 @@
       "grant restoration"
     ],
     "lastUpdated": "2026-07-07",
-    "author": "Lucky Cungwa"
+    "author": "Lucky Cungwa",
+    "seoTitle": "How to Reinstate a Lapsed SASSA Grant"
   },
   {
     "id": "lost-phone-number",
@@ -654,7 +656,8 @@
         "url": "/guides/sim-replacement-south-africa",
         "description": "If your SIM is lost or stolen"
       }
-    ]
+    ],
+    "seoTitle": "Lost or Changed Your SASSA Phone Number"
   },
   {
     "id": "moya-app-sassa",
@@ -909,7 +912,8 @@
         "url": "/guides/srd-reapplication",
         "description": "When you must reapply"
       }
-    ]
+    ],
+    "seoTitle": "SASSA USSD Codes: Check Your Grant Status"
   },
   {
     "id": "sassa-whatsapp",
@@ -1052,7 +1056,8 @@
         "url": "/guides/bank-details-pending-fix",
         "description": "Verified steps"
       }
-    ]
+    ],
+    "seoTitle": "SASSA WhatsApp: 082 601 0111"
   },
   {
     "id": "grant-amounts-history",
@@ -1155,7 +1160,8 @@
         "url": "https://www.treasury.gov.za",
         "isExternal": true
       }
-    ]
+    ],
+    "seoTitle": "SASSA Grant Amounts 2020-2026"
   },
   {
     "id": "stokvel-e-wallet",
@@ -1238,7 +1244,8 @@
         "url": "tel:0800601011",
         "isExternal": false
       }
-    ]
+    ],
+    "seoTitle": "Stokvel Payouts & e-Wallet Transfers"
   },
   {
     "id": "appeal-timeline",
@@ -1542,7 +1549,8 @@
         "url": "https://srd.sassa.gov.za",
         "isExternal": true
       }
-    ]
+    ],
+    "seoTitle": "SASSA Grants Compared: SRD vs Old Age"
   },
   {
     "id": "sassa-online-security",
@@ -1637,7 +1645,8 @@
         "url": "https://srd.sassa.gov.za",
         "isExternal": true
       }
-    ]
+    ],
+    "seoTitle": "Is That SASSA Site Real? Safety Check"
   },
   {
     "id": "life-certification",
@@ -1725,7 +1734,8 @@
         "url": "/guides/elife-certification-troubleshooting",
         "isExternal": false
       }
-    ]
+    ],
+    "seoTitle": "SASSA Life Certification 2026"
   },
   {
     "id": "document-checklist",
@@ -1851,7 +1861,8 @@
         "url": "https://www.dha.gov.za",
         "isExternal": true
       }
-    ]
+    ],
+    "seoTitle": "SASSA Documents Checklist 2026"
   },
   {
     "id": "sassa-payment-methods",
@@ -2052,7 +2063,8 @@
         "url": "tel:0800601011",
         "isExternal": false
       }
-    ]
+    ],
+    "seoTitle": "Fix 'Bank Details Pending' on SASSA"
   },
   {
     "id": "biometric-fix-guide",
@@ -2184,7 +2196,8 @@
         "url": "/guides/sassa-online-security",
         "isExternal": false
       }
-    ]
+    ],
+    "seoTitle": "SASSA Biometric Verification Not Working"
   },
   {
     "id": "micro-business-srd",
@@ -2313,7 +2326,8 @@
         "description": "Build skills at no cost"
       }
     ],
-    "last_updated": "2026-10-23"
+    "last_updated": "2026-10-23",
+    "seoTitle": "Working While on the R370 SRD Grant"
   },
   {
     "id": "income-source-detected-appeal",
@@ -2548,7 +2562,8 @@
         "url": "tel:0800601011",
         "isExternal": false
       }
-    ]
+    ],
+    "seoTitle": "SASSA Bulk Means Test Explained"
   },
   {
     "id": "alternative-id-grants",
@@ -2657,7 +2672,8 @@
         "url": "tel:0800601011",
         "isExternal": false
       }
-    ]
+    ],
+    "seoTitle": "SASSA Grants with an Alternative ID"
   },
   {
     "id": "grant-verification-process",
@@ -3072,7 +3088,8 @@
         "url": "tel:0800601011",
         "isExternal": false
       }
-    ]
+    ],
+    "seoTitle": "SASSA Asks You to Update Your Details"
   },
   {
     "id": "best-bank-accounts-sassa-2026",
@@ -3244,7 +3261,8 @@
         "url": "/grants/srd-r370-grant",
         "description": "Eligibility, payment dates and how to apply"
       }
-    ]
+    ],
+    "seoTitle": "Best Bank Accounts for SASSA Grants"
   },
   {
     "id": "missing-grant-payment-guide",
@@ -4096,7 +4114,8 @@
       }
     ],
     "image": "https://images.unsplash.com/photo-1603796846098-2dfc64de9cb4?w=1200&h=400&fit=crop&auto=format",
-    "imageAlt": "ID document and smartphone used to open a bank account"
+    "imageAlt": "ID document and smartphone used to open a bank account",
+    "seoTitle": "How to Open a Bank Account for SASSA"
   },
   {
     "id": "sim-replacement-south-africa",
@@ -4199,7 +4218,8 @@
         "url": "/guides/lost-phone-number",
         "description": "If your number changed"
       }
-    ]
+    ],
+    "seoTitle": "How to Replace a Lost or Stolen SIM"
   },
   {
     "id": "affordable-data-bundles-south-africa",
@@ -4296,7 +4316,8 @@
         "url": "/guides/sassa-whatsapp",
         "description": "Check status without data"
       }
-    ]
+    ],
+    "seoTitle": "Cheapest Data Bundles in South Africa"
   },
   {
     "id": "ways-to-make-extra-income-south-africa",
@@ -4388,7 +4409,8 @@
         "url": "/guides/compare-financial-options-south-africa",
         "description": "Avoid bad debt"
       }
-    ]
+    ],
+    "seoTitle": "Ways to Earn Extra Income in SA"
   },
   {
     "id": "free-skills-courses-south-africa",
@@ -4477,7 +4499,8 @@
         "url": "/guides/compare-financial-options-south-africa",
         "description": "Manage money while learning"
       }
-    ]
+    ],
+    "seoTitle": "Free Skills Courses in South Africa"
   },
   {
     "id": "funeral-cover-south-africa-comparison",
@@ -4568,7 +4591,8 @@
         "url": "/grants/old-age-pension",
         "description": "Grant amounts and eligibility"
       }
-    ]
+    ],
+    "seoTitle": "Funeral Cover in South Africa Compared"
   },
   {
     "id": "what-does-funeral-cover-cost",
@@ -4655,7 +4679,8 @@
         "url": "/grants/child-support-grant",
         "description": "Grant amounts and eligibility"
       }
-    ]
+    ],
+    "seoTitle": "How Much Does Funeral Cover Cost in SA"
   },
   {
     "id": "compare-financial-options-south-africa",
@@ -4747,7 +4772,8 @@
         "url": "/guides/free-skills-courses-south-africa",
         "description": "Improve your prospects"
       }
-    ]
+    ],
+    "seoTitle": "Compare Financial Options in South Africa"
   },
   {
     "id": "official-sassa-portal-guide",
@@ -4891,7 +4917,8 @@
         "url": "/sassa-offices",
         "description": "For in-person help"
       }
-    ]
+    ],
+    "seoTitle": "The Official SASSA Websites and Portals"
   },
   {
     "id": "srd-reapplication",
@@ -5033,7 +5060,8 @@
         "url": "/status/approved",
         "description": "Approved, Pending, Declined and more"
       }
-    ]
+    ],
+    "seoTitle": "SRD Reapplication: When You Must Reapply"
   },
   {
     "id": "sassa-balance-check",
@@ -5179,7 +5207,8 @@
         "url": "/payment-calendar",
         "description": "When pay days fall"
       }
-    ]
+    ],
+    "seoTitle": "SASSA Grant Balance Check: Bank USSD"
   },
   {
     "id": "srd-r350-vs-r370",

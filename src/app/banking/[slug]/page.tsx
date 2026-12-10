@@ -19,6 +19,7 @@ interface BankingMethod {
   slug: string;
   provider: string;
   title: string;
+  seo_title?: string;
   description: string;
   intro: string;
   how_it_works: string[];
@@ -46,7 +47,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
   const method = readAll().find((m) => m.slug === params.slug);
   if (!method) return { title: "Payment Method Not Found" };
   const url = `https://www.sassahelphub.co.za/banking/${params.slug}`;
-  const title = clampTitle(method.title);
+  const title = clampTitle(method.seo_title || method.title);
   const description = clampDescription(method.description);
   return {
     title,

@@ -310,3 +310,46 @@ is a 301 to `/guides/bank-details-pending-fix` (Phase 5), so the title never rea
 **Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
 re-ran the title audit across all 260 built pages — no unbalanced-quote or stop-word endings remain
 except the `Terms of Service` possessive and the redirected update above. `/status-check` untouched.
+
+## 2026-12-10 — Serp-title pass: 38 titles that were cut mid-phrase across guides, grants and banking
+
+The earlier fix caught titles that ended on a dangling quote or stop-word. It missed the larger
+problem: `clampTitle` cuts at a word boundary, so a long title usually loses its **object**, not a
+preposition — and that reads as broken while looking superficially fine.
+
+Examples of what was live before this change:
+
+| URL | Rendered before | Rendered after |
+| --- | --- | --- |
+| `/guides/what-does-funeral-cover-cost` | How Much Does Funeral Cover Cost in South | How Much Does Funeral Cover Cost in SA |
+| `/guides/guide-reinstate-grant` | How to Reinstate a Lapsed or Suspended | How to Reinstate a Lapsed SASSA Grant |
+| `/guides/sassa-update-information` | What to Do If SASSA Asks You to Update | SASSA Asks You to Update Your Details |
+| `/guides/grant-amounts-history` | SASSA Grant Amounts 2020–2026: Complete | SASSA Grant Amounts 2020-2026 |
+| `/guides/official-sassa-portal-guide` | The Official SASSA Websites: SRD Portal | The Official SASSA Websites and Portals |
+| `/guides/micro-business-srd` | How to Work While Receiving the R370 SRD | Working While on the R370 SRD Grant |
+| `/guides/bulk-means-test` | SASSA Bulk Means Test: Why SASSA Checks | SASSA Bulk Means Test Explained |
+| `/guides/document-checklist` | SASSA Documents Checklist 2026: Every Grant | SASSA Documents Checklist 2026 |
+| `/grants/care-dependency-grant` | SASSA Care Dependency Grant 2026: Complete | SASSA Care Dependency Grant 2026 |
+| `/grants/war-veterans-grant` | SASSA War Veterans Grant 2026: Complete | SASSA War Veterans Grant 2026 |
+| `/grants/disability-grant` | SASSA Disability Grant 2026: Eligibility | SASSA Disability Grant 2026: Who Qualifies |
+| `/banking/tymebank` | SASSA Grant Into TymeBank — Guide | SASSA Grant Into TymeBank — How It Works |
+| `/banking/bank-transfer` | SASSA Grant Bank Transfer — How to Receive | SASSA Grant Bank Transfer — How It Works |
+| `/banking/capitec` | SASSA Grant Into Capitec — How to Receive | SASSA Grant Into Capitec — How It Works |
+| `/banking/cash-send-boxer` | SASSA Cash Send at Boxer — How to Collect | *(already complete at 41)* |
+
+**Scale:** 28 of 43 guides were over the 43-character budget and every one of those rendered a cut
+title. 5 grant pages and 4 banking pages had the same defect. All 38 now fit, and none is cut.
+
+**Method:** the short-title field added in the previous pass (`seoTitle` in `guides.json`,
+`seo_title` in the grant and banking JSON) is now honoured by two more templates —
+`/grants/[slug]` and `/banking/[slug]` — so the long authored title still renders as the H1 while the
+SERP title stays complete. Example: `/banking/tymebank` keeps the H1 "SASSA Grant Into TymeBank — Guide
+to Receiving & Checking Your Status" and shows "SASSA Grant Into TymeBank — How It Works" in the SERP.
+
+**Not touched:** `/status-check` (held to 15 December) still renders 55 characters and will be handled
+in the 15 December pass. `/updates/update-2026-011` still renders a cut title but is a 301 to
+`/guides/bank-details-pending-fix`, so it never reaches a search result.
+
+**Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
+programmatic audit of all 260 built pages finds no rendered title above 43 characters plus suffix and
+no title cut mid-phrase in guides (0 remaining), grants or banking.
