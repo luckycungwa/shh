@@ -454,3 +454,33 @@ there will be added in that pass.
 **Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
 sitemap 185 → 186; all 48 internal links resolve; title 34 + suffix and meta 143, both complete (the
 first draft of the meta cut at 158 on "what to do" and was rewritten before commit).
+
+## 2026-12-10 — Competitor gap #5 closed by strengthening `/status/approved`, not by adding a page
+
+The plan called for a new page answering "approved but no payment date" and "how long after approval
+until paid". Reading the existing page first showed it already owned both: the title is literally
+"SASSA Approved but No Pay Day", and its 7 FAQs included "How long after 'Approved' until I get a Pay
+Day?". A new URL would have recreated the exact cannibalisation that the merge pass in this same
+release was meant to remove.
+
+**Changed instead, on `/status/approved`:**
+
+- **New step: "The week after approval, in order."** Turns the answer into a sequence — approval →
+  Pay Day assignment (day 0–7) → batch runs → money reflects (1–3 business days) → what to do at
+  3 business days past Pay Day. The page previously described these as prose in two separate fields;
+  the sequence is what people are actually looking for.
+- **Two FAQs added, worded as the query:** "Approved but no payment date after a week — should I
+  worry?" and "How long after approval until the money is actually paid?" The second gives the
+  realistic 2–10 day window from approval to money in hand, which the page implied but never stated.
+- Added `/status-check-permanent-grants` to its related links, so someone on a permanent grant who
+  lands here is routed to the right page.
+
+**No facts added.** Every figure (1–7 days to a Pay Day, 1–3 business days to reflect, the 15th
+assessment point) was already published on this page. `/status/approved` now renders 1,890 words
+including chrome, up from roughly 1,450, with 9 FAQ schema questions.
+
+**Gap map updated** with a progress log so the remaining items (#6, #8, #9) are visible and #5 is
+recorded as deliberately not built.
+
+**Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
+timeline and both new FAQs present in the rendered HTML; `/status-check` still untouched.

@@ -369,6 +369,10 @@
         "content": "Log into the SRD portal and look for a 'Pay Day' date next to your approved status. Approved without a Pay Day simply means your payment batch has not run yet."
       },
       {
+        "title": "The week after approval, in order",
+        "content": "<ul><li><strong>Day 0, approval:</strong> your application has passed identity, income and bank checks. Nothing has been paid yet.</li><li><strong>Day 0 to 7:</strong> SASSA assigns your Pay Day. This is your batch date, and it is personal to you — your neighbour's date can differ by days.</li><li><strong>Pay Day:</strong> the batch runs and the money is released. This is when the status changes from Approved to Paid.</li><li><strong>1 to 3 business days after Pay Day:</strong> the money reflects in your account or is ready to collect, depending on your bank and payment method.</li><li><strong>3 business days after Pay Day, still nothing:</strong> stop waiting and work through the missing payment guide before you contact SASSA.</li></ul>"
+      },
+      {
         "title": "Check Again After the 15th",
         "content": "Statuses and Pay Day dates are most reliably updated after the 15th of each month, following bank verification. Check back then before taking any action."
       },
@@ -425,6 +429,14 @@
       {
         "q": "Can I be approved and then never paid?",
         "a": "Approval is assessed monthly and remains subject to your details staying valid until the payment batch runs. If your banking details become invalid, your income exceeds the threshold, or a new database check flags your application, your status can change before payment. That is why it is important to keep your bank details and phone number up to date."
+      },
+      {
+        "q": "Approved but no payment date after a week — should I worry?",
+        "a": "Check again after the 15th. Pay Day dates are assigned during the assessment cycle and are most reliably updated after the 15th, when bank verification for the month has run. If the month ends and there is still no Pay Day next to your Approved status, query it on 0800 60 10 11 or at a SASSA office with your ID. Approved without a date for more than a full cycle is not normal."
+      },
+      {
+        "q": "How long after approval until the money is actually paid?",
+        "a": "A Pay Day is usually assigned within 1 to 7 days of approval, and the money usually reflects 1 to 3 business days after that Pay Day. So the realistic window from Approved to money in hand is roughly 2 to 10 days, and it depends on your batch, your bank and your payment method rather than on anything you do."
       }
     ],
     "who_to_contact": [
@@ -450,7 +462,8 @@
       "/payment-calendar",
       "/guides/missing-grant-payment-guide",
       "/grants/srd-r370-grant",
-      "/status/bank-details-pending"
+      "/status/bank-details-pending",
+      "/status-check-permanent-grants"
     ],
     "last_updated": "2026-10-23",
     "author": "Lucky Cungwa"

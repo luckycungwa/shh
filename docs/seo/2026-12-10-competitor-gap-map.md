@@ -84,3 +84,23 @@ editor with author page — they have that too (two authors), so it is not a dif
 | 7 | `decline-reasons` hub (2,500+ words) | fixes the templated cluster and gives them a target |
 | 8 | Payment-date estimator + back-pay calculator | featured snippets, repeat visits |
 | 9 | Food parcels / multiple grants / death of beneficiary | coverage completeness, lower priority |
+
+## Progress log
+
+| # | Item | Status | Where |
+| --- | --- | --- | --- |
+| 1 | Duplicate-intent consolidation | **Done** 10 Dec | 5 pages 301'd, see `SEO_CHANGELOG.md` |
+| 2 | `/guides/srd-r350-vs-r370` | **Done** 10 Dec | 1,479 words |
+| 7 | `decline-reasons` hub | **Done** 10 Dec | `/decline-reasons`, 2,300 words |
+| 3 | `/guides/sassa-srd-r624-income-threshold` | **Done** 10 Dec | 2,301 words |
+| 4 | `/status-check-permanent-grants` | **Done** 10 Dec | 2,560 words |
+| 5 | Approved but no payment date + how long after approval | **No new page — already covered** | `/status/approved` already owned both queries. Added an explicit Approved-to-Paid timeline step and two FAQs matching the query wording instead of building a second page that would split the same intent. |
+| 6 | `/guides/which-number-is-linked-sassa` | Open | |
+| 8 | Payment-date estimator + back-pay calculator | Open | |
+| 9 | Food parcels / multiple grants / death of beneficiary | Open | |
+
+**Note on #5.** The original plan called for a new page. Reading the existing `/status/approved` first
+showed it already answered "approved but no payment date" in its title, description and 7 FAQs,
+including "How long after 'Approved' until I get a Pay Day?". Building `sassa-approved-no-payment-date`
+as a separate URL would have recreated exactly the cannibalisation item #1 was meant to remove. The
+page was strengthened instead.
