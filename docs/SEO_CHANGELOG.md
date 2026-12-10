@@ -147,3 +147,52 @@ batch-processing dates and the personal Pay Day on srd.sassa.gov.za can differ.
   (DSD News' newest SASSA item is the Meyerton reopening, 9 Dec). The governance block attributes
   the dates to SASSA's December 2026 announcement and points at sassa.gov.za; a direct statement
   link should be added to `sourceURL` if the owner has one.
+
+## 2026-12-10 — New page: `/guides/srd-r350-vs-r370` (competitor gap, item 2 of 9)
+
+Both `srdstatustool.co.za` and `checkgrantstatus.co.za` target "R350 vs R370" with a dedicated page
+(`guides/srd-r350-to-r370`, `sassa-r350-vs-r370`). We had no page for it — only a FAQ answer buried
+on `/how-much-is-srd-grant`. Built one page that answers the query directly and carries the numbers
+we already publish elsewhere, so nothing new had to be sourced.
+
+| URL | Before | After |
+| --- | --- | --- |
+| `/guides/srd-r350-vs-r370` | 404 — did not exist | **New.** Title `SASSA R350 vs R370: What You Get Paid \| SASSA Help Hub` (54) |
+| `/guides/srd-r350-vs-r370` meta | — | `SASSA pays R370, not R350. R350 has not been paid since March 2024. What changed, why old pages still say R350, and how to check your own amount.` (145) |
+| `/guides/srd-r350-vs-r370` H1 | — | SASSA R350 vs R370: What You Get Paid |
+| `/guides/srd-r350-vs-r370` canonical | — | `https://www.sassahelphub.co.za/guides/srd-r350-vs-r370` |
+
+**Content:** 1,479 words / 7 sections — the short answer, when R350 was correct, the April 2024
+change, why "R350" still appears everywhere (out-of-date pages, scraped pages, scam pages), why the
+R624 limit is a different number from the R370 amount, why a payment can be less than R370, and how
+to confirm your own amount and Pay Day. 7 FAQs. Author Lucky Cungwa, `lastUpdated` 2026-12-10.
+
+**Facts check:** no new figure introduced. R370 since April 2024, R350 from May 2020 to March 2024,
+and the R624 monthly income limit all come from `canonical-facts.json` (`srd_grant_amount`,
+`srd_income_limit`) and match `/guides/grant-amounts-history`. No increase is claimed or predicted;
+the page says an increase is only real if Treasury/SASSA announces it, which matches the existing
+"do not believe claims of a pending SRD increase" wording on the amounts guide.
+
+**Link check:** 41 internal links render; every one resolves to a page in the sitemap except the
+static asset references and `/search`, which exists and is `noindex` by design. Outbound: status
+check, how-much, grant-amounts-history, micro-business-srd, `/grants/srd-r370-grant`,
+`/payment-calendar`.
+
+**Schema:** page inherits the standard guide stack — `HowTo` + `HowToStep`, `FAQPage`, `Person`,
+`BreadcrumbList`, `Organization`, `WebSite`. No new schema type added.
+
+**Inbound links added (so it is not an orphan):**
+- `/how-much-is-srd-grant` — body button "R350 vs R370: what changed" under "Where Does the R370
+  Amount Come From?", plus a next-step card.
+- `/guides/grant-amounts-history` — first entry in `relatedLinks`.
+
+**Also fixed on `/how-much-is-srd-grant` (same commit, accuracy only):**
+- Body said the SRD is processed "in a batch window in the last week of the month" — false for
+  December 2026 (21–23 December). Now: "a batch window that it announces each month (for December
+  2026, 21 to 23 December)".
+- `lastUpdated` 2026-09-18 → 2026-12-10 (schema `dateModified` follows it).
+- Title, meta description and H1 **unchanged** (56 / 159 chars, both in range).
+
+**Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors (same 2 stale Sep/Oct
+governance warnings); `npm run build` succeeds, 266/266 static pages (265 → 266); sitemap 187 → 188
+URLs with no duplicate `<loc>`. `/status-check` **not touched** — still held to 15 December.

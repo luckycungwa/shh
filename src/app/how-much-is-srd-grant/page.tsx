@@ -10,7 +10,7 @@ import { getFact } from "../../lib/canonical-facts";
 import NextStepCard from "../../components/affiliate/NextStepCard";
 
 const currentYear = getCurrentYearString();
-const lastUpdated = "2026-09-18";
+const lastUpdated = "2026-12-10";
 const srdAmount = getFact("srd_grant_amount");
 const incomeLimit = getFact("srd_income_limit");
 const ageMin = getFact("srd_age_range_min");
@@ -97,6 +97,7 @@ export default function HowMuchIsSrdGrantPage() {
           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
             The SRD grant was introduced in 2020 as a temporary R350 monthly payment during the COVID-19 pandemic. It was raised from <strong>R350 to R370</strong> in 2024 to keep up with rising prices. The amount and the R624 income limit are confirmed in the national budget announced by the Minister of Finance, most recently verified against the {currentYear} Budget.
           </p>
+          <LinkButton href="/guides/srd-r350-vs-r370" color="warning" variant="flat" className="font-bold">R350 vs R370: what changed</LinkButton>
           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
             Any future increase is typically announced during the annual National Budget Speech. Until such an announcement, the amount stays at <strong>{srdAmount}</strong> — do not fall for messages claiming the grant has gone up or down, as most of those are scams.
           </p>
@@ -133,6 +134,7 @@ export default function HowMuchIsSrdGrantPage() {
               { title: "Check my SRD status", url: "/status-check", description: "See if you qualify this month" },
               { title: "Read the full SRD grant guide", url: "/grants/srd-r370-grant", description: "Application, eligibility and payments" },
               { title: "Declined? How to appeal", url: "/guides/appeal-guide", description: "Free appeal on the ITSAA portal" },
+              { title: "R350 vs R370 explained", url: "/guides/srd-r350-vs-r370", description: "Why you still see the old amount" },
               { title: "Do I qualify? Use the checker", url: "/eligibility-check", description: "Basic eligibility questions" },
             ]}
           />
@@ -143,7 +145,7 @@ export default function HowMuchIsSrdGrantPage() {
         <section className="space-y-6">
           <h2 className="text-3xl font-black">When Will I Actually Be Paid?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-            The SRD payment does not have a fixed date every month. SASSA processes it in a batch window in the last week of the month, and each beneficiary gets a "Pay Day" date on their status check once approved. After Pay Day, the money usually reflects in your bank within 1 to 3 business days.
+            The SRD payment does not have a fixed date every month. SASSA processes it in a batch window that it announces each month (for December 2026, 21 to 23 December), and each beneficiary gets a "Pay Day" date on their status check once approved. After Pay Day, the money usually reflects in your bank within 1 to 3 business days.
           </p>
           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
             Check your status for your personal Pay Day date rather than relying on third-party schedules, and only go to a retail point to collect once you receive the payment SMS.

@@ -1142,6 +1142,10 @@
     "author": "Lucky Cungwa",
     "relatedLinks": [
       {
+        "title": "R350 vs R370: what changed",
+        "url": "/guides/srd-r350-vs-r370"
+      },
+      {
         "title": "SASSA Website",
         "url": "https://www.sassa.gov.za",
         "isExternal": true
@@ -5173,6 +5177,139 @@
         "title": "Payment calendar",
         "url": "/payment-calendar",
         "description": "When pay days fall"
+      }
+    ]
+  },
+  {
+    "id": "srd-r350-vs-r370",
+    "title": "SASSA R350 vs R370: What You Get Paid",
+    "description": "SASSA pays R370, not R350. R350 has not been paid since March 2024. What changed, why old pages still say R350, and how to check your own amount.",
+    "category": "Payments & Dates",
+    "difficulty": "beginner",
+    "estimatedTime": "8 minutes",
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=400&fit=crop&auto=format",
+    "imageAlt": "South African rand notes and coins on a table",
+    "steps": [
+      {
+        "title": "The short answer: R370, not R350",
+        "content": "If you are approved for the Social Relief of Distress (SRD) grant in 2026, the amount is R370 per month. R350 is the old amount. SASSA has not paid R350 to anyone since March 2024. The grant itself never changed — only the amount did. So 'R350' and 'R370' are the same grant at two different points in time, not two different grants and not two payments you can claim.",
+        "tips": [
+          "Any page, page title or WhatsApp message that offers you 'R350' today is either out of date or trying to get your ID number.",
+          "Your own amount is shown on srd.sassa.gov.za once your application is approved."
+        ]
+      },
+      {
+        "title": "When R350 was the correct amount",
+        "content": "The SRD grant began in May 2020 as part of the COVID-19 emergency response, at R350 per month. It stayed at R350 for four years — through the rest of the pandemic, through the extensions, and through the court challenges that kept the grant alive. If you applied between May 2020 and March 2024, R350 was what you were paid, and every article from that period quoting R350 was correct at the time."
+      },
+      {
+        "title": "The change to R370 in April 2024",
+        "content": "The grant was increased to R370 from April 2024 and has stayed at R370 since. There has been no increase through 2025 or 2026. That is four years at R350 followed by R370 — which is why so much of the internet still says R350: it was the amount for longer than it has not been.",
+        "tips": [
+          "If a page says 'SASSA R350 grant 2026', check its last-updated date. If it has no date, treat the amount as unverified."
+        ]
+      },
+      {
+        "title": "Why 'R350' still appears everywhere",
+        "content": "Three reasons. First, old articles that were never updated and still rank. Second, scraped or AI-generated pages that copied those old articles. Third, scam pages that deliberately use R350 because it is the number people remember, then ask for an ID number, a PIN or a 'release fee' to 'unlock' the payment. A real SASSA payment never requires a fee, and SASSA never asks for your PIN."
+      },
+      {
+        "title": "The R624 rule is not the same thing as the amount",
+        "content": "R370 is what you are paid. R624 is the monthly income limit used to decide whether you qualify. They are separate numbers and they move independently: the payment went from R350 to R370, but the income test has been R624 per month throughout. Being paid R370 does not mean your income limit is R370 — it means SASSA checks whether the total deposited into accounts linked to your ID stayed below R624 for that month.",
+        "tips": [
+          "If your deposits cross R624 in a month, the risk is a 'Declined' or income-related status for that month, not a smaller payment."
+        ]
+      },
+      {
+        "title": "Why you might receive less than R370",
+        "content": "A payment lower than R370 is usually not a changed amount. The common causes are a partial month (you were approved partway through the cycle), money recovered against an earlier overpayment, deductions you authorised, or bank charges on a cash-send or e-wallet collection. If the shortfall is unexplained, check your status on the SRD portal first, then raise it with SASSA on 0800 60 10 11 rather than with anyone on social media."
+      },
+      {
+        "title": "How to confirm your own amount and pay date",
+        "content": "Go to srd.sassa.gov.za, enter your ID number and the cellphone number you applied with, and check the status. If it says Approved, the portal shows your payment information and your personal 'Pay Day' — the date your batch is processed. Everyone is not paid on the same day. Our status check guide walks through the portal step by step, and the payment calendar shows the current month's processing window.",
+        "tips": [
+          "Use only srd.sassa.gov.za. Lookalike domains that ask for your ID and then show a fake 'approved' result are the most common SASSA scam in 2026."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is SASSA still paying R350?",
+        "a": "No. The SRD grant has paid R370 per month since April 2024. R350 was the amount from May 2020 to March 2024 and has not been paid since."
+      },
+      {
+        "q": "When did the SRD grant increase from R350 to R370?",
+        "a": "From April 2024. The grant stayed at R350 for four years before that, and it has stayed at R370 since — there has been no increase in 2025 or 2026."
+      },
+      {
+        "q": "Are R350 and R370 different grants?",
+        "a": "No. It is the same Social Relief of Distress grant. R350 is the old amount, R370 is the current amount. You cannot claim both, and nobody is owed a 'difference' between them."
+      },
+      {
+        "q": "Will the SRD grant increase again?",
+        "a": "There is no confirmed increase. Amounts change only when National Treasury and SASSA announce it, usually around the February Budget. Until you see it from Treasury or SASSA, any 'R380' or 'R400' figure you see online is speculation."
+      },
+      {
+        "q": "Does the R624 income limit change when the amount changes?",
+        "a": "No. R624 per month is the income threshold used to test eligibility. It is a separate figure from the R370 payment and did not change when the payment rose from R350."
+      },
+      {
+        "q": "Why did I only get part of the R370?",
+        "a": "Usually a partial month, a recovery against an earlier overpayment, an authorised deduction, or bank charges on a cash-send collection. Check your status on srd.sassa.gov.za, then query it with SASSA on 0800 60 10 11."
+      },
+      {
+        "q": "I applied when the grant was R350 — must I reapply for R370?",
+        "a": "No. The amount changed automatically for approved beneficiaries. You do not need to reapply because the amount changed."
+      }
+    ],
+    "tags": [
+      "r350",
+      "r370",
+      "srd amount",
+      "grant increase",
+      "sassa amount",
+      "r624"
+    ],
+    "lastUpdated": "2026-12-10",
+    "author": "Lucky Cungwa",
+    "sources": [
+      {
+        "title": "SASSA SRD Grant Portal",
+        "url": "https://srd.sassa.gov.za"
+      },
+      {
+        "title": "Official SASSA Website",
+        "url": "https://www.sassa.gov.za"
+      },
+      {
+        "title": "National Treasury",
+        "url": "https://www.treasury.gov.za"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "title": "Check your SASSA SRD status",
+        "url": "/status-check"
+      },
+      {
+        "title": "How much is the SRD grant?",
+        "url": "/how-much-is-srd-grant"
+      },
+      {
+        "title": "SRD grant amounts 2020-2026",
+        "url": "/guides/grant-amounts-history"
+      },
+      {
+        "title": "The R624 income check explained",
+        "url": "/guides/micro-business-srd"
+      },
+      {
+        "title": "SRD R370 grant guide",
+        "url": "/grants/srd-r370-grant"
+      },
+      {
+        "title": "Payment dates and calendar",
+        "url": "/payment-calendar"
       }
     ]
   }
