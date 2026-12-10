@@ -580,6 +580,10 @@
       {
         "title": "Check your SASSA SRD status",
         "url": "/status-check"
+      },
+      {
+        "title": "Which number is linked to your grant?",
+        "url": "/guides/which-number-is-linked-sassa"
       }
     ]
   },
@@ -785,8 +789,8 @@
         ]
       },
       {
-        "title": "Try the SASSA Self-Service Portal First",
-        "content": "Before visiting a SASSA office, try the new 2026 SASSA Self-Service Portal at www.sassa.gov.za. Click on 'Self-Service Portal' and log in with your 13-digit ID number and the cellphone number registered with SASSA. If you can still receive SMS on your old number (e.g., you have the SIM but lost the phone), you can update your contact details directly in the portal — including your cellphone number, address, and other profile information. This method works 24/7 and takes about 5 minutes.",
+        "title": "Try SASSA's online services portal first",
+        "content": "SASSA's online services portal lives at services.sassa.gov.za. It is a separate system from the SRD portal and needs its own registered account. Register or log in with your 13-digit ID number and the cellphone number registered with SASSA. The limit is the obvious one: logging in sends a one-time PIN to the number on the record, so <strong>if the old number can no longer receive SMS, the online route cannot get you in</strong> and you need the office. If you still have the old SIM in another handset, the online route works.",
         "tips": [
           "The self-service portal requires you to receive an OTP on your current registered number — if you cannot, skip to the SASSA office visit below.",
           "You need a smartphone with a camera for facial recognition if the portal prompts for biometric verification."
@@ -810,7 +814,7 @@
       },
       {
         "title": "Wait for the Update to Be Processed",
-        "content": "After submitting the form, SASSA takes 3 to 7 working days to update your phone number in the system. Once the update is complete, you will receive a confirmation SMS on your new number. You can then log into the SRD portal using your new number. If after 10 working days you still have not received the SMS, call the SASSA helpline at 0800 60 10 11.",
+        "content": "An update made at an office is not instant. Check your status after a few working days rather than the same afternoon. If nothing has changed after 10 working days, call the SASSA helpline on 0800 60 10 11 with the date you visited and the office name. SASSA does not publish a standard turnaround for contact-detail changes, so treat any specific number of days you read elsewhere as an estimate rather than a promise.",
         "tips": [
           "Do not ask SASSA to update a number that is not RICA-registered in your name.",
           "If you urgently need to check your status, use the WhatsApp line (082 601 0111) — it uses your WhatsApp number, not your SASSA registered number."
@@ -818,7 +822,7 @@
       },
       {
         "title": "Update Your Number on the Moya App (Alternative)",
-        "content": "If you have access to the Moya App, you can sometimes update your contact information through its SASSA service channel. Open Moya, find the SASSA SRD section, and look for 'Update Profile Details'. However, this does not always work — the in-person SASSA office visit remains the most reliable method for a phone number change.",
+        "content": "Moya is a zero-data app that carries SASSA services, including status checks. Whether the contact-detail update is exposed varies by app version, and it cannot help if the old number is dead, because any change still has to verify you. Treat Moya as a convenience for people who can already get into their record, not as a way around a lost number. The in-person route at a SASSA office remains the reliable one for a number change.",
         "tips": [
           "The Moya App method works only if you are already logged into your SASSA profile on another device.",
           "If you lost your phone entirely, the SASSA office visit is your only option."
@@ -828,11 +832,11 @@
     "faqs": [
       {
         "q": "Can I change my SASSA phone number online?",
-        "a": "Yes — if you can still receive SMS on your current registered number. Use the 2026 SASSA Self-Service Portal at www.sassa.gov.za and update your profile under 'Contact Details'. You will receive an OTP to confirm. If you lost access to your old number entirely, you must visit a SASSA office in person with your ID document."
+        "a": "Only if you can still receive SMS on the number already on the record, because the change is confirmed with a one-time PIN sent to it. If you can, use the online services portal at services.sassa.gov.za and look for the contact-details option. If you cannot receive that PIN, no online route will work and you have to go to a SASSA office with your ID."
       },
       {
         "q": "How long does it take for SASSA to update my phone number?",
-        "a": "SASSA typically processes phone number changes within 3 to 7 working days. You will receive an SMS confirmation on your new number once the update is complete."
+        "a": "SASSA does not publish a standard turnaround for contact-detail changes. Expect days rather than hours. If nothing has changed after 10 working days, call 0800 60 10 11 with the date you visited and the office name — do not assume it was processed without a confirmation SMS."
       }
     ],
     "tags": [
@@ -844,6 +848,10 @@
     "lastUpdated": "2026-07-07",
     "author": "Lucky Cungwa",
     "relatedLinks": [
+      {
+        "title": "Which number is linked to your grant?",
+        "url": "/guides/which-number-is-linked-sassa"
+      },
       {
         "title": "SASSA SRD Portal",
         "url": "https://srd.sassa.gov.za",
@@ -871,6 +879,172 @@
       }
     ],
     "seoTitle": "Lost or Changed Your SASSA Phone Number"
+  },
+  {
+    "id": "which-number-is-linked-sassa",
+    "title": "Which Phone Number Is Linked to Your SASSA Grant?",
+    "seoTitle": "Which Number Is Linked to My SASSA Grant",
+    "description": "The SRD grant is tied to one cellphone number — the one you applied with. How to work out which number that is, test it, and what to do when it is dead.",
+    "category": "Manage Your Account",
+    "difficulty": "beginner",
+    "estimatedTime": "6 minutes",
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&h=400&fit=crop&auto=format",
+    "imageAlt": "A cellphone showing an SMS conversation",
+    "steps": [
+      {
+        "title": "Only one number matters for the grant",
+        "content": "Your SASSA SRD record is tied to the cellphone number you typed on the application. That number receives the one-time PIN every time you check your status, lodge an appeal or change your banking details. It also receives the verification links and the notices that tell you something is under review. If you cannot receive SMS on it, you cannot self-serve anything on the SRD side — which is why this one detail blocks so many people.",
+        "tips": [
+          "It is the number on the application, not necessarily the number you use today.",
+          "The SRD portal asks for your ID number and that phone number together. Both have to match."
+        ]
+      },
+      {
+        "title": "Three different numbers people confuse",
+        "content": "There are three separate records, and mixing them up wastes a lot of time:<ul><li><strong>Your SASSA number</strong> — the one on the SRD application. This is the one that receives PINs.</li><li><strong>Your bank's notification number</strong> — whatever your bank uses to send you transaction alerts. It has nothing to do with SASSA and changing it changes nothing on your grant.</li><li><strong>Your Home Affairs record</strong> — the identity record SASSA checks against. It holds your ID details, not your cellphone number for grant purposes.</li></ul>",
+        "tips": [
+          "If SASSA cannot reach you, updating the number at your bank will not fix it."
+        ]
+      },
+      {
+        "title": "SASSA will not show you the number on the record",
+        "content": "There is no page that displays the number linked to your ID. That is deliberate: a tool that revealed a registered number to anyone holding an ID number would hand scammers a way to confirm which number to target. What you get instead is a mismatch message when the pair you entered is wrong — the portal tells you the combination does not match, not what the right number is.",
+        "tips": [
+          "A 'details do not match' error does not mean your grant was cancelled. It means the ID and number pair failed.",
+          "Anyone offering to reveal 'the number SASSA has for you' is guessing or phishing."
+        ]
+      },
+      {
+        "title": "Test a candidate number on the SRD portal",
+        "content": "The cheapest way to confirm a number is to use it. Go to srd.sassa.gov.za, enter your ID number and the number you think is on the record, and continue. If the pair is correct you will be asked to enter a PIN or you will see your status. If it is wrong, the check fails — and that failure is the answer. Repeat with the next candidate. You are not locked out for trying, and nothing changes on your record.",
+        "tips": [
+          "Try your current number first, then any number you used around the time you applied.",
+          "Do this only on srd.sassa.gov.za. Lookalike domains that promise a faster result are the most common SASSA scam."
+        ]
+      },
+      {
+        "title": "Where to find it in your own records",
+        "content": "If you cannot remember the number, work backwards through evidence you already have:<ul><li>Search your SMS history for messages from SASSA — the OTP and confirmation messages came from that number thread.</li><li>Think about which handset you used on the day you applied, and whether that SIM still exists.</li><li>If a family member, a friend or a community worker helped you apply, ask them what number they entered.</li><li>If you still have the SIM but lost the phone, put it in another handset and check for messages.</li></ul>",
+        "tips": [
+          "An old SIM that still receives SMS is enough to get a PIN. You do not need the original phone."
+        ]
+      },
+      {
+        "title": "If the number is dead or belongs to someone else",
+        "content": "You cannot self-serve from here. The number on the record has to be changed, and that requires proving who you are in person. Go to a SASSA office with your original ID book or smart ID card and ask for the contact details to be updated. If the new number is registered in your own name and you have the SIM with you, the update is straightforward; bring proof of the SIM registration if you have it. Our phone-number guide walks through the change step by step.",
+        "tips": [
+          "Do not cancel the old SIM before the update is done if you can avoid it — you may still need one PIN from it.",
+          "Keep the stamped copy of any form you complete at the office."
+        ]
+      },
+      {
+        "title": "The number should be registered in your name",
+        "content": "SASSA expects the number on your record to be yours. Using a relative's or a friend's number creates problems that show up months later: they receive your PINs, they see your status messages, and when the relationship changes you lose access to your own grant record. If you have been using someone else's number, treat changing it as a priority rather than something to do when it becomes a crisis.",
+        "tips": [
+          "A number registered in someone else's name is a common reason an update gets rejected.",
+          "Never let anyone else hold the SIM that receives your SASSA PINs."
+        ]
+      },
+      {
+        "title": "What SASSA sends to that number",
+        "content": "Expect one-time PINs when you log in or lodge an appeal, verification links for banking changes, review notices, and payment or collection messages depending on your payment method. Every one of those is a notification. None of them asks you to reply with your PIN, pay a release fee, or confirm your card details. If a message does any of those things, it is not from SASSA.",
+        "tips": [
+          "SASSA never asks for your PIN or your card number in an SMS.",
+          "Do not forward a verification link to anyone, including someone claiming to be from SASSA."
+        ]
+      },
+      {
+        "title": "If you are receiving nothing at all",
+        "content": "Before you conclude the record is wrong, rule out the boring causes: the SIM is inactive because it was not used for months, the message storage is full, the number is blocked in your phone settings, or your network has barred premium and short-code SMS. Put the SIM in another handset and ask your network to confirm it is active and receiving. If messages still do not arrive, the problem is on the SASSA side and the office is the next step.",
+        "tips": [
+          "Prepaid SIMs that go unused can be recycled by the network. If the number now belongs to someone else, you need the office."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which number does SASSA use for my SRD grant?",
+        "a": "The cellphone number you entered on the SRD application. That is the number that receives one-time PINs for status checks, appeals and banking changes. It is not your bank's notification number and it is not taken from your Home Affairs record."
+      },
+      {
+        "q": "How do I find out which number SASSA has for me?",
+        "a": "There is no page that displays it. The practical method is to test candidates on srd.sassa.gov.za with your ID number: the pair that gets you a PIN prompt or a status is the one on the record. If none works, a SASSA office can see the record with your ID."
+      },
+      {
+        "q": "I applied with a friend's or relative's number — can I change it?",
+        "a": "Yes, and you should. You cannot do it by yourself if you cannot receive the PIN, so go to a SASSA office with your ID and have the contact details updated to a number registered in your own name."
+      },
+      {
+        "q": "Can I have two numbers on my SASSA record?",
+        "a": "The SRD record holds one contact number, and it is the one used for PINs and notices. Some channels, like WhatsApp, run from whatever number you message from, but that does not change the number on the record."
+      },
+      {
+        "q": "Why am I not getting the OTP or PIN?",
+        "a": "Check the SIM is active and receiving, that message storage is not full, and that short-code SMS is not blocked. If the SIM was unused for a long time it may have been recycled, in which case the number no longer belongs to you and the office has to update it."
+      },
+      {
+        "q": "Can I check my status without the linked number?",
+        "a": "Not on the SRD portal, because the PIN goes to that number. The alternative is a SASSA office with your ID. Free channels like the USSD line also run against the same record, so they do not bypass a wrong number."
+      },
+      {
+        "q": "Does changing my number affect my payment?",
+        "a": "It should not change the amount or the grant, but it changes where your PINs and notices go, and an update at the office can take a few days to reflect. Do not close the bank account or change payment method at the same time if you can avoid it — one change at a time is easier to trace."
+      },
+      {
+        "q": "Someone phoned asking to confirm the number linked to my grant. Is that SASSA?",
+        "a": "Treat it as a scam. SASSA does not phone to confirm your registered number, and it never asks for a PIN, a card number or a fee. Put the phone down and check your status yourself on srd.sassa.gov.za."
+      }
+    ],
+    "tags": [
+      "sassa phone number",
+      "linked number",
+      "srd contact details",
+      "otp",
+      "change number",
+      "account access"
+    ],
+    "lastUpdated": "2026-12-10",
+    "author": "Lucky Cungwa",
+    "sources": [
+      {
+        "title": "SASSA SRD Grant Portal",
+        "url": "https://srd.sassa.gov.za"
+      },
+      {
+        "title": "Official SASSA Website",
+        "url": "https://www.sassa.gov.za"
+      },
+      {
+        "title": "SASSA WhatsApp line",
+        "url": "https://wa.me/27826010111"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "title": "Lost or changed your SASSA phone number",
+        "url": "/guides/lost-phone-number"
+      },
+      {
+        "title": "Check your SASSA SRD status",
+        "url": "/status-check"
+      },
+      {
+        "title": "SASSA USSD codes",
+        "url": "/guides/ussd-codes"
+      },
+      {
+        "title": "SASSA WhatsApp numbers",
+        "url": "/guides/sassa-whatsapp"
+      },
+      {
+        "title": "Bank details pending",
+        "url": "/status/bank-details-pending"
+      },
+      {
+        "title": "Permanent grant status check",
+        "url": "/status-check-permanent-grants"
+      }
+    ]
   },
   {
     "id": "moya-app-sassa",
@@ -1099,6 +1273,10 @@
         "title": "SASSA Helpline",
         "url": "tel:0800601011",
         "isExternal": false
+      },
+      {
+        "title": "Which number is linked to your grant?",
+        "url": "/guides/which-number-is-linked-sassa"
       }
     ],
     "monetization": {
@@ -1243,6 +1421,10 @@
         "title": "SASSA SRD Portal",
         "url": "https://srd.sassa.gov.za",
         "isExternal": true
+      },
+      {
+        "title": "Which number is linked to your grant?",
+        "url": "/guides/which-number-is-linked-sassa"
       }
     ],
     "monetization": {
@@ -2275,6 +2457,10 @@
         "title": "SASSA Helpline",
         "url": "tel:0800601011",
         "isExternal": false
+      },
+      {
+        "title": "Which number is linked to your grant?",
+        "url": "/guides/which-number-is-linked-sassa"
       }
     ],
     "seoTitle": "Fix 'Bank Details Pending' on SASSA"
@@ -3216,7 +3402,7 @@
       },
       {
         "title": "Step 4: Confirm the Update Was Processed",
-        "content": "After your visit, the officer should confirm that your information has been updated in the system. Ask for the confirmation in writing or get a reference number. If SASSA said they would process the update and notify you, ask how long it will take — usually 3 to 7 working days for phone number changes, 1 to 2 working days for address or contact detail changes, and immediate for document verification updates. If you do not hear back within the stated timeframe, call the SASSA helpline on 0800 60 10 11 and provide your reference number. Do not assume the update was processed if you did not receive confirmation.",
+        "content": "After your visit, the officer should confirm that your information has been updated in the system. Ask for the confirmation in writing or get a reference number. If SASSA said they would process the update and notify you, ask what to expect. SASSA does not publish standard turnarounds, but document verification happens during the visit while contact-detail and banking changes take longer. Any specific day count you read elsewhere is an estimate. If you do not hear back within the stated timeframe, call the SASSA helpline on 0800 60 10 11 and provide your reference number. Do not assume the update was processed if you did not receive confirmation.",
         "tips": [
           "Write down the date, time, and name of the officer you spoke to.",
           "Keep the confirmation slip with your other important documents."
@@ -3250,7 +3436,7 @@
       },
       {
         "q": "Can I update my SASSA information online instead of visiting an office?",
-        "a": "Some updates can be done online. Phone number changes, banking details, and address updates may be done through the SASSA Self-Service Portal at www.sassa.gov.za. However, if SASSA specifically asked you to visit an office, you must go in person — the online portal may not allow the type of update needed."
+        "a": "Some changes can be made through SASSA's online services portal at services.sassa.gov.za, but only when the change can be confirmed with a one-time PIN sent to the number already on your record. If SASSA specifically asked you to visit an office, go in person — the online option will not cover the change you need."
       },
       {
         "q": "What happens if I ignore the request to update my information?",
@@ -3258,7 +3444,7 @@
       },
       {
         "q": "How long does it take for SASSA to process an information update?",
-        "a": "Simple updates (address, contact details) take 1 to 2 working days. Phone number changes take 3 to 7 working days. Document verification updates are usually processed immediately during your office visit."
+        "a": "It depends on the update, and SASSA does not publish a standard turnaround for any of them. Document verification happens during the office visit. Contact-detail and address changes are usually quicker than a banking or phone-number change, but any specific number of days you read elsewhere — including on this site previously — is an estimate. Ask the officer what to expect, and follow up on 0800 60 10 11 if nothing has changed after 10 working days."
       }
     ],
     "tags": [

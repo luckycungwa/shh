@@ -173,7 +173,8 @@
     "related": [
       "/guides/bank-details-pending-fix",
       "/status/approved",
-      "/payment-calendar"
+      "/payment-calendar",
+      "/guides/which-number-is-linked-sassa"
     ],
     "last_updated": "2026-08-31",
     "author": "Lucky Cungwa"
@@ -233,7 +234,8 @@
       "/status/pending",
       "/status/declined",
       "/guides/biometric-fix-guide",
-      "/faq"
+      "/faq",
+      "/guides/which-number-is-linked-sassa"
     ],
     "last_updated": "2026-08-31",
     "author": "Lucky Cungwa"

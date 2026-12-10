@@ -484,3 +484,63 @@ recorded as deliberately not built.
 
 **Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
 timeline and both new FAQs present in the rendered HTML; `/status-check` still untouched.
+
+## 2026-12-10 — New guide: `/guides/which-number-is-linked-sassa` (gap #6) + two fabricated facts removed
+
+### The new page
+
+| | |
+| --- | --- |
+| URL | `/guides/which-number-is-linked-sassa` |
+| SERP title | `Which Number Is Linked to My SASSA Grant \| SASSA Help Hub` (57 total, 40 before suffix) |
+| H1 | Which Phone Number Is Linked to Your SASSA Grant? |
+| Meta | 152 chars |
+| Length | 1,502 words, 9 sections, 8 FAQs |
+
+The query is a utility question with no good answer anywhere: "which number is linked to my grant".
+SASSA does not publish one, and the reason is sound — a lookup that revealed a registered number to
+anyone holding an ID number would tell scammers exactly which number to target. So the page explains
+that plainly, then gives the method that actually works:
+
+- **Test candidates on srd.sassa.gov.za.** The ID + number pair that gets you a PIN prompt is the one
+  on the record. A failure is the answer, nothing changes on your record, and you are not locked out.
+- **Work backwards through your own evidence** — SMS history from SASSA, the handset used on the day,
+  whoever helped you apply, an old SIM in another phone.
+- **When the number is dead**, it cannot be fixed online, because the change itself is confirmed by a
+  PIN to the number you no longer have. That is the office route.
+
+It also separates the three numbers people confuse (SASSA record / bank notification number / Home
+Affairs record), covers what SASSA actually sends to that number, and closes with the rule that
+matters: nothing SASSA sends asks for your PIN, a card number or a fee.
+
+### Two fabricated facts removed from existing pages
+
+Writing this page exposed claims already live elsewhere in the number cluster that were never
+sourced. Both are gone:
+
+| Page | Was published | Now |
+| --- | --- | --- |
+| `/guides/lost-phone-number` | "Use the 2026 SASSA Self-Service Portal at www.sassa.gov.za and update your profile under 'Contact Details'" | Points at the real portal, `services.sassa.gov.za`, and states the limit: the change is confirmed by a PIN to the old number, so it cannot work if that number is dead |
+| `/guides/lost-phone-number` | "SASSA typically processes phone number changes within 3 to 7 working days" | SASSA publishes no standard turnaround; follow up after 10 working days |
+| `/guides/sassa-update-information` | "Phone number changes, banking details, and address updates may be done through the SASSA Self-Service Portal at www.sassa.gov.za" | Same correction — `services.sassa.gov.za`, and only where the change can be PIN-verified |
+| `/guides/sassa-update-information` | "Simple updates take 1 to 2 working days. Phone number changes take 3 to 7 working days. Document verification updates are usually processed immediately" | Turnarounds removed. Document verification happens during the visit; nothing else has a published standard |
+| `/guides/sassa-update-information` (step) | Same per-type day counts repeated in the office-visit step | Rewritten to match |
+
+There is no "Self-Service Portal" link on www.sassa.gov.za. The site's real online-services entry point
+is `services.sassa.gov.za`, which the homepage links to as "Social Grant Applications". The invented
+turnaround figures had no source at all. Both would have been caught by an editor who checked, which
+is the standard this cluster should have been held to when it was written.
+
+Also softened the Moya step on `/guides/lost-phone-number`: it previously implied you can "sometimes"
+change your number through the app. It now says the contact-detail option varies by app version, and
+that Moya cannot help when the number is dead because any change still has to verify you.
+
+**Guardrail check:** the new page deliberately does not mention SMS `32555` or `*134*7737#`. Both are
+already flagged in `canonical-facts.json` as widely shared but unconfirmed on sassa.gov.za, and the
+repo rule is that they are never presented as official methods. Verified absent from the rendered HTML.
+
+**Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
+sitemap 186 → 187; all 37 internal links on the new page resolve; 7 pages link in (lost-phone-number,
+ussd-codes, sassa-whatsapp, bank-details-pending-fix, the R624 guide, `/status/bank-details-pending`,
+`/status/identity-verification`); grep confirms the removed wording is gone from the built HTML.
+`/status-check` untouched.
