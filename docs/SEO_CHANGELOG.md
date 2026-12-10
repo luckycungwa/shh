@@ -544,3 +544,63 @@ sitemap 186 → 187; all 37 internal links on the new page resolve; 7 pages link
 ussd-codes, sassa-whatsapp, bank-details-pending-fix, the R624 guide, `/status/bank-details-pending`,
 `/status/identity-verification`); grep confirms the removed wording is gone from the built HTML.
 `/status-check` untouched.
+
+## 2026-12-10 — Two calculators: payment-date estimator + SRD back-pay (gap #8)
+
+Both competitors run a payment-date estimator and a back-pay calculator; we ran neither, and both
+answer questions people type when money is late. Built as tools, not articles, because the answer
+depends on inputs.
+
+| | Payment date estimator | SRD back-pay calculator |
+| --- | --- | --- |
+| URL | `/tools/payment-date-estimator` | `/tools/srd-back-pay-calculator` |
+| Title | `SASSA Payment Date Estimator (2026)` (34 + suffix) | `SRD Back-Pay Calculator (2026)` (29 + suffix) |
+| Meta | 156 chars | 130 chars |
+| Inputs | grant + month | first month approved + first month paid |
+| Schema | `BreadcrumbList` + `FAQPage` | `BreadcrumbList` + `FAQPage` |
+
+### The estimator's honesty rule
+
+It reads `payment-schedule-forecast.json` — the same file `/payment-calendar` uses — and shows a
+**Confirmed** date where SASSA has published one. Only when there is no record at all does it fall
+back to the normal pattern (Older Persons 2nd, Disability 3rd, Children's 4th, moved forward off a
+weekend). That fallback is labelled *Estimated*, and the page says plainly that it does not apply
+SASSA's public-holiday moves.
+
+**The SRD branch never estimates.** SRD R370 has no fixed day, so the tool returns "Not announced
+yet — SASSA announces it in the second half of the month, usually around the 20th". A guessed SRD
+date is the one error that makes a person miss a payment, so the tool refuses to produce one.
+
+It also prints the whole month's schedule beside the answer, so the result is checkable rather than a
+single number.
+
+### The back-pay rule
+
+Counts **approved** months only, at the SRD amount from `canonical-facts.json` (no rand value is
+hardcoded — change the fact and the tool changes). Three caveats are always shown:
+
+- a declined month you did not appeal is not owed — it is a closed decision;
+- an approved appeal sets aside the decision but does not by itself set a payment date;
+- SASSA pays back-pay in a batch and may split it.
+
+This matches what is already published elsewhere on the site (`/guides/srd-reapplication`: "An
+approved appeal sets aside the declined decision, but payment timing is a separate step and is not
+guaranteed"). The tool page repeats the distinction in prose rather than hiding it behind the number.
+
+### Wiring
+
+Both registered in `src/lib/tools/registry.ts` (payments cluster), which automatically adds them to
+the `/tools` hub, the navbar dropdown, the sitemap and site search. Inbound links added from
+`/payment-calendar` (estimator pill), `/tools/payment-troubleshooter`, `/status/approved`,
+`/status/paid`, `/grants/srd-r370-grant`, `/guides/fourth-payment-day-guide` and
+`/guides/missing-grant-payment-guide` — 8 and 5 inbound respectively.
+
+`src/lib/tools/paymentDates.ts` holds the date maths with no hardcoded years: `parseMonthValue`,
+`monthKey`, `projectDate`, `prettyDate`, `monthsBetween`. Projection tested directly — 2 Dec 2026 →
+Wednesday 2 December; 4 Apr 2027 → Monday 5 April; 2 May 2027 → Monday 3 May.
+
+**Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
+sitemap 187 → 189; both pages listed; all 33 links on each resolve; no `{{token}}` leaked into either
+page; SSR of the estimator defaults to the current month and renders the confirmed
+"Wednesday 2 December 2026"; back-pay SSR defaults to Oct→Dec and renders R740 (2 × R370).
+`/status-check` still untouched.

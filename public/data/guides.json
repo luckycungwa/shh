@@ -3797,6 +3797,14 @@
         "title": "Grant Deductions Explained",
         "url": "/guides/sassa-deductions-explained",
         "isExternal": false
+      },
+      {
+        "title": "Payment date estimator",
+        "url": "/tools/payment-date-estimator"
+      },
+      {
+        "title": "SRD back-pay calculator",
+        "url": "/tools/srd-back-pay-calculator"
       }
     ],
     "image": "https://images.unsplash.com/photo-1616077168070-5cb5f5f0a3e2?w=1200&h=400&fit=crop&auto=format",
@@ -4160,6 +4168,10 @@
         "title": "eLife Certification Troubleshooting",
         "url": "/guides/elife-certification-troubleshooting",
         "isExternal": false
+      },
+      {
+        "title": "Payment date estimator",
+        "url": "/tools/payment-date-estimator"
       }
     ],
     "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&h=400&fit=crop&auto=format",

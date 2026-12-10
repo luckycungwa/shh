@@ -19,7 +19,9 @@
     "/guides/appeal-guide",
     "/guides/missing-grant-payment-guide",
     "/guides/bank-details-pending-fix",
-    "/payment-calendar"
+    "/payment-calendar",
+    "/tools/srd-back-pay-calculator",
+    "/tools/payment-date-estimator"
   ],
   "sections": [
     {

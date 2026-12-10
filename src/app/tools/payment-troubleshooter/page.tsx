@@ -67,6 +67,12 @@ export default function PaymentTroubleshooterPage() {
         <NextLink href="/payment-calendar" className="font-bold text-primary-gold hover:underline">
           Payment calendar
         </NextLink>
+        <NextLink href="/tools/payment-date-estimator" className="font-bold text-primary-gold hover:underline">
+          Payment date estimator
+        </NextLink>
+        <NextLink href="/tools/srd-back-pay-calculator" className="font-bold text-primary-gold hover:underline">
+          SRD back-pay calculator
+        </NextLink>
       </div>
     </div>
   );

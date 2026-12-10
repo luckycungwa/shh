@@ -465,7 +465,9 @@
       "/guides/missing-grant-payment-guide",
       "/grants/srd-r370-grant",
       "/status/bank-details-pending",
-      "/status-check-permanent-grants"
+      "/status-check-permanent-grants",
+      "/tools/srd-back-pay-calculator",
+      "/tools/payment-date-estimator"
     ],
     "last_updated": "2026-10-23",
     "author": "Lucky Cungwa"
@@ -672,7 +674,8 @@
     "related": [
       "/status/approved",
       "/payment-calendar",
-      "/faq"
+      "/faq",
+      "/tools/payment-date-estimator"
     ],
     "last_updated": "2026-08-31",
     "author": "Lucky Cungwa"
