@@ -156,6 +156,10 @@
         "title": "SASSA Disability Grant",
         "url": "/grants/disability-grant",
         "isExternal": false
+      },
+      {
+        "title": "SASSA food parcels and relief",
+        "url": "/guides/sassa-food-parcels"
       }
     ]
   },
@@ -1943,9 +1947,505 @@
         "title": "Apply for SRD Grant",
         "url": "https://srd.sassa.gov.za",
         "isExternal": true
+      },
+      {
+        "title": "Can you get more than one grant?",
+        "url": "/guides/multiple-sassa-grants"
       }
     ],
     "seoTitle": "SASSA Grants Compared: SRD vs Old Age"
+  },
+  {
+    "id": "multiple-sassa-grants",
+    "title": "Can You Get More Than One SASSA Grant at Once?",
+    "seoTitle": "Can You Get Two SASSA Grants at Once?",
+    "description": "SASSA pays one main grant per person, but Grant-in-Aid and child grants stack on top. Here is exactly what can and cannot be combined, and why.",
+    "category": "Grants",
+    "difficulty": "beginner",
+    "estimatedTime": "7 minutes",
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=400&fit=crop&auto=format",
+    "imageAlt": "A person reviewing grant paperwork at a table",
+    "steps": [
+      {
+        "title": "One main grant per person — this is the rule that answers most of it",
+        "content": "SASSA pays one adult social grant to a person. The eligibility rules say it directly: an Older Persons applicant <strong>must not be in receipt of another social grant for him or herself</strong>, a Disability applicant <strong>must not be in receipt of another social grant in respect of him or herself</strong>, and a War Veterans applicant cannot be a recipient of other adult grants. So you cannot hold an Older Persons Grant and a Disability Grant at the same time, or either of those plus a War Veterans Grant. It is one main grant, paid to you, for you.",
+        "tips": [
+          "The rule is about grants paid to you as a beneficiary, not about grants paid into the same household.",
+          "If you are already receiving a grant and apply for a second one, the application is refused rather than merged."
+        ]
+      },
+      {
+        "title": "Grant-in-Aid is the exception, because it is a top-up by design",
+        "content": "Grant-in-Aid is a supplementary grant paid to someone who <strong>already receives</strong> an Older Persons, Disability or War Veterans grant and needs regular help from another person with bathing, dressing, cleaning, washing and other personal care because of a physical or mental disability. It is not a competing grant — it exists to be added. The one condition that catches people is that the applicant must not be cared for in an institution that receives a state subsidy for their care or housing.",
+        "tips": [
+          "You do not apply for Grant-in-Aid instead of your grant; you apply for it on top of the grant you already have.",
+          "A state-subsidised old age home or care facility can disqualify the application."
+        ]
+      },
+      {
+        "title": "Child grants run alongside your own grant",
+        "content": "A Child Support Grant is paid to the primary caregiver <strong>in respect of the child</strong>, not to the caregiver for themselves. That is why a grandmother on an Older Persons Grant can also receive Child Support Grants for grandchildren in her care — two different grants, two different beneficiaries. The caregiver must be older than 16 and can be a biological parent or someone unrelated to the child who takes primary responsibility for the child's daily needs.",
+        "tips": [
+          "A caregiver cannot claim for more than six non-biological children.",
+          "The child must live in South Africa and must not be cared for in a state institution."
+        ]
+      },
+      {
+        "title": "The Disability Grant becomes an Older Persons Grant at 60",
+        "content": "This is the change that worries people most, and it is automatic. SASSA's own guidance states that the grant changes from a Disability Grant to an Older Persons Grant in the month the beneficiary turns 60. You do not lose the money and you do not have to fight for a new application — but you should confirm the change has happened on your record, because the amount and the payment day both change.",
+        "tips": [
+          "Disability pays on the 3rd; Older Persons pays on the 2nd. Expect the payment day to move.",
+          "A temporary Disability Grant runs for 6 to 12 months and must be reapplied for if you have not recovered."
+        ]
+      },
+      {
+        "title": "A foster child is paid the Foster Child Grant, not the Child Support Grant",
+        "content": "Which grant a child gets follows the child's legal placement, not the caregiver's preference. A child placed in foster care by the Children's Court is paid the Foster Child Grant, which requires the court order and is valid only for the period of that order. The Child Support Grant is for a child in the care of a biological parent or a permanent caregiver who is not a foster placement. You cannot choose the higher one — and the Foster Child Grant runs on the court order, so when the order lapses the grant lapses with it.",
+        "tips": [
+          "The Foster Child Grant can continue until the child turns 21 if they remain in an educational institution, with an annual application after 18.",
+          "A lapsed court order is the most common reason a foster grant stops."
+        ]
+      },
+      {
+        "title": "Care Dependency Grant is for the child, and can sit alongside your own grant",
+        "content": "Care Dependency Grant is paid to the caregiver of a child under 18 who has been assessed as permanently and severely disabled and needs permanent care. Like the Child Support Grant, it is in respect of the child. So a caregiver who receives a Disability or Older Persons Grant can also receive a Care Dependency Grant for a child in their care. The disqualifier is institutional care: if the child is looked after full-time for more than six months in a government-funded institution, the caregiver is not eligible.",
+        "tips": [
+          "Foster parents are exempt from the means test for the Care Dependency Grant.",
+          "The child needs a medical or assessment report confirming permanent, severe disability."
+        ]
+      },
+      {
+        "title": "What a real household can look like",
+        "content": "A grandmother aged 63 who cares for two grandchildren, one of whom has a severe disability, can legitimately receive: an Older Persons Grant for herself, Child Support Grants for the grandchildren, a Care Dependency Grant for the child with a disability, and Grant-in-Aid if she needs regular personal care herself. That is four payments, and none of them breaks the one-grant rule, because only one is paid to her for her. This is why the household total can look large while each individual grant is small.",
+        "tips": [
+          "Each grant has its own application, its own documents and its own review cycle.",
+          "One person's record being wrong does not usually affect the others, but reviews often look at the whole household."
+        ]
+      },
+      {
+        "title": "What happens if you are paid two grants you are not entitled to",
+        "content": "If a second main grant is paid in error, SASSA can recover the overpayment — usually by deducting from the grant you are entitled to. That is why it matters to declare a change in circumstances rather than stay quiet and hope. If you notice a duplicate payment or a grant that should have stopped, report it at an office with your ID and ask for the record to be corrected. Reporting it yourself is treated very differently from being found out in a review.",
+        "tips": [
+          "Do not spend money you know was paid in error. It becomes a debt that follows you.",
+          "Ask for a payment history so you can see exactly what was paid and when."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I get an Older Persons Grant and a Disability Grant at the same time?",
+        "a": "No. Both are main adult grants and SASSA pays one per person. Older Persons applicants must not already receive another social grant for themselves, and Disability applicants must not either. If you already hold a Disability Grant, it changes to an Older Persons Grant in the month you turn 60 rather than running alongside it."
+      },
+      {
+        "q": "Can I get Grant-in-Aid on top of my pension?",
+        "a": "Yes — that is exactly what Grant-in-Aid is for. It is a supplementary grant for people already receiving an Older Persons, Disability or War Veterans grant who need regular help from another person with personal care such as bathing, dressing or washing. You must not be cared for in an institution that receives a state subsidy."
+      },
+      {
+        "q": "Can I get a Child Support Grant and an Older Persons Grant?",
+        "a": "Yes. The Child Support Grant is paid to you in respect of the child, not to you for yourself, so it does not conflict with your own grant. A grandmother on a pension can receive Child Support Grants for grandchildren in her care, subject to the means test and the limit of six non-biological children."
+      },
+      {
+        "q": "Can a child get both a Foster Child Grant and a Child Support Grant?",
+        "a": "The grant follows the child's legal placement. A child placed in foster care by the Children's Court is paid the Foster Child Grant, which requires the court order and lasts only as long as that order. The Child Support Grant applies to a child in the care of a biological parent or a permanent caregiver outside a foster placement."
+      },
+      {
+        "q": "What happens to my Disability Grant when I turn 60?",
+        "a": "It changes to an Older Persons Grant in the month you turn 60. It is not a new application and you do not lose the grant, but the amount and the payment day change, so check that the change has actually happened on your record."
+      },
+      {
+        "q": "Can two people in the same house each get a grant?",
+        "a": "Yes. The one-grant rule applies per person, not per household. Two adults in one house can each hold their own grant, and a caregiver can hold child grants in respect of children living with them."
+      },
+      {
+        "q": "I was paid two grants by mistake — what do I do?",
+        "a": "Report it at a SASSA office with your ID and ask for the record to be corrected. SASSA can recover an overpayment, usually by deducting from the grant you are entitled to. Reporting it yourself is treated differently from it being picked up in a review, and spending money you know was paid in error creates a debt."
+      },
+      {
+        "q": "Does a second grant in the house affect my means test?",
+        "a": "The means test looks at your income and your spouse's income, not at grants paid to other adults in the household. But money moving into your own account — including a grant paid to you — is income for your own assessment, so a change can affect a review."
+      }
+    ],
+    "tags": [
+      "multiple grants",
+      "two sassa grants",
+      "grant in aid",
+      "child support grant",
+      "foster child grant",
+      "older persons grant",
+      "disability grant"
+    ],
+    "lastUpdated": "2026-12-10",
+    "author": "Lucky Cungwa",
+    "sources": [
+      {
+        "title": "SASSA Older Person Grant",
+        "url": "https://sassa.gov.za/social-grants/older-person-grants"
+      },
+      {
+        "title": "SASSA Disability Grant",
+        "url": "https://sassa.gov.za/social-grants/disability-grant"
+      },
+      {
+        "title": "SASSA Grant-in-Aid",
+        "url": "https://sassa.gov.za/social-grants/grant-in-aid"
+      },
+      {
+        "title": "SASSA Child Support Grant",
+        "url": "https://sassa.gov.za/social-grants/child-support-grant"
+      },
+      {
+        "title": "SASSA Services Portal FAQs",
+        "url": "https://services.sassa.gov.za/portal/r/sassa/sassa/faq"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "title": "SASSA grants compared",
+        "url": "/guides/grant-comparison-overview"
+      },
+      {
+        "title": "Grant amounts 2020-2026",
+        "url": "/guides/grant-amounts-history"
+      },
+      {
+        "title": "Eligibility checker",
+        "url": "/eligibility-check"
+      },
+      {
+        "title": "Means test calculator",
+        "url": "/tools/means-test-calculator"
+      },
+      {
+        "title": "SASSA food parcels and relief",
+        "url": "/guides/sassa-food-parcels"
+      },
+      {
+        "title": "When a beneficiary dies",
+        "url": "/guides/sassa-grant-after-death"
+      },
+      {
+        "title": "Permanent grant status check",
+        "url": "/status-check-permanent-grants"
+      }
+    ]
+  },
+  {
+    "id": "sassa-food-parcels",
+    "title": "SASSA Food Parcels: How Social Relief of Distress Works in 2026",
+    "seoTitle": "SASSA Food Parcels and Social Relief",
+    "description": "SASSA food parcels come from Social Relief of Distress, not the R370 grant. Who qualifies, how long it lasts, and how to apply at an office in 2026.",
+    "category": "Grants",
+    "difficulty": "beginner",
+    "estimatedTime": "8 minutes",
+    "image": "https://images.unsplash.com/photo-1593113646773-028c64a8f1b8?w=1200&h=400&fit=crop&auto=format",
+    "imageAlt": "Food parcels packed in a cardboard box",
+    "steps": [
+      {
+        "title": "The R370 grant and the food parcel programme are not the same thing",
+        "content": "This is the mix-up that wastes the most time. The R370 grant is the monthly Social Relief of Distress grant that people check on srd.sassa.gov.za. The food parcel people ask about comes from the wider <strong>Social Relief of Distress</strong> programme, which is temporary help for a household in immediate material need. Same programme name, different product, different application route. You cannot apply for a food parcel on the SRD portal, and having an R370 application does not put you in the queue for one.",
+        "tips": [
+          "If you need food this week, the SRD portal is not the channel. Go to a SASSA office.",
+          "A food parcel application does not replace an R370 application, and the two can run at the same time if you qualify for both."
+        ]
+      },
+      {
+        "title": "What Social Relief of Distress actually is",
+        "content": "SASSA describes it as <em>a temporary provision of assistance intended for persons in such dire material need that they are unable to meet their or their families' most basic needs</em>. Two words matter there. <strong>Temporary</strong> — it is not a monthly income you can rely on indefinitely. <strong>Material need</strong> — it is about food, shelter and basic household survival, not about topping up an income that is merely tight.",
+        "tips": [
+          "It is paid to South African citizens or permanent residents with insufficient means who meet at least one of the listed criteria.",
+          "SASSA decides the amount and the form of the assistance, and it may vary."
+        ]
+      },
+      {
+        "title": "The six situations that qualify",
+        "content": "SASSA lists the qualifying situations. You need one of them, plus citizenship or permanent residence, plus insufficient means:<ol><li>You are <strong>awaiting payment of an approved social grant</strong>.</li><li>You have been <strong>found medically unfit to work for a period of less than six months</strong>.</li><li>The <strong>breadwinner has died</strong>, and the application is made within the stated window after the death.</li><li>You receive <strong>no maintenance</strong> from a parent, child or spouse who is legally obliged to pay it, and you can show that efforts to obtain maintenance failed.</li><li>The <strong>breadwinner has been admitted to a state-funded institution</strong> — a prison, psychiatric hospital, state home for older persons, treatment centre for substance abuse or child and youth care centre.</li><li>You have been <strong>affected by a disaster</strong> as defined in the Disaster Management Act or the Fund Raising Act, 1978.</li></ol>",
+        "tips": [
+          "Number 1 is the one people miss: if your grant is approved but not yet paid, you may qualify for relief in the gap.",
+          "Number 4 needs evidence of the failed maintenance effort, not just an assertion."
+        ]
+      },
+      {
+        "title": "How long it lasts, and what you actually receive",
+        "content": "SASSA's own FAQ describes Social Relief of Distress as a short-term grant with a <strong>maximum of three months</strong>, and states that the amount is determined by SASSA and may vary. It is not a fixed national rate the way the Older Persons Grant is. That is why you will see different amounts quoted online — people are repeating local figures, not a published rate. Ask the office what you would receive and for how long before you plan around it.",
+        "tips": [
+          "A three-month maximum is not a promise of three months. It can be shorter.",
+          "Do not take a loan against relief you have not been granted."
+        ]
+      },
+      {
+        "title": "The death-of-breadwinner window: two SASSA pages disagree",
+        "content": "SASSA's Social Relief of Distress page says an application after the breadwinner's death must be made <strong>within three months</strong> of the death. The SASSA Services Portal FAQ says <strong>within twelve months</strong>. Both are on SASSA's own website, and we are not going to pretend one of them does not exist. The safe reading is to treat three months as your deadline: apply as soon as you can, and if more than three months have passed, go anyway and raise the twelve-month wording at the office.",
+        "tips": [
+          "Take the death certificate with you.",
+          "If you are outside both windows, ask about a Child Support Grant Top-Up for orphaned children instead — it has its own rules."
+        ]
+      },
+      {
+        "title": "How to apply",
+        "content": "Applications are made at a SASSA office, not on the SRD portal. Bring your 13-digit bar-coded ID or smart ID card, proof of your circumstances (a death certificate, a hospital or medical note, proof of the maintenance effort, or proof of admission to an institution), and the details of everyone in the household. Ask for the Social Relief of Distress application specifically — if you ask for \"the SASSA food parcel\" at a busy office you may be pointed at the wrong queue.",
+        "tips": [
+          "Ask for a receipt or reference for anything you hand in.",
+          "If you cannot travel, phone 0800 60 10 11 first and ask what the office requires."
+        ]
+      },
+      {
+        "title": "The disaster route",
+        "content": "The sixth criterion is different from the others: it covers households affected by a disaster as defined in the Disaster Management Act or the Fund Raising Act, 1978. SASSA's FAQ adds that you may also qualify if you were affected by a disaster <strong>even where the area was not formally declared</strong> a disaster area. That distinction matters after a flood or fire, because people assume they are excluded when their ward was not declared.",
+        "tips": [
+          "Ask the office to record the disaster and the date in the application.",
+          "Photographs and a statement from a ward councillor help, but the decision is SASSA's."
+        ]
+      },
+      {
+        "title": "What this is not",
+        "content": "Social Relief of Distress is not a loan, so you do not repay it. It is also not a permanent grant, and receiving it does not create an entitlement to keep receiving it. It does not replace an application for a grant you may qualify for on an ongoing basis — if your circumstances have changed permanently, the right move is to apply for the relevant grant, and use relief only for the gap. And it is not the R370 grant: do not stop checking your R370 status because you received a parcel.",
+        "tips": [
+          "Never pay anyone to \"fast-track\" a food parcel. SASSA does not charge for an application.",
+          "Any site that asks you to pay to apply for relief is a scam."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is the SASSA food parcel the same as the R370 grant?",
+        "a": "No. The R370 grant is the monthly Social Relief of Distress grant you check on srd.sassa.gov.za. Food parcels and similar once-off help come from the wider Social Relief of Distress programme for households in immediate material need, and are applied for at a SASSA office rather than on the SRD portal."
+      },
+      {
+        "q": "Who qualifies for a SASSA food parcel?",
+        "a": "South African citizens or permanent residents with insufficient means who meet at least one listed criterion: awaiting payment of an approved grant, medically unfit to work for under six months, a breadwinner who has died, no maintenance from someone legally obliged to pay it, a breadwinner admitted to a state-funded institution, or being affected by a disaster."
+      },
+      {
+        "q": "How long does Social Relief of Distress last?",
+        "a": "SASSA describes it as short-term, with a maximum of three months. The maximum is not a guarantee — it can be shorter, and the amount is set by SASSA and may vary rather than following a fixed national rate."
+      },
+      {
+        "q": "How soon after a death must I apply?",
+        "a": "SASSA's own pages give two different windows: three months on the Social Relief of Distress page and twelve months in the Services Portal FAQ. Treat three months as the safe deadline, apply as soon as possible with the death certificate, and raise the twelve-month wording at the office if you are past three months."
+      },
+      {
+        "q": "Can I apply for a food parcel online?",
+        "a": "No. Social Relief of Distress applications are made at a SASSA office. The online SRD portal handles the R370 grant only. Any website that offers to submit a food parcel application for you, especially for a fee, is not SASSA."
+      },
+      {
+        "q": "Do I have to pay the food parcel back?",
+        "a": "No. Social Relief of Distress is assistance, not a loan, so there is nothing to repay. Anyone who tells you that you owe money for relief you received is either mistaken or running a scam."
+      },
+      {
+        "q": "I am waiting for an approved grant to be paid — can I get relief in the meantime?",
+        "a": "Yes, that is one of the listed criteria. If SASSA has approved a grant but the payment has not started, you can apply for Social Relief of Distress for the gap. Take proof of the approval with you."
+      },
+      {
+        "q": "What documents should I take to the office?",
+        "a": "Your 13-digit bar-coded ID or smart ID card, plus proof of whichever criterion you are relying on — a death certificate, a medical note, evidence of failed maintenance efforts, or proof of admission to an institution. Ask for a receipt for anything you hand in."
+      }
+    ],
+    "tags": [
+      "sassa food parcels",
+      "social relief of distress",
+      "food parcel",
+      "emergency grant",
+      "srd programme",
+      "disaster relief"
+    ],
+    "lastUpdated": "2026-12-10",
+    "author": "Lucky Cungwa",
+    "sources": [
+      {
+        "title": "SASSA Social Relief of Distress",
+        "url": "https://sassa.gov.za/social-grants/social-relief-of-distress"
+      },
+      {
+        "title": "SASSA Services Portal FAQs",
+        "url": "https://services.sassa.gov.za/portal/r/sassa/sassa/faq"
+      },
+      {
+        "title": "Official SASSA Website",
+        "url": "https://www.sassa.gov.za"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "title": "SRD R370 grant guide",
+        "url": "/grants/srd-r370-grant"
+      },
+      {
+        "title": "Check your SRD status",
+        "url": "/status-check"
+      },
+      {
+        "title": "When a beneficiary dies",
+        "url": "/guides/sassa-grant-after-death"
+      },
+      {
+        "title": "Can you get more than one grant?",
+        "url": "/guides/multiple-sassa-grants"
+      },
+      {
+        "title": "Apply for SASSA grants",
+        "url": "/guides/apply-sassa-grants"
+      }
+    ]
+  },
+  {
+    "id": "sassa-grant-after-death",
+    "title": "When a SASSA Beneficiary Dies: What the Family Must Do",
+    "seoTitle": "SASSA Grant After a Death: What to Do",
+    "description": "A SASSA grant is paid to one person and does not pass to the family. How to report a death, what happens to payments, and what survivors can claim.",
+    "category": "Grants",
+    "difficulty": "beginner",
+    "estimatedTime": "7 minutes",
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&h=400&fit=crop&auto=format",
+    "imageAlt": "A person holding a phone and paperwork",
+    "steps": [
+      {
+        "title": "Report the death so the grant stops",
+        "content": "The first practical step is to tell SASSA. Go to the SASSA office that holds the grant with the death certificate and the beneficiary's ID, or phone <strong>0800 60 10 11</strong> and ask what the office needs before you travel. Reporting it stops the grant from being paid to an account nobody should be using, and it starts whatever is owed to the estate or the family being settled properly.",
+        "tips": [
+          "Take the death certificate and the deceased's ID if you have them.",
+          "Ask for a reference or receipt for the report so there is a record of the date."
+        ]
+      },
+      {
+        "title": "A grant is paid to one person — it is not inherited",
+        "content": "A social grant is a personal, means-tested payment to a named beneficiary. It is not part of the estate, it does not pass to a spouse or child, and it cannot be willed to anyone. When the beneficiary dies, the grant entitlement dies with them. What may still be owed — a payment already due, or a part-month depending on when the death occurred — is a question for the office, not something to assume either way.",
+        "tips": [
+          "There is no such thing as \"transferring\" a grant to a family member. A survivor applies in their own right, if they qualify.",
+          "Do not let anyone tell you the grant can be signed over."
+        ]
+      },
+      {
+        "title": "Do not keep using the card or account",
+        "content": "Money that lands in the account after the death is not the family's to keep. SASSA can recover payments made after a death, and spending them can leave the family with a debt at the worst possible time. If a payment arrives after you have reported the death, do not draw it — tell the office and ask them to reverse it. If a card or PIN is in someone else's hands, say so when you report the death so access can be stopped.",
+        "tips": [
+          "A payment that arrives after the death is an error, not a windfall.",
+          "Report a card that is still being used — that is a fraud matter, not a family one."
+        ]
+      },
+      {
+        "title": "Why life certification exists",
+        "content": "Every permanent grant beneficiary has to prove once a year that they are still alive. That requirement is not bureaucracy for its own sake — it is how SASSA finds out that a grant should stop. If a beneficiary dies and the death is never reported, the next life certification is what eventually catches it, and by then several months of payments may have gone into an account. Reporting the death early is what avoids that whole problem.",
+        "tips": [
+          "If a grant was suspended for a missed life certificate and the beneficiary has since died, report the death rather than completing the certification.",
+          "Our life certification guide explains the annual process for living beneficiaries."
+        ]
+      },
+      {
+        "title": "What survivors can claim in their own right",
+        "content": "The death does not leave the household with nothing, but every route is a fresh application in the survivor's own name. There are two that matter most:<ul><li><strong>Social Relief of Distress</strong> where the breadwinner has died — temporary help for a household in immediate material need, applied for at a SASSA office.</li><li><strong>Child Support Grant Top-Up</strong> for a child whose <strong>both parents</strong> have died, where the applicant is a relative (grandparent, brother, sister, uncle, aunt or cousin) or a child aged 16 to 18 heading a household. Death certificates for both parents are required, and a caregiver cannot claim for more than six children.</li></ul>",
+        "tips": [
+          "A surviving parent can apply for the ordinary Child Support Grant for their children — it is not limited to orphans.",
+          "The Top-Up is specifically for children who have lost both parents."
+        ]
+      },
+      {
+        "title": "The Social Relief of Distress timing problem",
+        "content": "SASSA's Social Relief of Distress page says an application after a breadwinner's death must be made within <strong>three months</strong> of the death. The Services Portal FAQ says <strong>twelve months</strong>. Both are on SASSA's own website. Treat three months as the deadline you work to, and if you are already past it, apply anyway and raise the twelve-month wording — being turned away once is not the end of the route.",
+        "tips": [
+          "Apply before the funeral if you can; the paperwork is easier while everyone is together.",
+          "Take the death certificate, your ID, and proof of the household's income."
+        ]
+      },
+      {
+        "title": "What to take to the office",
+        "content": "For the report of death: the death certificate, the deceased's ID, and your own ID. For a survivor application: your own 13-digit bar-coded ID, proof of the death, proof of income for the means test, birth certificates for any children, and the children's school attendance proof if they are of school-going age. If a court order or foster placement is involved, take that too.",
+        "tips": [
+          "Ask for copies of everything you submit, stamped if possible.",
+          "If you are applying for a child, you need the child's birth certificate, not just your own ID."
+        ]
+      },
+      {
+        "title": "Watch for scams aimed at grieving families",
+        "content": "Funerals attract fraud. Expect calls or messages claiming there is a \"final payout\", a \"death benefit\" or a \"release fee\" for the deceased's grant. SASSA does not charge to process a death report, does not ask for a card number or PIN over the phone, and does not pay a death benefit on a social grant. Anyone who asks for money to release a payment is stealing from you.",
+        "tips": [
+          "Never share the deceased's ID number, card or PIN with a caller.",
+          "Report scam messages to SASSA on 0800 60 10 11."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does a SASSA grant get paid to the family when the beneficiary dies?",
+        "a": "No. A social grant is a personal, means-tested payment to one named beneficiary. It is not part of the estate and does not pass to a spouse or child. Any payment already due at the time of death is a question for the SASSA office; the entitlement itself ends with the beneficiary."
+      },
+      {
+        "q": "How do I report the death of a SASSA beneficiary?",
+        "a": "Go to the SASSA office that holds the grant with the death certificate and the deceased's ID, or phone 0800 60 10 11 first to confirm what the office needs. Ask for a reference or receipt so the date of the report is on record."
+      },
+      {
+        "q": "What happens if a payment arrives after the death?",
+        "a": "It is not the family's money. SASSA can recover payments made after a death, and spending them can leave you with a debt. Do not draw it — tell the office and ask them to reverse it."
+      },
+      {
+        "q": "Can I take over my parent's pension?",
+        "a": "No. There is no transfer of a grant between people. If you qualify in your own right — for example as an Older Persons beneficiary, or as a caregiver for children — you apply in your own name with your own documents and your own means test."
+      },
+      {
+        "q": "Can the children get a grant after a parent dies?",
+        "a": "Yes, in their own right. A surviving parent or caregiver can apply for the Child Support Grant. Where both parents have died, a relative or a 16 to 18 year old heading the household can apply for the Child Support Grant Top-Up, with death certificates for both parents."
+      },
+      {
+        "q": "How soon must I apply for relief after a death?",
+        "a": "SASSA's own pages give two different windows for Social Relief of Distress after a breadwinner's death — three months on the Social Relief of Distress page and twelve months in the Services Portal FAQ. Work to three months, and apply anyway if you are past it."
+      },
+      {
+        "q": "Is there a SASSA death benefit?",
+        "a": "No. SASSA does not pay a death benefit on a social grant. Anyone offering a final payout or a death benefit for a fee is running a scam. Funeral cover is a separate product from a private insurer or funeral parlour."
+      },
+      {
+        "q": "What if the grant keeps being paid into the account after the death?",
+        "a": "Tell SASSA immediately and ask for the payments to be reversed. If a card is still being used by someone after the death, report that too — it is a fraud matter. Do not spend money you know was paid in error."
+      }
+    ],
+    "tags": [
+      "death of a beneficiary",
+      "sassa death",
+      "report a death",
+      "grant after death",
+      "child support grant top up",
+      "orphans"
+    ],
+    "lastUpdated": "2026-12-10",
+    "author": "Lucky Cungwa",
+    "sources": [
+      {
+        "title": "SASSA Social Relief of Distress",
+        "url": "https://sassa.gov.za/social-grants/social-relief-of-distress"
+      },
+      {
+        "title": "SASSA Child Support Grant Top-Up",
+        "url": "https://sassa.gov.za/social-grants/child-support-grant-top-up"
+      },
+      {
+        "title": "SASSA Services Portal FAQs",
+        "url": "https://services.sassa.gov.za/portal/r/sassa/sassa/faq"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "title": "SASSA life certification",
+        "url": "/guides/life-certification"
+      },
+      {
+        "title": "SASSA food parcels and relief",
+        "url": "/guides/sassa-food-parcels"
+      },
+      {
+        "title": "Can you get more than one grant?",
+        "url": "/guides/multiple-sassa-grants"
+      },
+      {
+        "title": "Child Support Grant guide",
+        "url": "/grants/child-support-grant"
+      },
+      {
+        "title": "Foster Child Grant guide",
+        "url": "/grants/foster-child-grant"
+      },
+      {
+        "title": "Permanent grant status check",
+        "url": "/status-check-permanent-grants"
+      }
+    ]
   },
   {
     "id": "sassa-online-security",
@@ -2128,6 +2628,10 @@
         "title": "eLife Certification Troubleshooting",
         "url": "/guides/elife-certification-troubleshooting",
         "isExternal": false
+      },
+      {
+        "title": "When a beneficiary dies",
+        "url": "/guides/sassa-grant-after-death"
       }
     ],
     "seoTitle": "SASSA Life Certification 2026"

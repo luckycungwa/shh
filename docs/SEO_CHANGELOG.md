@@ -604,3 +604,65 @@ sitemap 187 → 189; both pages listed; all 33 links on each resolve; no `{{toke
 page; SSR of the estimator defaults to the current month and renders the confirmed
 "Wednesday 2 December 2026"; back-pay SSR defaults to Oct→Dec and renders R740 (2 × R370).
 `/status-check` still untouched.
+
+## 2026-12-10 — Three guides close gap #9: food parcels, multiple grants, death of a beneficiary
+
+The last build-order item was three unrelated queries bundled together. Written as three guides because
+they answer three different things, but all three are built on eligibility text pulled from SASSA's own
+grant pages on 10 December — not on what other sites say.
+
+| URL | Words | FAQs | SERP title |
+| --- | --- | --- | --- |
+| `/guides/sassa-food-parcels` | 1,489 authored | 8 | `SASSA Food Parcels and Social Relief` (36 + suffix) |
+| `/guides/multiple-sassa-grants` | 1,587 authored | 8 | `Can You Get Two SASSA Grants at Once?` (37 + suffix) |
+| `/guides/sassa-grant-after-death` | 1,390 authored | 8 | `SASSA Grant After a Death: What to Do` (37 + suffix) |
+
+### What SASSA's own pages actually say
+
+Six facts did most of the work, and all six are direct from `sassa.gov.za` or the Services Portal FAQ:
+
+- **One main grant per person.** Older Persons: "must not be in receipt of another social grant for him or
+  herself." Disability: "must not be in receipt of another social grant in respect of him or herself."
+  War Veterans: "cannot be a recipient of other adult grants."
+- **Grant-in-Aid is a supplement, not a competitor** — paid to someone already receiving Older Persons,
+  Disability or War Veterans who needs regular help with personal care.
+- **The Disability Grant converts to Older Persons automatically in the month the beneficiary turns 60.**
+  This was the single most useful discovery: it replaces a page of speculation about "losing" a grant.
+- **Child grants are paid in respect of the child**, which is why a pensioner can hold a Care Dependency
+  Grant and Child Support Grants alongside their own grant.
+- **The six Social Relief of Distress criteria**, verbatim, including "awaiting payment of an approved
+  social grant" and the disaster route.
+- **SRD is "short-term (maximum 3 months)" and the amount "is determined by SASSA and may vary"** — which
+  is why the food-parcels page refuses to quote a parcel value.
+
+### The conflict we did not paper over
+
+SASSA's Social Relief of Distress page says an application after a **breadwinner's death** must be made
+**within three months**. The Services Portal FAQ says **within twelve months**. Both are on SASSA's own
+site. Rather than pick the tidier one, both pages state the conflict and tell the reader to treat three
+months as the deadline and raise the twelve-month wording at the office. That is the honest answer, and
+it is more useful than a confident wrong date.
+
+### Facts we refused to publish
+
+- **No parcel contents or rand value.** SASSA does not publish a national parcel specification; quoting
+  one would be inventing specificity.
+- **No repayment timeline or refund process for post-death payments.** The pages state that a grant is
+  personal and not inherited, that payments after a death can be recovered, and that the family should
+  not draw them — but not a procedure or a number of days, because we could not source one.
+- **No "months paid after death" rule.** Competitor pages publish one; we could not verify it, so the
+  page says it depends on the office.
+- **No outdated amounts.** The Services Portal FAQ still quotes R1 890 / R1 910 for the Older Persons
+  Grant. Our canonical facts (R2 400 / R2 420) were used instead, and the stale figures are nowhere on
+  the page.
+
+### Internal links
+
+9 pages link to `multiple-sassa-grants` (six grant pages plus the comparison guide), 5 to
+`sassa-grant-after-death`, 4 to `sassa-food-parcels`. All three cross-link each other, so the cluster is
+navigable without going through `/guides`.
+
+**Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
+sitemap 189 → 192; all three listed; 34–38 internal links per page, none unresolved; `HowTo` +
+`FAQPage` + `BreadcrumbList` render on each; titles 53–54 total with the phrase intact before the
+suffix; metas 143–148. `/status-check` still untouched.

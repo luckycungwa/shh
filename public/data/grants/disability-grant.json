@@ -17,7 +17,8 @@
     "/status/means-test-failed",
     "/payment-calendar",
     "/faq",
-    "/guides/biometric-fix-guide"
+    "/guides/biometric-fix-guide",
+    "/guides/multiple-sassa-grants"
   ],
   "sections": [
     {

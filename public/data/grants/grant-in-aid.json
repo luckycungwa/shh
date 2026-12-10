@@ -12,7 +12,8 @@
     "/status-check-permanent-grants",
     "/grants/old-age-pension",
     "/grants/disability-grant",
-    "/grants/care-dependency-grant"
+    "/grants/care-dependency-grant",
+    "/guides/multiple-sassa-grants"
   ],
   "sections": [
     {

@@ -97,7 +97,7 @@ editor with author page — they have that too (two authors), so it is not a dif
 | 5 | Approved but no payment date + how long after approval | **No new page — already covered** | `/status/approved` already owned both queries. Added an explicit Approved-to-Paid timeline step and two FAQs matching the query wording instead of building a second page that would split the same intent. |
 | 6 | `/guides/which-number-is-linked-sassa` | **Done** 10 Dec | 1,502 words, 8 FAQs. Also removed two fabricated facts from `/guides/lost-phone-number` and `/guides/sassa-update-information` (invented "Self-Service Portal" + 3–7 working day turnarounds). |
 | 8 | Payment-date estimator + back-pay calculator | **Done** 10 Dec | `/tools/payment-date-estimator` (confirmed vs estimated, never projects SRD) + `/tools/srd-back-pay-calculator` (approved months only) |
-| 9 | Food parcels / multiple grants / death of beneficiary | Open | |
+| 9 | Food parcels / multiple grants / death of beneficiary | **Done** 10 Dec | 3 guides built on SASSA's own eligibility text: `/guides/sassa-food-parcels`, `/guides/multiple-sassa-grants`, `/guides/sassa-grant-after-death`. No parcel value, no post-death repayment timeline, and no stale grant amounts published — see `SEO_CHANGELOG.md`. |
 
 **Note on #5.** The original plan called for a new page. Reading the existing `/status/approved` first
 showed it already answered "approved but no payment date" in its title, description and 7 FAQs,
