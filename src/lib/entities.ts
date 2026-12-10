@@ -319,20 +319,20 @@ export function guideNextSteps(guide: {
   if (id === "micro-business-srd") {
     return [
       { title: "SRD R370 grant", url: "/grants/srd-r370-grant" },
-      { title: "Income source detected — why your grant stopped", url: "/decline-reason/income-source-detected" },
+      { title: "Income source detected — why your grant stopped", url: "/guides/income-source-detected-appeal" },
       { title: "Ways to make extra income", url: "/guides/ways-to-make-extra-income-south-africa" },
     ];
   }
   if (id === "income-source-detected-appeal") {
     return [
       { title: "How to appeal a declined grant", url: "/appeals/how-to-appeal" },
-      { title: "Income source detected decline reason", url: "/decline-reason/income-source-detected" },
+      { title: "Alternative income detected status", url: "/status/alternative-income-detected" },
       { title: "Reconsideration explained", url: "/appeals/reconsideration" },
     ];
   }
   if (id === "bulk-means-test") {
     return [
-      { title: "Means test failed — why your grant was declined", url: "/decline-reason/income-source-detected" },
+      { title: "Means test failed — why your grant was declined", url: "/status/means-test-failed" },
       { title: "SRD R370 grant", url: "/grants/srd-r370-grant" },
       { title: "Grant status meanings", url: "/status" },
     ];
@@ -426,7 +426,7 @@ export function guideNextSteps(guide: {
       { title: "Starting a small business while on SRD", url: "/guides/micro-business-srd" },
       { title: "Free skills courses", url: "/guides/free-skills-courses-south-africa" },
       { title: "SRD R370 grant rules", url: "/grants/srd-r370-grant" },
-      { title: "Income source detected decline reason", url: "/decline-reason/income-source-detected" },
+      { title: "Income source detected decline reason", url: "/guides/income-source-detected-appeal" },
     ];
   }
   if (id === "free-skills-courses-south-africa") {

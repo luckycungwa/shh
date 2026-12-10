@@ -94,7 +94,7 @@ const nextConfig = {
       { source: '/updates/update-2026-003', destination: '/guides/official-sassa-portal-guide', statusCode: 301 },
       { source: '/updates/update-2026-011', destination: '/guides/bank-details-pending-fix', statusCode: 301 },
       { source: '/updates/update-2026-010', destination: '/guides/grant-verification-process', statusCode: 301 },
-      { source: '/updates/update-2026-023', destination: '/decline-reason/income-source-detected', statusCode: 301 },
+      { source: '/updates/update-2026-023', destination: '/guides/income-source-detected-appeal', statusCode: 301 },
       { source: '/updates/update-2026-020', destination: '/guides/appeal-guide', statusCode: 301 },
       { source: '/grants/srd-grant', destination: '/grants/srd-r370-grant', statusCode: 301 },
       { source: '/grants/older-persons-grant', destination: '/grants/old-age-pension', statusCode: 301 },
@@ -108,6 +108,14 @@ const nextConfig = {
       { source: '/guides/best-bank-accounts-sassa-beneficiaries', destination: '/guides/best-bank-accounts-sassa-2026', statusCode: 301 },
       { source: '/guides/guide-001', destination: '/guides/apply-child-support-grant', statusCode: 301 },
       { source: '/status/null', destination: '/status/no-status', statusCode: 301 },
+      // Duplicate-intent merge (10 Dec 2026): five decline-reason pages duplicated the
+      // richer status/guide page that already answers the same query. 301 the thinner
+      // page into the survivor so we stop splitting our own relevance.
+      { source: '/decline-reason/uif-registered', destination: '/status/uif-registered', statusCode: 301 },
+      { source: '/decline-reason/nsfas-registered', destination: '/status/nsfas-registered', statusCode: 301 },
+      { source: '/decline-reason/identity-verification-failed', destination: '/status/identity-verification', statusCode: 301 },
+      { source: '/decline-reason/invalid-bank-details', destination: '/status/bank-details-pending', statusCode: 301 },
+      { source: '/decline-reason/income-source-detected', destination: '/guides/income-source-detected-appeal', statusCode: 301 },
       { source: '/updates/update-2026-005', destination: '/guides/grant-amounts-history', statusCode: 301 },
       { source: '/updates/update-2026-006', destination: '/grants/child-support-grant', statusCode: 301 },
       { source: '/updates/update-2026-007', destination: '/sassa-offices', statusCode: 301 },

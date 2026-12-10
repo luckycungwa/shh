@@ -27,6 +27,7 @@ export default async function sitemap() {
     { path: "/guides", priority: 0.8, changeFreq: "weekly" as const },
     { path: "/grants", priority: 0.8, changeFreq: "weekly" as const },
     { path: "/status", priority: 0.8, changeFreq: "weekly" as const },
+    { path: "/decline-reasons", priority: 0.8, changeFreq: "monthly" as const },
     { path: "/scam-alert", priority: 0.7, changeFreq: "weekly" as const },
     { path: "/resources", priority: 0.7, changeFreq: "monthly" as const },
     { path: "/tools", priority: 0.8, changeFreq: "monthly" as const },
@@ -99,7 +100,7 @@ export default async function sitemap() {
   const declineData = getPublicData("decline-reasons.json");
   const declineSlugs = declineData.length
     ? declineData.map((d: any) => d.slug)
-    : ["income-source-detected", "identity-verification-failed", "uif-registered", "nsfas-registered", "existing-sassa-grant", "government-payroll", "age-outside-range", "deceased-dha-record"];
+    : ["existing-sassa-grant", "government-payroll", "age-outside-range", "deceased-dha-record", "self-correction-required", "duplicate-application", "income-not-proven"];
 
   const bankingData = getPublicData("banking-methods.json");
   const bankingSlugs = bankingData.map((b: any) => b.slug).filter(Boolean);

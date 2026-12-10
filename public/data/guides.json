@@ -1402,7 +1402,7 @@
       },
       {
         "q": "Why was my SRD approved last month but declined this month?",
-        "a": "SASSA assesses SRD eligibility fresh every single month. Approval in one month does not guarantee approval in the next, because your circumstances are re-checked against your bank accounts, UIF, SARS, NSFAS and Home Affairs records each cycle. A bank deposit that pushed your total over R624, a UIF payment received, an NSFAS record still showing as active, or a Home Affairs data update can each trigger a decline for the new month — even if nothing about your situation feels different to you. A decline for one month does not affect your application for the following month, and it does not mean you lost the grant permanently. Check the specific decline reason on the SRD portal, then see our guides for the most common reasons: [income source detected](/decline-reason/income-source-detected), [UIF registered](/decline-reason/uif-registered), [NSFAS registered](/decline-reason/nsfas-registered), and [identity verification failed](/decline-reason/identity-verification-failed). If the decline is wrong, lodge an appeal within 90 days if the record is wrong."
+        "a": "SASSA assesses SRD eligibility fresh every single month. Approval in one month does not guarantee approval in the next, because your circumstances are re-checked against your bank accounts, UIF, SARS, NSFAS and Home Affairs records each cycle. A bank deposit that pushed your total over R624, a UIF payment received, an NSFAS record still showing as active, or a Home Affairs data update can each trigger a decline for the new month — even if nothing about your situation feels different to you. A decline for one month does not affect your application for the following month, and it does not mean you lost the grant permanently. Check the specific decline reason on the SRD portal, then see our guides for the most common reasons: [income source detected](/guides/income-source-detected-appeal), [UIF registered](/status/uif-registered), [NSFAS registered](/status/nsfas-registered), and [identity verification failed](/status/identity-verification). If the decline is wrong, lodge an appeal within 90 days if the record is wrong."
       }
     ],
     "tags": [
@@ -5019,7 +5019,7 @@
       },
       {
         "title": "Every decline reason explained",
-        "url": "/decline-reason/identity-verification-failed",
+        "url": "/status/identity-verification",
         "description": "See what each code means"
       },
       {

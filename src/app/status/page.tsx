@@ -51,6 +51,8 @@ const statusMeta: Record<string, { name: string; desc: string; action: string }>
   "source-limit-exceeded": { name: "Source Limit Exceeded", desc: "Your deposits across all sources exceeded the allowed limit.", action: "Appeal within 90 days if the record is wrong. New evidence cannot be added." },
   "application-invalid": { name: "Application Invalid", desc: "Your application was missing required or correct information.", action: "Correct your details or submit a new application." },
   "no-status": { name: "Null / No Status", desc: "No status is showing, often due to a data error or new application.", action: "Wait 24–48 hours, then check again or contact SASSA." },
+  "self-exclusion": { name: "Self-Exclusion Response Found", desc: "A generic decline: the system found a disqualifying factor but does not name it.", action: "Work through each record in turn — UIF, NSFAS, PERSAL, Home Affairs, income — or appeal the month if none applies." },
+  "application-not-found": { name: "Application Not Found", desc: "No active application matches the ID and phone number you checked with.", action: "Re-check with the exact phone number on your application, or check whether the application was ever submitted." },
 };
 
 const positiveSlugs = ["approved", "paid"];
@@ -187,6 +189,12 @@ export default function StatusListingPage() {
             <h2 className="text-3xl font-black">Check Your Status Now</h2>
             <p className="text-secondary-gray max-w-xl mx-auto">Use the official SASSA SRD portal to check your current grant status.</p>
             <LinkButton href="/status-check" color="primary" className="font-bold px-10 py-7 text-lg">Check SASSA Status</LinkButton>
+            <p className="text-sm text-secondary-gray">
+              Status says declined?{" "}
+              <NextLink href="/decline-reasons" className="text-primary-gold font-bold hover:underline">
+                See every decline reason and how to appeal
+              </NextLink>
+            </p>
           </CardBody>
         </Card>
       </section>

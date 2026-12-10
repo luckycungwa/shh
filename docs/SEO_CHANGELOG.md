@@ -196,3 +196,73 @@ check, how-much, grant-amounts-history, micro-business-srd, `/grants/srd-r370-gr
 **Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors (same 2 stale Sep/Oct
 governance warnings); `npm run build` succeeds, 266/266 static pages (265 → 266); sitemap 187 → 188
 URLs with no duplicate `<loc>`. `/status-check` **not touched** — still held to 15 December.
+
+## 2026-12-10 — Merge 5 duplicate-intent pairs + new `/decline-reasons` hub (audit fix order 1 and 2)
+
+The audit found 5–7 queries where two of our own indexable pages split relevance between them. Five
+of those pairs are the same question answered twice, with the same triggers, the same three steps and
+the same 90-day deadline — one page just had more headings. Those five are now one page each, and the
+cluster has a head-term hub it never had.
+
+### New URL
+
+| URL | Before | After |
+| --- | --- | --- |
+| `/decline-reasons` | 404 — did not exist | **New.** Title `SASSA Decline Reasons: Every SRD Code \| SASSA Help Hub` (54) |
+| `/decline-reasons` meta | — | `Every SASSA SRD decline reason explained: what each code means, what triggers it, how to fix the record, and how to appeal the declined month within 90 days.` (157) |
+| `/decline-reasons` H1 | — | SASSA Decline Reasons: Every SRD Code Explained |
+| `/decline-reasons` canonical | — | `https://www.sassahelphub.co.za/decline-reasons` |
+
+2,300 words. Structure: what kind of decline it is (record mismatch / income check / rule or
+application) → how to find your exact reason, including the zero-data channels → all 12 codes as
+cards with meaning + fix → the four reasons behind most declines → how to appeal, including the two
+90-day clocks → what an appeal cannot do → six habits that stop the decline repeating → 8 FAQs.
+Schema: `Article` + `FAQPage` + `BreadcrumbList`. Internal links: 51, all resolving.
+
+### Merged (301 to the survivor)
+
+| Retired URL | Words | Destination | Words | Why the destination wins |
+| --- | --- | --- | --- | --- |
+| `/decline-reason/uif-registered` | 220 | `/status/uif-registered` | 206 | adds check methods (portal/USSD/WhatsApp/Moya/SMS), timeline and who to contact |
+| `/decline-reason/nsfas-registered` | 173 | `/status/nsfas-registered` | 179 | same content plus the resolution path |
+| `/decline-reason/identity-verification-failed` | 237 | `/status/identity-verification` | 212 | keeps the status cluster intact and matches the status wording users see |
+| `/decline-reason/invalid-bank-details` | 219 | `/status/bank-details-pending` | 193 | the fix is identical; one page owns "bank details" |
+| `/decline-reason/income-source-detected` | 220 | `/guides/income-source-detected-appeal` | 603 | the guide covers meaning, appeal route and the evidence rule at 2.7× the depth |
+
+Before merging each pair I compared the actual body text, not just the titles. For the first four the
+overlap was near-total (same four triggers, same three steps). The fifth had four competing pages —
+the decline page, `/status/alternative-income-detected`, `/status/source-limit-exceeded` and the
+603-word guide — so the guide became the single income-check answer and the decline page retired.
+
+**No text was lost.** Every fact in a retired page (UIF record closed by the Labour Centre, NSFAS
+0800 067 327, the PERSAL correction, the no-document-upload rule) exists on its destination or on the
+new hub.
+
+### Internal links repointed (not left as redirect hops)
+
+25 references updated across `guides.json` (5), `status-meanings.json` (7), `updates.json` (11),
+`common-problems` (4), `entities.ts` (4), plus `next.config.js` `/updates/update-2026-023`, which
+pointed at a now-retired URL and would have become a 301 chain. Site-wide check of all 260 built HTML
+files: **0 links to any merged URL.**
+
+### Also fixed in the same pass (same cluster, accuracy only)
+
+- **`government-payroll` appeal guidance contradicted the appeal rules.** Its "Appeal Guidance"
+  field told users to "provide a formal letter from the government department confirming you are no
+  longer employed" — on a page that also states, correctly, that the SRD appeal has no document
+  upload. Rewritten to say the PERSAL record must be corrected at the department, and that a letter
+  obtained afterwards cannot be added to the appeal. Same error existed on the two retired UIF/NSFAS
+  records and died with them.
+- **Two status pages were unreachable from the `/status` hub.** `self-exclusion` and
+  `application-not-found` had no entry in the hub's summary map, so the hub silently filtered them
+  out — they were linked only from the sitemap. Added, hub now lists all 22.
+- `/status/declined` now links to the new hub; `/status` and `/common-problems` link to it too.
+
+### Verification
+
+- `npx tsc --noEmit` clean; `npm run validate:content` 0 errors (same 2 stale Sep/Oct governance
+  warnings); `npm run build` succeeds.
+- Sitemap 188 → **184** URLs (5 retired, 1 added), no duplicate `<loc>`, no retired URL remaining.
+- All 5 redirects present in `.next/routes-manifest.json` at 301.
+- Rendered title 54 chars and meta 157 chars, both in range and not truncated.
+- `/status-check` **not touched** — still held to 15 December.
