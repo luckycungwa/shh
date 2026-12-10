@@ -195,6 +195,12 @@ export default function StatusListingPage() {
                 See every decline reason and how to appeal
               </NextLink>
             </p>
+            <p className="text-sm text-secondary-gray">
+              On an old age, disability or child grant?{" "}
+              <NextLink href="/status-check-permanent-grants" className="text-primary-gold font-bold hover:underline">
+                Check a permanent grant instead
+              </NextLink>
+            </p>
           </CardBody>
         </Card>
       </section>

@@ -23,6 +23,7 @@ export default async function sitemap() {
     { path: "/updates", priority: 0.9, changeFreq: "daily" as const },
     { path: "/payment-calendar", priority: 0.9, changeFreq: "weekly" as const },
     { path: "/status-check", priority: 0.9, changeFreq: "weekly" as const },
+    { path: "/status-check-permanent-grants", priority: 0.8, changeFreq: "monthly" as const },
     { path: "/faq", priority: 0.8, changeFreq: "weekly" as const },
     { path: "/guides", priority: 0.8, changeFreq: "weekly" as const },
     { path: "/grants", priority: 0.8, changeFreq: "weekly" as const },

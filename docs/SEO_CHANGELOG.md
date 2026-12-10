@@ -393,3 +393,64 @@ income-check family — `/status/alternative-income-detected`, `/status/source-l
 **Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
 sitemap 184 → 185 with the new URL; all 42 internal links on the page resolve (only `/logo.png` and
 `/search`, which are site chrome, are not sitemap URLs); 46 pages link to it. `/status-check` untouched.
+
+## 2026-12-10 — New page: `/status-check-permanent-grants` (competitor gap #4)
+
+The competitor set owns an entire keyword family we had no page for: "sassa status check old age",
+"disability grant status", "child support grant status". Our `/status-check` is SRD-only, and so is
+every status page in the `/status` cluster.
+
+| | |
+| --- | --- |
+| URL | `/status-check-permanent-grants` |
+| SERP title | `SASSA Permanent Grant Status Check \| SASSA Help Hub` (51 total, 34 before suffix) |
+| H1 | SASSA Permanent Grant Status Check: Old Age, Disability & Child |
+| Meta | 143 chars |
+| Length | 2,560 words, 10 FAQs |
+| Schema | `Article` + `FAQPage` + `BreadcrumbList` |
+
+### The honest answer, and why it is the whole point
+
+The page leads with the thing every competing "status check" page buries: **there is no
+srd.sassa.gov.za-style checker for permanent grants.** Entering an ID on the SRD portal for an Older
+Persons, Disability or Child Support grant returns nothing, and "no record found" there does not mean
+the grant does not exist. So instead of inventing a checker, the page documents the four channels that
+do answer, and says plainly what each cannot do.
+
+**Channel facts were verified against SASSA's own site on 10 December, not assumed:**
+
+- `services.sassa.gov.za` → the SASSA Services Portal, a separate system from the SRD portal,
+  requiring its own registered account. The portal itself states that updating the method of payment
+  is currently unavailable online.
+- `0800 60 10 11` → confirmed as the contact number on sassa.gov.za.
+- `082 601 0111` → the WhatsApp line, which our own `/guides/sassa-whatsapp` documents as covering
+  review status and proof-of-life, **not** permanent-grant application outcomes. The page says so.
+- Local offices → the only channel that can correct a record on the spot.
+
+Sections: why the SRD portal cannot help → which seven grants are permanent (with 2026 amounts from
+`canonical-facts.json`) → the four channels → what each of the six statuses means → the "approved but
+unpaid" problem → life certificates and suspensions → the five-step order to check if money is
+missing → appealing a declined permanent grant → 10 FAQs.
+
+### Deliberate restraint
+
+- **No invented application timeline.** SASSA does not publish a single processing time for permanent
+  grant applications, so the page says the honest thing: there is no online countdown, so follow up.
+- **No invented appeal URL.** The 90-day window and the Independent Tribunal are stated, but the page
+  does not pretend the SRD appeals portal handles permanent grants — it says the route differs and to
+  confirm it with the office or helpline.
+- **Gold Card / Postbank Black Card** is given its own section because it is the most common cause of
+  "approved but unpaid" right now, using the facts already published in `canonical-facts.json` (Gold
+  Card stopped working 31 August 2026, replacement free, balance carries over, `*120*355#` locator).
+
+### Internal links
+
+Added to the sitemap at priority 0.8. Linked from `/status` (CTA area, next to the decline-reasons
+link), `/payment-calendar` (status pills), and the `related` array of all seven permanent-grant pages —
+so the grant pages that already rank for "old age grant" and "disability grant" pass relevance into it.
+9 pages link in. `/status-check` was **not** touched: it is still held to 15 December, so the link from
+there will be added in that pass.
+
+**Verified:** `npx tsc --noEmit` clean; `npm run validate:content` 0 errors; `npm run build` succeeds;
+sitemap 185 → 186; all 48 internal links resolve; title 34 + suffix and meta 143, both complete (the
+first draft of the meta cut at 158 on "what to do" and was rewritten before commit).
