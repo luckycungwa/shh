@@ -42,7 +42,7 @@ const DEFAULT_CHECK_METHODS = [
   { label: "USSD (Zero Data)", value: "Dial *120*69277# from any cellphone — free, no data or airtime needed" },
   { label: "WhatsApp", value: "Chat with SASSA on 082 601 0111 to check your status" },
   { label: "Moya App (Zero Data)", value: "Use the Moya app — SASSA status uses zero data" },
-  { label: "SMS", value: "SMS your ID number to 32147 to receive your status update" },
+  { label: "Toll-free helpline", value: "Call 0800 60 10 11 from any phone, free of charge, during office hours" },
 ];
 
 export function generateStaticParams() {
