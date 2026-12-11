@@ -250,7 +250,7 @@ export function guideNextSteps(guide: {
     return [
       { title: "Banking & payment methods", url: "/banking" },
       { title: "SASSA SRD R370 grant", url: "/grants/srd-r370-grant" },
-      { title: "Compare financial options", url: "/guides/compare-financial-options-south-africa" },
+      { title: "SASSA payment methods explained", url: "/guides/sassa-payment-methods" },
     ];
   }
   if (id === "appeal-timeline") {
@@ -320,7 +320,7 @@ export function guideNextSteps(guide: {
     return [
       { title: "SRD R370 grant", url: "/grants/srd-r370-grant" },
       { title: "Income source detected — why your grant stopped", url: "/guides/income-source-detected-appeal" },
-      { title: "Ways to make extra income", url: "/guides/ways-to-make-extra-income-south-africa" },
+      { title: "The SRD income limit (R624)", url: "/guides/sassa-srd-r624-income-threshold" },
     ];
   }
   if (id === "income-source-detected-appeal") {
@@ -501,16 +501,17 @@ export function guideNextSteps(guide: {
       break;
     case "Insurance":
     case "Money & Finance":
-      b.add("Compare financial options", full("/guides/compare-financial-options-south-africa"));
+      b.add("Banking & payment methods", full("/banking"));
+      b.add("SASSA payment methods", full("/guides/sassa-payment-methods"));
       b.add("SRD R370 grant", full("/grants/srd-r370-grant"));
       break;
     case "Income & Jobs":
-      b.add("Ways to make extra income", full("/guides/ways-to-make-extra-income-south-africa"));
-      b.add("Free skills courses", full("/guides/free-skills-courses-south-africa"));
+      b.add("Starting a small business while on SRD", full("/guides/micro-business-srd"));
+      b.add("The SRD income limit (R624)", full("/guides/sassa-srd-r624-income-threshold"));
       break;
     case "Education & Skills":
-      b.add("Free skills courses", full("/guides/free-skills-courses-south-africa"));
-      b.add("Ways to make extra income", full("/guides/ways-to-make-extra-income-south-africa"));
+      b.add("SRD R370 grant", full("/grants/srd-r370-grant"));
+      b.add("All SASSA grants", full("/grants"));
       break;
     case "SRD Grant":
       b.add("SRD R370 grant", full("/grants/srd-r370-grant"));

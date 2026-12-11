@@ -139,14 +139,14 @@
   },
   "nextSteps": [
     {
-      "title": "Compare funeral cover options",
-      "url": "/guides/funeral-cover-south-africa-comparison",
-      "description": "Independent options"
+      "title": "Check your payment date",
+      "url": "/payment-calendar",
+      "description": "Monthly grant pay dates"
     },
     {
-      "title": "How much does cover cost?",
-      "url": "/guides/what-does-funeral-cover-cost",
-      "description": "Understand pricing"
+      "title": "Documents you need",
+      "url": "/guides/document-checklist",
+      "description": "What to take when you apply"
     }
   ]
 }
