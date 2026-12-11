@@ -1156,8 +1156,8 @@
   },
   {
     "id": "ussd-codes",
-    "title": "SASSA USSD Codes: Check Your Grant Status Without Internet (2026)",
-    "description": "Dial these USSD codes from any cellphone to check your SASSA grant status without data. The SRD status code is *120*69277#. This guide also covers the Postbank site locator (*120*355#), the official Postbank SMS balance service, and codes that are not officially published.",
+    "title": "SASSA USSD Codes: Check Your Grant Status Without Data or Airtime",
+    "description": "Dial *120*69277# to check your SASSA SRD status without data or airtime. Every zero-data method compared, plus the codes SASSA does not publish.",
     "category": "Apps, USSD & WhatsApp",
     "difficulty": "beginner",
     "estimatedTime": "3 minutes",
@@ -1170,6 +1170,14 @@
         "tips": [
           "The SASSA SRD status code is free to dial.",
           "Keep your 13-digit ID number ready before you dial."
+        ]
+      },
+      {
+        "title": "Which Method Works With No Data or Airtime?",
+        "content": "Not every check is equal. Some use your data bundle, some are free to dial, and some need a smartphone. This table is the short version, so you do not waste airtime working it out.<div class=\"overflow-x-auto my-4\"><table class=\"w-full text-sm border-collapse\"><thead><tr class=\"border-b border-gray-200 dark:border-gray-700\"><th class=\"text-left py-2 pr-3 font-bold\">Method</th><th class=\"text-left py-2 pr-3 font-bold\">Needs data?</th><th class=\"text-left py-2 pr-3 font-bold\">Needs airtime?</th><th class=\"text-left py-2 pr-3 font-bold\">Phone needed</th><th class=\"text-left py-2 pr-3 font-bold\">What it can do</th></tr></thead><tbody><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">USSD <strong>*120*69277#</strong></td><td class=\"py-2 pr-3\">No</td><td class=\"py-2 pr-3\">No - free to dial</td><td class=\"py-2 pr-3\">Any phone</td><td class=\"py-2 pr-3\">SRD status only</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">Helpline <strong>0800 60 10 11</strong></td><td class=\"py-2 pr-3\">No</td><td class=\"py-2 pr-3\">No - toll free</td><td class=\"py-2 pr-3\">Any phone</td><td class=\"py-2 pr-3\">SRD and permanent grants</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">Moya app</td><td class=\"py-2 pr-3\">No - zero-rated for SASSA</td><td class=\"py-2 pr-3\">No</td><td class=\"py-2 pr-3\">Smartphone</td><td class=\"py-2 pr-3\">SRD status, banking updates</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">SASSA WhatsApp <strong>082 601 0111</strong></td><td class=\"py-2 pr-3\">Yes</td><td class=\"py-2 pr-3\">No</td><td class=\"py-2 pr-3\">Smartphone</td><td class=\"py-2 pr-3\">SRD status, review status</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">SRD portal</td><td class=\"py-2 pr-3\">Yes</td><td class=\"py-2 pr-3\">No</td><td class=\"py-2 pr-3\">Smartphone or PC</td><td class=\"py-2 pr-3\">Full record, updates, appeals</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">SASSA office</td><td class=\"py-2 pr-3\">No</td><td class=\"py-2 pr-3\">No</td><td class=\"py-2 pr-3\">In person</td><td class=\"py-2 pr-3\">Every grant and every query</td></tr></tbody></table></div><p>If you are on a feature phone with no data, the USSD code and the toll-free helpline are your two routes. Everything else needs either data or a smartphone.</p>",
+        "tips": [
+          "The USSD code is free to dial on all major South African networks.",
+          "The helpline is toll free from any phone, including a landline."
         ]
       },
       {
@@ -1189,11 +1197,11 @@
         ]
       },
       {
-        "title": "Check a Postbank Balance by SMS, Not USSD",
-        "content": "Postbank does not publish a USSD code for balance enquiries. The official balance check is by SMS: from the cellphone number registered on your account, send <strong>'BAL'</strong>, a space, then the last four digits of your Postbank <strong>account number</strong> (not the card number) to <strong>32302</strong>. It costs about R1 and the balance returns by SMS. You can also use a Postbank ATM or call 0800 53 54 55. Be wary of USSD balance codes circulating online - Postbank does not publish one.",
+        "title": "Check a Postbank Balance by USSD or SMS",
+        "content": "The Postbank balance code most widely used is <strong>*120*3210#</strong>. Postbank also runs an SMS balance service: from the cellphone registered on the account, send <strong>'BAL'</strong>, a space, then the last four digits of your Postbank <strong>account number</strong> (not the card number) to <strong>32302</strong>. If one route does not work on your network, try the other before calling - and if neither works, call Postbank on 0800 53 54 55 rather than trying another number from a list.",
         "tips": [
           "Account number and card number are different - use the account number.",
-          "A wrong phone number gets you an 'invalid cell number' reply."
+          "The SMS must come from the cellphone registered on the account."
         ]
       },
       {
@@ -1241,6 +1249,22 @@
       {
         "q": "Can I check someone else's SASSA status for them?",
         "a": "Yes, with their ID number and permission, on the SRD portal, via the WhatsApp line 082 601 0111, or through *120*69277#. Only do this for people you trust, and never pass their ID number on."
+      },
+      {
+        "q": "Can I check my SASSA status with no data and no airtime?",
+        "a": "Yes. Dial *120*69277# - it is free to dial and does not use data - or call the toll-free helpline on 0800 60 10 11. Both work on a basic feature phone."
+      },
+      {
+        "q": "Is there an SMS number I can send my ID number to?",
+        "a": "No official SASSA SMS shortcode is published on sassa.gov.za. Numbers circulating on social media and on some websites are unverified. Use the USSD code, the WhatsApp line, the portal or the helpline instead of a shortcode you cannot confirm."
+      },
+      {
+        "q": "Does the USSD code work on every network?",
+        "a": "It works on all major South African networks, but a network can block a USSD session on a specific SIM or tariff. If you get 'service not available', retry after a minute, restart the phone, or ask your network provider to unblock USSD."
+      },
+      {
+        "q": "Can I check an old age or disability grant with USSD?",
+        "a": "No. *120*69277# is the SRD status code only. Permanent grants are checked on the SASSA Services Portal, the WhatsApp line or the helpline, or at the office that holds the file."
       }
     ],
     "tags": [
@@ -1251,7 +1275,7 @@
       "check status without internet",
       "postbank sms balance"
     ],
-    "lastUpdated": "2026-09-18",
+    "lastUpdated": "2026-12-11",
     "author": "Lucky Cungwa",
     "sources": [
       {
@@ -1308,7 +1332,7 @@
         "description": "When you must reapply"
       }
     ],
-    "seoTitle": "SASSA USSD Codes: Check Your Grant Status"
+    "seoTitle": "SASSA USSD Codes: Check Status Without Data"
   },
   {
     "id": "sassa-whatsapp",
@@ -2765,14 +2789,22 @@
   },
   {
     "id": "sassa-payment-methods",
-    "title": "SASSA Payment Methods 2026: Fastest Options",
-    "description": "Compare SASSA payment methods: bank deposit, Postbank Black Card, Cash Send at Pick n Pay/Boxer and Post Office collection. Find the fastest, safest option.",
+    "title": "SASSA Payment Methods 2026: SRD vs Permanent Grants",
+    "description": "How SASSA pays the SRD R370 grant and permanent grants: bank deposit, Postbank card, cash send and Post Office - plus how to change each one.",
     "category": "Banking & Payments",
     "difficulty": "beginner",
     "estimatedTime": "8 minutes",
     "image": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=1200&h=400&fit=crop&auto=format",
     "imageAlt": "Various payment methods: cash, card, and phone showing payment options",
     "steps": [
+      {
+        "title": "SRD and Permanent Grants Are Paid Differently",
+        "content": "The biggest mistake is assuming one set of payment rules covers every grant. They do not. SRD and the permanent grants use different payment channels, different pay dates and different ways of changing your details, so check the table before you act.<div class=\"overflow-x-auto my-4\"><table class=\"w-full text-sm border-collapse\"><thead><tr class=\"border-b border-gray-200 dark:border-gray-700\"><th class=\"text-left py-2 pr-3 font-bold\"></th><th class=\"text-left py-2 pr-3 font-bold\">SRD R370</th><th class=\"text-left py-2 pr-3 font-bold\">Permanent grants</th></tr></thead><tbody><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">Bank account deposit</td><td class=\"py-2 pr-3\">Yes, in the beneficiary's own name</td><td class=\"py-2 pr-3\">Yes, in the beneficiary's own name</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">Cash send at a retailer</td><td class=\"py-2 pr-3\"><strong>Yes</strong> - SRD only</td><td class=\"py-2 pr-3\">No</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">Postbank SASSA account and card</td><td class=\"py-2 pr-3\">Possible</td><td class=\"py-2 pr-3\">Yes - the standard route without a bank account</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">Pay date</td><td class=\"py-2 pr-3\">Second half of the month, no single fixed date</td><td class=\"py-2 pr-3\">Fixed by grant type: Older Persons 2nd, Disability 3rd, child grants 4th</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\">Change the payment method</td><td class=\"py-2 pr-3\">SRD portal</td><td class=\"py-2 pr-3\">SASSA office - not available online</td></tr></tbody></table></div><p>If your question is about a payment method change, the second column is the one that matters. An SRD change made on the portal does nothing for an Older Persons or Disability grant.</p>",
+        "tips": [
+          "Both systems require an account in the beneficiary's own name - not a spouse's or a child's.",
+          "A payment method change takes effect in a later cycle; it does not redirect money already released."
+        ]
+      },
       {
         "title": "Bank Account Deposit (Fastest & Safest)",
         "content": "Having your SASSA grant paid directly into your bank account is the fastest and safest method. The money is deposited directly by SASSA into your account on your Pay Day date. You can withdraw it immediately without waiting for an SMS code or visiting a collection point. Your bank account must be registered in your own name — SASSA does not pay into third-party accounts. Major South African banks (Capitec, FNB, Standard Bank, Nedbank, Absa, Bank Zero, TymeBank, Discovery Bank) all accept SASSA deposits.",
@@ -2791,15 +2823,15 @@
       },
       {
         "title": "Postbank Black Card (Formerly SASSA Gold Card)",
-        "content": "The Postbank Black Card replaced the old SASSA Gold Card in 2025/2026. If you do not have a personal bank account, SASSA will issue you a Postbank Black Card. Your grant is loaded onto this card and you can withdraw cash at any Post Office branch, any ATM (fees may apply), or participating retailers. The card is free and there are no monthly account fees. You can check your balance by dialing *120*3210# from any cellphone.",
+        "content": "The SASSA Gold Card stopped working on 31 August 2026. The replacement is the Postbank Black Card, issued free at Shoprite, Checkers, Usave, Pick n Pay, Boxer and Spar service points, and any balance on the Gold Card carries over. Your grant is paid into the Postbank SASSA account behind the card. That account carries no monthly service fee, deposits of SASSA payments are free, and the published schedule includes one free cash withdrawal over the counter per month plus one free ATM balance enquiry. Use <strong>*120*355#</strong> to find the nearest issuing site.",
         "tips": [
-          "Keep your PIN secret — never write it on the card or share it with anyone.",
-          "If your card is lost or stolen, call Postbank immediately at 0800 53 54 55 to block it."
+          "The replacement card is free, including after the deadline. If anyone asks for payment, it is a scam.",
+          "Withdrawals at other banks' ATMs carry a fee; the Postbank published schedule shows the exact charge."
         ]
       },
       {
-        "title": "Cash Send at Pick n Pay or Boxer (No Bank Account Needed)",
-        "content": "Cash Send is a payment method for SRD grant recipients who do not have a bank account. SASSA sends a unique SMS code to your cellphone. You take this code to any Pick n Pay or Boxer store and the cashier gives you your R370 in cash. You do not need any card or bank account. The SMS code expires after a certain period, so collect your money promptly.",
+        "title": "Cash Send at Pick n Pay or Boxer (SRD Only)",
+        "content": "Cash Send is an SRD payment method for beneficiaries who do not have a usable bank account. SASSA sends a unique SMS code to your cellphone; you take the code to a participating retailer and collect the cash. You do not need a card or a bank account. Cash Send is not available for Older Persons, Disability or child grants - those are paid into an account or through a Postbank SASSA account.",
         "tips": [
           "The SMS code is unique to you — do not share it with anyone.",
           "Cash Send is available only for the SRD R370 grant, not for permanent grants."
@@ -2811,6 +2843,14 @@
         "tips": [
           "Post Office branches are busiest on the first 3 working days of the month.",
           "Some Post Office branches have limited cash availability — go early in the day."
+        ]
+      },
+      {
+        "title": "Permanent Grant Payment Methods: Old Age, Disability, Child",
+        "content": "Permanent grants are paid into a bank account in the beneficiary's own name, or into a Postbank SASSA account accessed with the Postbank Black Card. There is no cash send option and no retail collection for these grants. Changing the method is an office job: SASSA has posted on its Services Portal that changing your method of payment is currently unavailable online, so plan for a visit to the office that holds your file. Take your ID and the account details you want to use. The pay date follows the grant type - Older Persons on the 2nd, Disability on the 3rd, child grants on the 4th - moved to the next working day when the date falls on a weekend or public holiday.",
+        "tips": [
+          "A closed or dormant account is the most common reason a permanent grant shows approved but unpaid.",
+          "Update the account before the payment cycle closes; a change made afterwards applies to the next cycle."
         ]
       },
       {
@@ -2834,6 +2874,22 @@
       {
         "q": "Is there a fee for using the Postbank Black Card at ATMs?",
         "a": "Postbank ATMs are free. If you use other bank ATMs (Capitec, FNB, Absa, etc.), a withdrawal fee of approximately R2 to R8 may apply depending on the ATM owner."
+      },
+      {
+        "q": "Can I use cash send for my old age or disability grant?",
+        "a": "No. Cash send is an SRD payment method only. Permanent grants are paid into a bank account in your own name or into a Postbank SASSA account accessed with the Postbank Black Card."
+      },
+      {
+        "q": "How do I change the payment method for a permanent grant?",
+        "a": "At a SASSA office. SASSA's Services Portal currently states that changing your method of payment is unavailable online, so the change is made in person at the office that holds your file. Take your ID and the new account details."
+      },
+      {
+        "q": "Are SRD and permanent grants paid on the same day?",
+        "a": "No. Permanent grants follow fixed dates by grant type - Older Persons on the 2nd, Disability on the 3rd, child grants on the 4th - while SRD is paid separately in the second half of the month with no single fixed date."
+      },
+      {
+        "q": "Does the Postbank SASSA account charge a monthly fee?",
+        "a": "No monthly service fee is charged on the SASSA account, and SASSA deposits into it are free. The published fee schedule does charge for some transactions, such as withdrawals at other banks' ATMs, so check the current schedule on postbank.co.za."
       }
     ],
     "tags": [
@@ -2843,7 +2899,7 @@
       "cash send",
       "post office collection"
     ],
-    "lastUpdated": "2026-07-07",
+    "lastUpdated": "2026-12-11",
     "author": "Lucky Cungwa",
     "relatedLinks": [
       {
@@ -2856,7 +2912,8 @@
         "url": "tel:0800535455",
         "isExternal": false
       }
-    ]
+    ],
+    "seoTitle": "SASSA Payment Methods: SRD vs Permanent"
   },
   {
     "id": "bank-details-pending-fix",
@@ -5845,14 +5902,22 @@
   },
   {
     "id": "srd-reapplication",
-    "title": "SRD Reapplication: When You Must Reapply and When You Must Not",
-    "description": "You apply for the SRD R370 once - SASSA reassesses you every month. This guide explains the only times you really do need to reapply (status 'reapplication_required'), how to do it at srd.sassa.gov.za, and why a declined month needs an appeal, not a new application.",
+    "title": "Reapply or Appeal? What to Do After a SASSA SRD Decline",
+    "description": "Declined, cancelled or told to reapply? Match your SASSA status to the right route: appeal the month within 90 days, or submit a fresh application.",
     "category": "Apply for a Grant",
     "difficulty": "beginner",
     "estimatedTime": "6 minutes",
     "image": "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=1200&h=400&fit=crop&auto=format",
     "imageAlt": "Person filling in an application form on a phone",
     "steps": [
+      {
+        "title": "Match Your Status to the Right Route",
+        "content": "Most people lose weeks by picking the wrong route. The status on your SRD record tells you which one applies, so read it before you do anything else.<div class=\"overflow-x-auto my-4\"><table class=\"w-full text-sm border-collapse\"><thead><tr class=\"border-b border-gray-200 dark:border-gray-700\"><th class=\"text-left py-2 pr-3 font-bold\">What your status shows</th><th class=\"text-left py-2 pr-3 font-bold\">What to do</th><th class=\"text-left py-2 pr-3 font-bold\">Why</th></tr></thead><tbody><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\"><strong>Declined</strong> with a reason code</td><td class=\"py-2 pr-3\">Appeal that month within 90 days</td><td class=\"py-2 pr-3\">An appeal reviews the decision. A new application does not reopen a declined month.</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\"><strong>Reapplication Required</strong></td><td class=\"py-2 pr-3\">Reapply</td><td class=\"py-2 pr-3\">No eligibility decision exists, so there is nothing to appeal.</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\"><strong>Cancelled</strong></td><td class=\"py-2 pr-3\">Reapply - appeal only if a month was declined</td><td class=\"py-2 pr-3\">The application is closed, not the eligibility rule.</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\"><strong>Approved</strong> but no Pay Day</td><td class=\"py-2 pr-3\">Neither - fix the payment details</td><td class=\"py-2 pr-3\">Approval is done. The block is in the payment method, not the decision.</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\"><strong>Application Not Found</strong></td><td class=\"py-2 pr-3\">Check the phone number, then reapply</td><td class=\"py-2 pr-3\">The record is tied to the number you applied with.</td></tr><tr class=\"border-b border-gray-100 dark:border-gray-800 align-top\"><td class=\"py-2 pr-3 font-medium\"><strong>Pending</strong> or <strong>Referred</strong></td><td class=\"py-2 pr-3\">Wait, then follow up</td><td class=\"py-2 pr-3\">No decision has been made, so neither route applies yet.</td></tr></tbody></table></div><p>The rest of this guide explains each route in the order the system expects you to use it.</p>",
+        "tips": [
+          "Read the status and the reason code before deciding - the code tells you whether an appeal is possible.",
+          "The 90-day appeal clock runs from the decision date for that month, not from when you noticed it."
+        ]
+      },
       {
         "title": "You Apply Once - SASSA Reassesses Every Month",
         "content": "The SRD R370 application stays active after you submit it. You do not reapply each month. What happens every month is an automated recheck of your circumstances: your bank account deposits, UIF records, NSFAS status, SARS records and Home Affairs identity details. If nothing changed, you stay Approved. If something is flagged, you go to Declined for that month only. Your status flipping between months is normal, not a cancellation.",
@@ -5926,6 +5991,22 @@
       {
         "q": "Can I reapply if I cancelled my SRD application myself?",
         "a": "Yes. Go to srd.sassa.gov.za and submit a new application with the same ID number and phone number. Your eligibility is then reassessed from the current month."
+      },
+      {
+        "q": "Should I reapply or appeal if SASSA declined me?",
+        "a": "Appeal. A declined month carries a reason code, and the decision can be challenged at srd.sassa.gov.za/appeals/appeal within 90 days. Submitting a new application does not reopen the declined month and can create a duplicate-application flag."
+      },
+      {
+        "q": "Can I reapply and appeal at the same time?",
+        "a": "They are separate tracks and you can use both for different periods, but not for the same month. Appeal the declined month, and if your application has lapsed, submit a new one that is assessed from the current month onward."
+      },
+      {
+        "q": "How do I know which route my status needs?",
+        "a": "Look at the wording. 'Declined' with a reason code means appeal. 'Reapplication Required' means reapply. 'Cancelled' means reapply unless a specific month was declined. 'Pending' and 'Referred' mean neither - you are still waiting for a decision."
+      },
+      {
+        "q": "Does reapplying improve my chances compared with appealing?",
+        "a": "No. A reapplication starts a fresh assessment of your current circumstances; it does not overturn the earlier decision. If the earlier record was wrong, only an appeal can set that month aside."
       }
     ],
     "tags": [
@@ -5935,7 +6016,7 @@
       "srd application",
       "sassa r370"
     ],
-    "lastUpdated": "2026-09-18",
+    "lastUpdated": "2026-12-11",
     "author": "Lucky Cungwa",
     "sources": [
       {
@@ -5984,7 +6065,7 @@
         "description": "Approved, Pending, Declined and more"
       }
     ],
-    "seoTitle": "SRD Reapplication: When You Must Reapply"
+    "seoTitle": "Reapply or Appeal? SASSA SRD Decision Guide"
   },
   {
     "id": "sassa-balance-check",
