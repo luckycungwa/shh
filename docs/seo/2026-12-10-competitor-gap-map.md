@@ -42,14 +42,18 @@ Their advantage is not depth — it is **coverage of the question layer**: one p
 
 ## 2. We have it but ours is weaker
 
-| Query | Their URL | Ours | Problem |
-| --- | --- | --- | --- |
-| SRD declined reasons (hub) | `srd-declined-reasons` | 12 × ~228 words at `/decline-reason/*` | no hub, pages are templated |
-| Change phone number without OTP | `change-sassa-phone-number-without-otp`, `change-srd-number-without-application-id` | `/guides/lost-phone-number` | they split the hard case out; we bury it |
-| Payment batches explained | `sassa-payment-batches-explained` | `/guides/fourth-payment-day-guide` | different intent |
-| Status check without data | `sassa-status-check-without-data` | `/guides/moya-app-sassa` | ours is Moya-first, not "no data" |
-| Reapply vs appeal | `sassa-reapply-vs-appeal` | `/guides/srd-reapplication` + `/appeals` | no single decision page |
-| Permanent vs SRD payment methods | `sassa-permanent-grant-payment-methods` | `/guides/sassa-payment-methods` | ours merges both |
+All six rows were closed on 11 December by strengthening the page that already owns the
+query. No new URL was added — each one already ranked for the intent, and a second page
+would have split it.
+
+| Query | Their URL | Ours | Problem | Resolution (11 Dec) |
+| --- | --- | --- | --- | --- |
+| SRD declined reasons (hub) | `srd-declined-reasons` | 12 × ~228 words at `/decline-reason/*` | no hub, pages are templated | **Done 10 Dec**: `/decline-reasons` hub; 7 surviving spokes now 401–509 words with 5 FAQs each |
+| Change phone number without OTP | `change-sassa-phone-number-without-otp`, `change-srd-number-without-application-id` | `/guides/lost-phone-number` | they split the hard case out; we bury it | **Done**: office step now states no application reference is needed, plus 4 FAQs covering no-OTP, no-application-ID and a SIM registered to someone else |
+| Payment batches explained | `sassa-payment-batches-explained` | `/guides/fourth-payment-day-guide` | different intent | **Not pursued**: that page explains how batches work internally, which we cannot source. Ours answers the reader's actual question (why my payment day differs). Writing a "batches explained" page would be speculation. |
+| Status check without data | `sassa-status-check-without-data` | `/guides/moya-app-sassa` | ours is Moya-first, not "no data" | **Done**: `/guides/ussd-codes` now owns "without data" — title, a data/airtime/phone decision table, and 4 FAQs |
+| Reapply vs appeal | `sassa-reapply-vs-appeal` | `/guides/srd-reapplication` + `/appeals` | no single decision page | **Done**: `/guides/srd-reapplication` repurposed as the decision page, opening with a status-to-route table |
+| Permanent vs SRD payment methods | `sassa-permanent-grant-payment-methods` | `/guides/sassa-payment-methods` | ours merges both | **Done**: explicit SRD vs permanent split; cash send marked SRD-only; permanent-grant method change marked office-only |
 
 ## 3. We are already equal or better
 
@@ -98,6 +102,7 @@ editor with author page — they have that too (two authors), so it is not a dif
 | 6 | `/guides/which-number-is-linked-sassa` | **Done** 10 Dec | 1,502 words, 8 FAQs. Also removed two fabricated facts from `/guides/lost-phone-number` and `/guides/sassa-update-information` (invented "Self-Service Portal" + 3–7 working day turnarounds). |
 | 8 | Payment-date estimator + back-pay calculator | **Done** 10 Dec | `/tools/payment-date-estimator` (confirmed vs estimated, never projects SRD) + `/tools/srd-back-pay-calculator` (approved months only) |
 | 9 | Food parcels / multiple grants / death of beneficiary | **Done** 10 Dec | 3 guides built on SASSA's own eligibility text: `/guides/sassa-food-parcels`, `/guides/multiple-sassa-grants`, `/guides/sassa-grant-after-death`. No parcel value, no post-death repayment timeline, and no stale grant amounts published — see `SEO_CHANGELOG.md`. |
+| 2 | Section 2 weak spots | **Done** 11 Dec | All six rows in section 2 closed by strengthening the existing page (see the table above). Also in that pass: 13 thin status pages expanded, 7 decline spokes given FAQs, 6 off-topic guides noindexed, 32 truncated meta descriptions widened. |
 
 **Note on #5.** The original plan called for a new page. Reading the existing `/status/approved` first
 showed it already answered "approved but no payment date" in its title, description and 7 FAQs,

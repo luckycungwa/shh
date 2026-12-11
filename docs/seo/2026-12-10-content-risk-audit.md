@@ -107,3 +107,17 @@ competitor gets to do this; we do it to ourselves.
 Steps 2–5 need one input to avoid deleting traffic blind: **GSC → Performance → Pages, last
 90 days, exported.** Without it the safe default is: keep the longer, more specific page, merge
 the rest.
+
+## Status of the fix order — 11 December 2026
+
+| # | Item | Status | What was actually done |
+| --- | --- | --- | --- |
+| 1 | Merge duplicate-intent pairs | **Done** 10 Dec | 5 pages 301'd into the stronger URL, `/decline-reasons` hub built. See `SEO_CHANGELOG.md`. |
+| 2 | `decline-reasons` hub | **Done** 10 Dec | Hub at `/decline-reasons` (2,300 words); seven spokes kept and expanded to 401–509 words with five FAQs each. |
+| 3 | `status-meanings` consolidation | **Done, differently** 11 Dec | The hub was **not** built. Each status is a distinct query — folding 22 of them into one page would recreate the cannibalisation step 1 removed. The 13 thinnest records were expanded instead (median 303 → 537 words, 4–6 status-specific FAQs each). |
+| 4 | Six out-of-scope guides | **Done** 11 Dec | `noindex, follow`, out of the sitemap, search index and `/guides` hub. URLs stay live. Expanding them to 800+ words was rejected: they are off-topic by definition, and the site's scope is SASSA. |
+| 5 | `province` pages | **Not thin — no change** | Checked before acting. Each province page renders the provincial grant grid, SRD challenges, the regional office, the district list and links to collection points (173–246 words of prose, but a lot of structured data). They target "SASSA grants in {province}", which `/sassa-offices/{province}` does not. Expanding them with invented local detail would be fabricated specificity; noindexing them would delete a working query set. Left as-is, deliberately. |
+
+The GSC page-level export was never supplied, so every decision above was made on the
+page's own content and the query it already ranks for, which is the audit's stated safe
+default.

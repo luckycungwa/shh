@@ -802,10 +802,11 @@
       },
       {
         "title": "Visit Your Nearest SASSA Office in Person (if the portal does not work)",
-        "content": "If you cannot receive OTPs to your old number and the self-service portal is not an option, you must visit a SASSA office in person. Bring your original 13-digit South African ID book or smart ID card. If you have a SIM swap confirmation from your mobile network provider, bring that as well. Explain to the SASSA officer that you need your phone number updated on the SRD system.",
+        "content": "If you cannot receive OTPs to your old number and the self-service portal is not an option, you must visit a SASSA office in person. Bring your original 13-digit South African ID book or smart ID card. If you have a SIM swap confirmation from your mobile network provider, bring that as well. Explain to the SASSA officer that you need your phone number updated on the SRD system. You do not need an SRD application reference: the record is found from your 13-digit ID number. If the officer does ask for one, it is in the SMS you received when you applied.",
         "tips": [
-          "Go early in the morning to avoid long queues (offices open at 08:00).",
-          "Bring a pen — you may need to fill out a change of details form."
+          "Ask the officer to confirm the number back to you digit by digit before you leave.",
+          "Keep the stamped copy of the form. It is the only proof of the date you asked for the change.",
+          "Do not use an agent who offers to 'do the number change' for a fee. It is a free office transaction."
         ]
       },
       {
@@ -841,6 +842,22 @@
       {
         "q": "How long does it take for SASSA to update my phone number?",
         "a": "SASSA does not publish a standard turnaround for contact-detail changes. Expect days rather than hours. If nothing has changed after 10 working days, call 0800 60 10 11 with the date you visited and the office name — do not assume it was processed without a confirmation SMS."
+      },
+      {
+        "q": "Can I change my SASSA number without the OTP?",
+        "a": "Not through the self-service portal - it sends the one-time PIN to the number on the record, so a dead number blocks that route by design. Changing it without the old number needs an in-person visit to a SASSA office with your original ID document. There is no online workaround, and anyone who offers one is guessing at best."
+      },
+      {
+        "q": "I do not know my SRD application ID. Can I still change my number?",
+        "a": "Yes. The SRD record is identified by your 13-digit ID number, so the office can find it without an application reference. Take your ID document and the new cellphone number; the application ID is only a convenience, not a requirement."
+      },
+      {
+        "q": "The SIM is registered in someone else's name. Does that matter?",
+        "a": "It matters. Use a number that is registered in your own name, because the record you are updating is yours and OTPs have to reach you. If the only number you have access to is registered to a family member, register a SIM in your own name before the office visit, or ask the officer which number they can accept."
+      },
+      {
+        "q": "Does changing my number affect my grant or my place in the queue?",
+        "a": "No. A contact-detail change does not restart an application or change a decision. It does change where every future OTP and SMS goes, so make the change before you need to log in, appeal or update banking details."
       }
     ],
     "tags": [
@@ -849,7 +866,7 @@
       "SASSA phone update",
       "SRD account"
     ],
-    "lastUpdated": "2026-07-07",
+    "lastUpdated": "2026-12-11",
     "author": "Lucky Cungwa",
     "relatedLinks": [
       {
