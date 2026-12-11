@@ -751,9 +751,10 @@ bookmark, but they are out of the sitemap, the search index and the `/guides` hu
 now-empty "Money, Insurance & Jobs" category is gone.
 
 Internal links that pointed at them were repointed rather than left dangling: the SRD, Old
-Age and Child Support grant `nextSteps`, the entity related-link graph, the
-`sim-replacement-south-africa` guide and the common-problems finance section. An audit over
-`src/` and `public/data/` confirms no indexable page links to a noindexed one.
+Age and Child Support grant `nextSteps`, the `nextSteps` on the `sim-replacement-south-africa`,
+`lost-phone-number` and `micro-business-srd` guides, the entity related-link graph, and the
+common-problems finance section. A render-level audit over all 268 HTML pages confirms no
+indexable page links to a noindexed one.
 
 ### 6. Metadata width pass (32 descriptions)
 

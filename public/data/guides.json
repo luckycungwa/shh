@@ -889,9 +889,9 @@
     },
     "nextSteps": [
       {
-        "title": "Compare affordable data bundles",
-        "url": "/guides/affordable-data-bundles-south-africa",
-        "description": "Keep your number active cheaply"
+        "title": "Update your banking details",
+        "url": "/banking/update-phone-number",
+        "description": "Phone number and bank account"
       },
       {
         "title": "Replace a lost SIM card",
@@ -3297,14 +3297,14 @@
     },
     "nextSteps": [
       {
-        "title": "Ways to earn extra income",
-        "url": "/guides/ways-to-make-extra-income-south-africa",
-        "description": "Realistic side income"
+        "title": "The SRD income limit (R624)",
+        "url": "/guides/sassa-srd-r624-income-threshold",
+        "description": "How SASSA counts deposits"
       },
       {
-        "title": "Free skills courses",
-        "url": "/guides/free-skills-courses-south-africa",
-        "description": "Build skills at no cost"
+        "title": "Income source detected decline",
+        "url": "/guides/income-source-detected-appeal",
+        "description": "Why a deposit can stop a month"
       }
     ],
     "last_updated": "2026-10-23",
@@ -5206,9 +5206,9 @@
     },
     "nextSteps": [
       {
-        "title": "Keep your number active with affordable data",
-        "url": "/guides/affordable-data-bundles-south-africa",
-        "description": "Compare prepaid data options"
+        "title": "Check your SRD status",
+        "url": "/status-check",
+        "description": "Once your number is updated"
       },
       {
         "title": "Update your SASSA phone number",
