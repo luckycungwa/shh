@@ -5169,8 +5169,8 @@
         "isExternal": false
       },
       {
-        "title": "Affordable Data Bundles",
-        "url": "/guides/affordable-data-bundles-south-africa",
+        "title": "SASSA USSD codes and zero-data checks",
+        "url": "/guides/ussd-codes",
         "isExternal": false
       }
     ],
@@ -5297,7 +5297,8 @@
         "description": "Check status without data"
       }
     ],
-    "seoTitle": "Cheapest Data Bundles in South Africa"
+    "seoTitle": "Cheapest Data Bundles in South Africa",
+    "noindex": true
   },
   {
     "id": "ways-to-make-extra-income-south-africa",
@@ -5390,7 +5391,8 @@
         "description": "Avoid bad debt"
       }
     ],
-    "seoTitle": "Ways to Earn Extra Income in SA"
+    "seoTitle": "Ways to Earn Extra Income in SA",
+    "noindex": true
   },
   {
     "id": "free-skills-courses-south-africa",
@@ -5480,7 +5482,8 @@
         "description": "Manage money while learning"
       }
     ],
-    "seoTitle": "Free Skills Courses in South Africa"
+    "seoTitle": "Free Skills Courses in South Africa",
+    "noindex": true
   },
   {
     "id": "funeral-cover-south-africa-comparison",
@@ -5572,7 +5575,8 @@
         "description": "Grant amounts and eligibility"
       }
     ],
-    "seoTitle": "Funeral Cover in South Africa Compared"
+    "seoTitle": "Funeral Cover in South Africa Compared",
+    "noindex": true
   },
   {
     "id": "what-does-funeral-cover-cost",
@@ -5660,7 +5664,8 @@
         "description": "Grant amounts and eligibility"
       }
     ],
-    "seoTitle": "How Much Does Funeral Cover Cost in SA"
+    "seoTitle": "How Much Does Funeral Cover Cost in SA",
+    "noindex": true
   },
   {
     "id": "compare-financial-options-south-africa",
@@ -5753,7 +5758,8 @@
         "description": "Improve your prospects"
       }
     ],
-    "seoTitle": "Compare Financial Options in South Africa"
+    "seoTitle": "Compare Financial Options in South Africa",
+    "noindex": true
   },
   {
     "id": "official-sassa-portal-guide",

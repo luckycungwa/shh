@@ -30,8 +30,9 @@ export function buildSearchIndex(): SearchRecord[] {
     });
   }
 
-  // Guides
+  // Guides — off-topic legacy guides are noindexed and must not surface here.
   for (const g of getPublicData("guides.json")) {
+    if (g.noindex) continue;
     out.push({ title: g.title, description: g.description || "", url: `/guides/${g.id}`, category: g.category || "Guides" });
   }
 

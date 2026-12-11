@@ -24,6 +24,8 @@ interface Guide {
   category: string;
   difficulty: string;
   estimatedTime: string;
+  lastUpdated?: string;
+  noindex?: boolean;
 }
 
 const guideCategories = [
@@ -35,7 +37,6 @@ const guideCategories = [
   { label: "Eligibility & Requirements", value: "Eligibility & Requirements" },
   { label: "Manage Your Grant", value: "Manage Your Grant" },
   { label: "Manage Your Account", value: "Manage Your Account" },
-  { label: "Money, Insurance & Jobs", value: "Money, Insurance & Jobs" },
   { label: "Safety & Scams", value: "Safety & Scams" },
 ];
 
@@ -48,10 +49,15 @@ const faqs = [
 
 export default async function GuidesListPage({ searchParams }: { searchParams?: Promise<{ cat?: string }> }) {
   const query = await searchParams;
-  const guides: Guide[] = getPublicData("guides.json");
+  const allGuides: Guide[] = getPublicData("guides.json");
+  // Legacy off-topic guides stay reachable but are not promoted here.
+  const guides = allGuides.filter((g) => !g.noindex);
 
   const active = (query && query.cat) || "all";
   const filteredGuides = active === "all" ? guides : guides.filter((g) => g.category === active);
+  const featuredGuides = [...guides]
+    .sort((a, b) => (b.lastUpdated || "").localeCompare(a.lastUpdated || ""))
+    .slice(0, 6);
 
   return (
     <div className="max-w-7xl mx-auto px-6 py-16">
@@ -132,15 +138,7 @@ export default async function GuidesListPage({ searchParams }: { searchParams?: 
         <h2 className="text-3xl font-black text-center">New & Featured Guides</h2>
         <p className="text-gray-600 dark:text-gray-400 text-center mb-8">Recently added guides for 2026</p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {guides.filter((g) => [
-            "sim-replacement-south-africa",
-            "affordable-data-bundles-south-africa",
-            "ways-to-make-extra-income-south-africa",
-            "free-skills-courses-south-africa",
-            "funeral-cover-south-africa-comparison",
-            "what-does-funeral-cover-cost",
-            "compare-financial-options-south-africa",
-          ].includes(g.id)).map((guide) => (
+          {featuredGuides.map((guide) => (
             <LinkCard key={guide.id} href={`/guides/${guide.id}`} className="group p-6 border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-xl hover:border-primary-gold/40 transition-all h-full cursor-pointer">
               <CardHeader className="flex-col items-start gap-2 p-0 mb-4">
                 <Chip size="sm" variant="flat" color="secondary" className="font-bold uppercase text-[10px]">

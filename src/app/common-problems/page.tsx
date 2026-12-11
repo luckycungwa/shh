@@ -279,8 +279,8 @@ export default function CommonProblemsPage() {
         </div>
         <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
           Educational only — this section is not affiliated with SASSA or any lender, and we do not recommend
-          specific providers. If you are comparing loans or credit, read our neutral guide first. SASSA grants are
-          not collateral for loans, and &quot;grant-backed loan&quot; offers are scams.
+          specific providers. Treat any credit offer aimed at grant recipients as a scam risk: SASSA grants are
+          not collateral for loans, and &quot;grant-backed loan&quot; offers are fraudulent.
         </p>
         <AffiliateCTA
           vertical="finance"
@@ -291,10 +291,10 @@ export default function CommonProblemsPage() {
           placement="common_problems"
         />
         <NextLink
-          href="/guides/compare-financial-options-south-africa"
+          href="/guides/sassa-online-security"
           className="inline-flex items-center gap-2 text-sm font-bold text-primary-gold hover:underline"
         >
-          Read the full comparison guide <FaArrowRight className="text-xs" />
+          How to spot a SASSA scam <FaArrowRight className="text-xs" />
         </NextLink>
       </section>
 

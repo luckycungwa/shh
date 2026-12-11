@@ -50,11 +50,14 @@ export default async function sitemap() {
 
   const updates = getPublicData("updates.json");
   const guides = getPublicData("guides.json");
+  // Off-topic legacy guides are kept reachable but excluded from search (see
+  // the noindex flag in /guides/[id]). They must not appear in the sitemap.
+  const indexableGuides = guides.filter((g: any) => !g.noindex);
   const grantFiles = grantDataFiles;
   const faqs = getPublicData("faqs.json");
 
   const updateDates = updates.map((u: any) => u.date).filter(Boolean);
-  const guideDates = guides.map((g: any) => g.lastUpdated).filter(Boolean);
+  const guideDates = indexableGuides.map((g: any) => g.lastUpdated).filter(Boolean);
   const grantDates = grantFiles.map((f) => getGrantData(f).last_updated).filter(Boolean);
   const faqDates = faqs.map((f: any) => f.lastUpdated).filter(Boolean);
   const updateListDate = mostRecentDate(updateDates);
@@ -64,7 +67,7 @@ export default async function sitemap() {
   // Indexability rules are shared with the /updates hub so the two never
   // disagree about which updates are live, canonical pages. See src/lib/updates.ts.
   const updateUrls = updates.filter((u: any) => isIndexableUpdate(u)).map((u: any) => ({ path: `/updates/${u.id}`, lastMod: u.date || updateListDate, priority: 0.7, changeFreq: "monthly" as const }));
-  const guideUrls = guides.map((g: any) => ({ path: `/guides/${g.id}`, lastMod: g.lastUpdated || guideListDate, priority: 0.8, changeFreq: "monthly" as const }));
+  const guideUrls = indexableGuides.map((g: any) => ({ path: `/guides/${g.id}`, lastMod: g.lastUpdated || guideListDate, priority: 0.8, changeFreq: "monthly" as const }));
 
   const grantSlugs = [
     "srd-r370-grant", "old-age-pension", "child-support-grant", "disability-grant",

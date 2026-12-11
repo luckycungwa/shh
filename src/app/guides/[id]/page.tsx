@@ -50,6 +50,13 @@ interface Guide {
   seoTitle?: string;
   monetization?: { vertical: string };
   nextSteps?: NextStepItem[];
+  /**
+   * Off-topic legacy guides kept reachable but excluded from search: they are
+   * below the depth bar and outside the site's SASSA scope. Remove this flag
+   * only after the guide has been rewritten to 800+ words with a real SASSA
+   * angle. See docs/seo/2026-12-10-content-risk-audit.md.
+   */
+  noindex?: boolean;
 }
 
 export async function generateStaticParams() {
@@ -77,7 +84,7 @@ export async function generateMetadata({ params: paramsPromise }: { params: Prom
     title,
     description,
     alternates: { canonical: url },
-    robots: { index: true, follow: true },
+    robots: guide.noindex ? { index: false, follow: true } : { index: true, follow: true },
     openGraph: {
       title,
       description,
