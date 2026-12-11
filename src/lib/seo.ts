@@ -12,6 +12,11 @@ const TITLE_LIMIT = 60;
 const TITLE_FLOOR = 25;
 const DESC_LIMIT = 160;
 const DESC_FLOOR = 70;
+// A shortened snippet tries, in order: a full sentence ending close enough to
+// the width limit, then a clause break in the final stretch, then a whole word.
+// Sentence ends below this are usually too short to use.
+const MIN_SENTENCE_END = 110;
+const CLAUSE_WINDOW = 45;
 
 // Trailing punctuation and connector words that must never end a trimmed
 // title/description ("...how to apply for", "SRD grant —", "...(Online &").
@@ -46,6 +51,53 @@ function trimToBudget(text: string, budget: number): string {
 }
 
 /**
+ * Drop a trailing fragment that would read as cut off: a bare URL scheme, a
+ * "www" stub, or the first half of an amount ("R2" out of "R2,400").
+ */
+function dropFragmentaryTail(text: string): string {
+  let out = text;
+  for (let i = 0; i < 3; i += 1) {
+    const m = out.match(/(?:^|\s)(\S+)$/);
+    if (!m) break;
+    const last = m[1];
+    if (!/^(?:https?|https?:\/\/\S*|www|R\d*|R\d+[,.]\d*)$/i.test(last)) break;
+    out = out.slice(0, out.length - last.length).trimEnd();
+  }
+  return out;
+}
+
+/**
+ * Longest prefix ending on a clause break (comma, semicolon, colon, dash) in the
+ * last `window` characters before `budget`, or -1 when there is none. Used so a
+ * shortened snippet ends somewhere a writer would pause rather than mid-phrase.
+ */
+function clauseBreak(text: string, budget: number, window: number): number {
+  const head = text.slice(0, budget);
+  const floor = Math.max(0, budget - window);
+  let best = -1;
+  for (let i = head.length - 1; i >= floor; i -= 1) {
+    const ch = head[i];
+    if (ch === ":") {
+      // The colon in "https://" is not a clause break.
+      if (text.slice(i + 1, i + 3) === "//") continue;
+      best = i;
+      break;
+    }
+    if (ch === ",") {
+      // A comma between digits is a thousands separator, not a clause break.
+      if (/\d/.test(text[i - 1] ?? "") && /\d/.test(text[i + 1] ?? "")) continue;
+      best = i;
+      break;
+    }
+    if (ch === ";" || ch === "–" || ch === "—") {
+      best = i;
+      break;
+    }
+  }
+  return best;
+}
+
+/**
  * Shorten a title that would overflow search-result width while preserving the
  * leading keyword phrase. `withBrand` accounts for the " | SASSA Help Hub"
  * suffix the root layout appends, so the result fits the cap once rendered.
@@ -62,9 +114,10 @@ export function clampTitle(raw: string, withBrand = true): string {
 }
 
 /**
- * Shorten a meta description that would overflow search-result width, ending on
- * a sentence boundary when possible (otherwise a whole word). Returns the
- * original unchanged when it already fits or cannot be safely shortened.
+ * Shorten a meta description that would overflow search-result width. Tries, in
+ * order: a full sentence ending near the width limit, a clause break in the
+ * final stretch, then a whole word. Returns the original unchanged when it
+ * already fits or cannot be safely shortened.
  */
 export function clampDescription(raw: string): string {
   const text = (raw ?? "").trim();
@@ -75,8 +128,13 @@ export function clampDescription(raw: string): string {
     const at = head.lastIndexOf(mark);
     if (at > sentenceEnd) sentenceEnd = at + 1;
   }
-  if (sentenceEnd >= DESC_FLOOR) return head.slice(0, sentenceEnd).trim();
-  const cut = tidyEnd(trimToBudget(text, DESC_LIMIT));
+  // A sentence break is only worth taking when it uses most of the snippet
+  // width. Stopping at 70-odd characters throws away half the space Google
+  // would otherwise show, so fall through to a clause or word boundary.
+  if (sentenceEnd >= MIN_SENTENCE_END) return head.slice(0, sentenceEnd).trim();
+  const clause = clauseBreak(text, DESC_LIMIT, CLAUSE_WINDOW);
+  if (clause >= MIN_SENTENCE_END) return tidyEnd(dropFragmentaryTail(text.slice(0, clause)));
+  const cut = tidyEnd(dropFragmentaryTail(trimToBudget(text, DESC_LIMIT)));
   return cut.length >= DESC_FLOOR ? cut : text;
 }
 
