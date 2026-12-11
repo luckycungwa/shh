@@ -22,7 +22,7 @@ export const revalidate = 900;
 export const metadata: Metadata = buildMetadata({
   title: "SASSA Payment Date Estimator (2026)",
   description:
-    "Pick a grant and a month to see the confirmed or estimated SASSA payment date. Confirmed dates come from SASSA's published schedule; estimates are labelled.",
+    "See the SASSA payment date for any grant and month. Confirmed dates come from SASSA's published schedule; anything later is labelled an estimate.",
   path: "/tools/payment-date-estimator",
 });
 
