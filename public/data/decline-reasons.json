@@ -33,13 +33,35 @@
       "one grant rule",
       "sassa fraud"
     ],
-    "last_updated": "2026-10-23",
+    "last_updated": "2026-12-11",
     "author": "Lucky Cungwa",
     "related_statuses": [
       "/status/declined",
       "/guides/grant-comparison-overview"
     ],
-    "seo_title": "SASSA Declined: 'Existing SASSA Grant'"
+    "seo_title": "SASSA Declined: 'Existing SASSA Grant'",
+    "faqs": [
+      {
+        "q": "Can I get the SRD grant if I already receive another SASSA grant?",
+        "a": "No. The SRD grant is not paid alongside another SASSA grant. South African rules allow one main adult grant per person, so an Older Persons, Disability or War Veterans grant rules out the SRD for the same period."
+      },
+      {
+        "q": "Does this decline mean I can never get the SRD grant?",
+        "a": "No. It means SASSA's record showed another grant linked to your ID for that month. If the record is correct, the SRD is not payable for that month. If the record is wrong, that is what the appeal is for."
+      },
+      {
+        "q": "Someone used my ID number to claim a grant. What should I do?",
+        "a": "Ask SASSA which grant is linked to your ID and at which office it was captured, then report the fraudulent application through SASSA's fraud channels. Keep a record of the report - it is the detail that makes an appeal credible."
+      },
+      {
+        "q": "Is a permanent grant worth more than the SRD grant?",
+        "a": "Yes, considerably. The Older Persons and Disability grants pay R2,400 a month against R370 for the SRD. If you qualify for a permanent grant, that is the better outcome rather than a reason to fight the SRD decline."
+      },
+      {
+        "q": "Can I appeal this decline?",
+        "a": "Only if the existing-grant record was wrong for the declined month. Lodge the appeal within 90 days on the SRD appeals portal and choose the reason that fits. The tribunal reassesses the record SASSA had; it cannot accept new documents."
+      }
+    ]
   },
   {
     "slug": "government-payroll",
@@ -75,13 +97,35 @@
       "gepf",
       "public service"
     ],
-    "last_updated": "2026-10-23",
+    "last_updated": "2026-12-11",
     "author": "Lucky Cungwa",
     "related_statuses": [
       "/status/declined",
       "/status/means-test-failed"
     ],
-    "seo_title": "SASSA Declined: 'Government Payroll'"
+    "seo_title": "SASSA Declined: 'Government Payroll'",
+    "faqs": [
+      {
+        "q": "I left the public service years ago. Why am I still flagged?",
+        "a": "Because the payroll record was never closed. A PERSAL or pension record can stay active long after you stop working, and SASSA's check only reads whether the record exists, not when you last worked."
+      },
+      {
+        "q": "Does a government pension count as income?",
+        "a": "Yes. A GEPF or other government pension is income, and the SRD income limit is R624 a month. If you actually receive a pension, the decline is correct; the appeal route is for cases where the record is wrong rather than for pensions you do receive."
+      },
+      {
+        "q": "Will a letter from my old department get my declined month paid?",
+        "a": "Not by itself. The SRD appeal reassesses the information SASSA already held for that month, and the appeal form has no document upload. A confirmation letter matters because it fixes future monthly assessments once the payroll record is corrected."
+      },
+      {
+        "q": "How do I find out what the payroll record says?",
+        "a": "Ask the department that employed you for written confirmation of your employment end date and your PERSAL status. If a pension is involved, ask the Government Pensions Administration Agency (GEPF) for the record it holds."
+      },
+      {
+        "q": "What if I have never worked for the government?",
+        "a": "Then the link is an error, usually an ID number captured incorrectly on someone else's record. Query it with the department or the SASSA office handling your case, and appeal the declined month within 90 days if the wrong record caused it."
+      }
+    ]
   },
   {
     "slug": "age-outside-range",
@@ -117,14 +161,36 @@
       "old age grant",
       "child support"
     ],
-    "last_updated": "2026-10-23",
+    "last_updated": "2026-12-11",
     "author": "Lucky Cungwa",
     "related_statuses": [
       "/status/declined",
       "/grants/old-age-pension",
       "/grants/child-support-grant"
     ],
-    "seo_title": "SASSA Declined: 'Age Outside Range'"
+    "seo_title": "SASSA Declined: 'Age Outside Range'",
+    "faqs": [
+      {
+        "q": "What ages qualify for the SRD grant?",
+        "a": "Applicants must be 18 to 59 years old. The requirement is set by the grant rules and there are no exceptions based on need, so an application outside that range is declined automatically."
+      },
+      {
+        "q": "I have just turned 60. What should I apply for?",
+        "a": "The Older Persons grant, which pays R2,400 a month and is assessed with its own income and asset thresholds. If you were already receiving a Disability grant, it converts to an Older Persons grant in the month you turn 60 rather than lapsing."
+      },
+      {
+        "q": "I am 17. Can I apply for the SRD grant?",
+        "a": "No. The grant starts at 18. A parent or caregiver can apply for the Child Support Grant in respect of a child under 18 instead, which is paid to the caregiver."
+      },
+      {
+        "q": "My date of birth is wrong on the SASSA record. Can I correct it?",
+        "a": "The SRD portal does not let you change your date of birth yourself. The record has to be corrected against Home Affairs, which means an office visit with your ID document. Correcting it changes future assessments, not the month already declined."
+      },
+      {
+        "q": "Can I appeal an age decline?",
+        "a": "Yes, if the date of birth on the record is wrong. Lodge the appeal for the declined month within 90 days. If you genuinely fall outside the age range, the appeal cannot succeed and applying for the correct grant is the better step."
+      }
+    ]
   },
   {
     "slug": "deceased-dha-record",
@@ -163,13 +229,35 @@
       "identity theft",
       "living confirmation"
     ],
-    "last_updated": "2026-10-23",
+    "last_updated": "2026-12-11",
     "author": "Lucky Cungwa",
     "related_statuses": [
       "/status/identity-verification",
       "/status/declined"
     ],
-    "seo_title": "SASSA Declined: 'Deceased Record on DHA'"
+    "seo_title": "SASSA Declined: 'Deceased Record on DHA'",
+    "faqs": [
+      {
+        "q": "How can I be recorded as deceased while I am alive?",
+        "a": "It is a database error, not a decision about you. The usual causes are a mistaken death registration, a family member reporting the wrong person, or identity theft where someone used your ID and then closed the record to cover their tracks."
+      },
+      {
+        "q": "Can this be fixed online?",
+        "a": "No. A deceased flag has to be corrected at a Department of Home Affairs office in person, because the record being corrected is the population register itself. SASSA cannot override it from its side."
+      },
+      {
+        "q": "What should I take to Home Affairs?",
+        "a": "Your original ID document or smart card, and whatever proof Home Affairs asks for to confirm you are alive. Ask for written confirmation that the deceased record was an error and that your record has been corrected - that letter is what you take to SASSA."
+      },
+      {
+        "q": "Will the SASSA record update automatically once Home Affairs is fixed?",
+        "a": "Not necessarily, and not quickly. Take the written confirmation to a SASSA office and ask them to re-check your record, then submit a new SRD application if your old one is closed."
+      },
+      {
+        "q": "Can I appeal the declined month?",
+        "a": "You can appeal within 90 days if the deceased flag caused the decline, but the appeal reassesses the record SASSA had at the time. Correcting Home Affairs first is the step that actually changes the outcome for future months."
+      }
+    ]
   },
   {
     "slug": "self-correction-required",
@@ -209,13 +297,35 @@
       "facial recognition",
       "ekyc"
     ],
-    "last_updated": "2026-10-23",
+    "last_updated": "2026-12-11",
     "author": "Lucky Cungwa",
     "related_statuses": [
       "/status/identity-verification",
       "/status/declined"
     ],
-    "seo_title": "SASSA Declined: 'Self-Correction Required'"
+    "seo_title": "SASSA Declined: 'Self-Correction Required'",
+    "faqs": [
+      {
+        "q": "What does 'Self-Correction Required' actually mean?",
+        "a": "It means SASSA needs you to confirm or correct something yourself before the application can continue - most often a biometric or facial verification, sometimes a name or contact detail that does not match your ID."
+      },
+      {
+        "q": "How long do I have to complete the self-correction?",
+        "a": "The verification link or OTP is time-limited, so treat it as urgent and complete it the day it arrives. If it expires, request a new one from the SRD portal rather than reusing the old message."
+      },
+      {
+        "q": "I do not have a smartphone. What now?",
+        "a": "Go to a SASSA office with your original ID document. Identity and biometric verification can be completed in person, and an office can also correct the details that triggered the self-correction step."
+      },
+      {
+        "q": "Does completing self-correction replace an appeal?",
+        "a": "No. Self-correction fixes the record going forward. If a specific month was already declined, that month has its own 90-day appeal window and has to be appealed separately."
+      },
+      {
+        "q": "I completed the verification but my status has not changed. Why?",
+        "a": "The result still has to be written back to your application record. Allow a few days, then check again. If the status is unchanged after that, query it at an office instead of repeating the same verification step."
+      }
+    ]
   },
   {
     "slug": "duplicate-application",
@@ -250,13 +360,35 @@
       "double application",
       "multiple applications"
     ],
-    "last_updated": "2026-10-23",
+    "last_updated": "2026-12-11",
     "author": "Lucky Cungwa",
     "related_statuses": [
       "/status/pending",
       "/status/declined"
     ],
-    "seo_title": "SASSA Declined: 'Duplicate Application'"
+    "seo_title": "SASSA Declined: 'Duplicate Application'",
+    "faqs": [
+      {
+        "q": "How did I end up with a duplicate application?",
+        "a": "Usually by reapplying before the earlier application was closed. It also happens when a family member applies on your behalf, or when a copy of your ID is used to submit a second application."
+      },
+      {
+        "q": "Should I submit another application to fix this?",
+        "a": "No. Another application adds another duplicate and makes the record harder to consolidate. Stop applying and let one application be resolved."
+      },
+      {
+        "q": "How do I get a duplicate removed?",
+        "a": "Call the SASSA helpline on 0800 60 10 11 or visit the office that captured the application and ask which application is active and which should be removed. Keep the reference details they give you."
+      },
+      {
+        "q": "Can I appeal a duplicate-application decline?",
+        "a": "Only if the duplicate flag is wrong. Lodge the appeal for that month within 90 days and choose the reason that fits. The tribunal reassesses the existing record and cannot accept new documents."
+      },
+      {
+        "q": "Will the duplicate affect my future months?",
+        "a": "Once the duplicate is removed and one application is active, later months are assessed normally. Until then, every new application risks the same flag."
+      }
+    ]
   },
   {
     "slug": "income-not-proven",
@@ -291,12 +423,34 @@
       "income verification",
       "proof of income"
     ],
-    "last_updated": "2026-10-23",
+    "last_updated": "2026-12-11",
     "author": "Lucky Cungwa",
     "related_statuses": [
       "/status/means-test-failed",
       "/status/declined"
     ],
-    "seo_title": "SASSA Declined: 'Income Not Proven'"
+    "seo_title": "SASSA Declined: 'Income Not Proven'",
+    "faqs": [
+      {
+        "q": "What does 'Income Not Proven' mean?",
+        "a": "SASSA could not confirm your income position for that month, so it could not establish that you fall under the R624 monthly limit. It is a verification failure rather than a finding that you earn too much."
+      },
+      {
+        "q": "Is this the same as earning above the limit?",
+        "a": "No, it is close to the opposite. 'Income Source Detected' or 'Means Test Failed' means SASSA found income. 'Income Not Proven' means SASSA could not verify the position either way and declined because the check was unresolved."
+      },
+      {
+        "q": "How do I fix it for future months?",
+        "a": "Make sure your banking details are complete and belong to you, and that the contact details on your application are current. An account SASSA cannot read is one of the most common reasons the check does not resolve."
+      },
+      {
+        "q": "Can I send bank statements when I appeal?",
+        "a": "No. The SRD appeal is a reason selection, and the form has no document upload. The tribunal reassesses the information SASSA already had for that month."
+      },
+      {
+        "q": "Will the next month be declined for the same reason?",
+        "a": "Not automatically. Each month is assessed on its own record, so correcting the details can produce a different result in the following cycle."
+      }
+    ]
   }
 ]

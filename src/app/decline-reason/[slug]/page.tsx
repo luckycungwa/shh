@@ -2,12 +2,12 @@ import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Chip, Divider } from "@/components/ui/nextui";
-import { FaExclamationTriangle, FaCheckCircle, FaClock } from "react-icons/fa";
+import { FaExclamationTriangle, FaCheckCircle, FaClock, FaQuestionCircle } from "react-icons/fa";
 import JsonLd from "../../../components/JsonLd";
 import EditorialFooter from "../../../components/EditorialFooter";
 import EditorialMeta from "../../../components/EditorialMeta";
 import AdNetworkLoader from "../../../components/AdNetworkLoader";
-import { articleSchema, breadcrumbSchema, howToSchema } from "../../../lib/schema";
+import { articleSchema, breadcrumbSchema, howToSchema, faqPageSchema } from "../../../lib/schema";
 import { resolveTemplates } from "../../../lib/canonical-facts";
 import EntityLinks from "../../../components/EntityLinks";
 import { clampTitle, clampDescription } from "../../../lib/seo";
@@ -28,6 +28,7 @@ interface DeclineReason {
   author: string;
   related_statuses: string[];
   seo_title?: string;
+  faqs?: { q: string; a: string }[];
 }
 
 export function generateStaticParams() {
@@ -79,6 +80,9 @@ export default async function DeclineReasonPage({ params: paramsPromise }: { par
           reason.description,
           reason.how_to_fix.map((s) => ({ title: s.step, text: s.detail })),
         )} />
+      )}
+      {reason.faqs && reason.faqs.length > 0 && (
+        <JsonLd data={faqPageSchema(reason.faqs)} />
       )}
 
       <nav className="text-sm text-gray-500 mb-8 flex gap-2">
@@ -141,6 +145,25 @@ export default async function DeclineReasonPage({ params: paramsPromise }: { par
           </section>
         </div>
 
+        {reason.faqs && reason.faqs.length > 0 && (
+          <>
+            <Divider />
+            <section>
+              <h2 className="text-2xl font-bold mb-6 flex items-center gap-3">
+                <FaQuestionCircle className="text-primary-gold" /> Frequently Asked Questions
+              </h2>
+              <div className="space-y-4">
+                {reason.faqs.map((faq, i) => (
+                  <div key={i} className="bg-white dark:bg-gray-800 p-6 rounded-2xl border border-gray-100 dark:border-gray-700">
+                    <h3 className="text-lg font-bold mb-3 text-primary-gold">{faq.q}</h3>
+                    <p className="text-gray-600 dark:text-gray-400 leading-relaxed">{resolveTemplates(faq.a)}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </>
+        )}
+
         {reason.related_statuses.length > 0 && (
           <>
             <Divider />
@@ -166,7 +189,7 @@ export default async function DeclineReasonPage({ params: paramsPromise }: { par
             { title: "Check your appeal status", url: "/appeals/appeal-status-check" },
             { title: "Appeal deadline calculator", url: "/tools/appeal-deadline" },
             { title: "Check if you still qualify (means test)", url: "/tools/means-test-calculator" },
-            { title: "All decline reasons & fixes", url: "/status/declined" },
+            { title: "All decline reasons & fixes", url: "/decline-reasons" },
           ]}
           pagePath={`/decline-reason/${reason.slug}`}
         />
