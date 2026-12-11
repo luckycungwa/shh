@@ -666,3 +666,111 @@ navigable without going through `/guides`.
 sitemap 189 → 192; all three listed; 34–38 internal links per page, none unresolved; `HowTo` +
 `FAQPage` + `BreadcrumbList` render on each; titles 53–54 total with the phrase intact before the
 suffix; metas 143–148. `/status-check` still untouched.
+
+## 2026-12-11 — Status-page fact fixes, deeper status/decline pages, guide consolidation, 6 noindexes, metadata width
+
+- **Commits:** `389646b` (status shortcode), `ff8b12e` (status meanings), `3c2b76f` (decline
+  reasons), `4e482dc` (guide strengthening), `e55a568` (noindex), `34fcb66` (link repointing),
+  plus the metadata-width change in `src/lib/seo.ts`.
+- **Why:** after the 10 December competitor work, three risks were left: pages that could
+  answer the query but were too thin to rank, an unverified phone number rendered as fact on
+  22 pages, and six legacy guides pulling the site off-topic. All three are fixable without
+  adding a single new URL, which is the right move while the site is still recovering.
+
+### 1. Unverified SMS shortcode removed from 22 status pages
+
+The check-methods panel on every `/status/*` page listed `SMS 32147` as a way to get a status
+update. No SASSA page publishes that number, and the more widely circulated `32555` is not
+published either. Replaced with the toll-free helpline, which is in `canonical-facts.json`.
+Zero of the 22 rendered pages now contain `32147`.
+
+### 2. Thirteen thin status pages deepened (no metadata change)
+
+`pending`, `declined`, `under-review`, `appeal-pending`, `alternative-income-detected`,
+`application-invalid`, `suspended`, `no-status`, `application-not-found`, `paid`,
+`source-limit-exceeded`, `application-complete`, `cancelled`, `reapplication-required`,
+`nsfas-registered`, `referred`, `self-exclusion`, `uif-registered`, `means-test-failed`,
+`bank-details-pending`, `identity-verification` were the target set; the 13 shortest received
+4-6 status-specific FAQs, a "what not to do" list and richer fix steps. Medians: 303 → 537
+words. `faqs` did not exist on these records before, so `FAQPage` schema is new on all of them.
+
+Field-level diff confirms only `faqs`, `what_not_to_do`, `how_to_fix`, `why_it_happens`,
+`related` and `last_updated` changed. Titles, descriptions and H1s are byte-identical.
+
+Three fabrications also removed in the same pass:
+
+- `cancelled` and `reapplication-required` told readers to "reapply via WhatsApp or the Moya
+  app". Neither channel can submit an SRD application; the step now points at
+  `srd.sassa.gov.za` with the same ID and cellphone number.
+- `application-invalid` required a "RICA'd number". RICA is a SIM-registration rule, not a
+  published SASSA requirement for an SRD application. Rewritten as a number that can receive
+  the OTP.
+- `nsfas-registered` and `uif-registered` listed themselves in `related`.
+
+### 3. Seven decline-reason pages deepened
+
+`existing-sassa-grant`, `government-payroll`, `age-outside-range`, `deceased-dha-record`,
+`self-correction-required`, `duplicate-application` and `income-not-proven` were 223-266 words
+with no FAQs. Each now carries five reason-specific FAQs (401-509 words) and renders
+`FAQPage` schema alongside the existing `HowTo`. No advice was added that the appeal process
+cannot do - every entry states that the SRD appeal is a reason selection with no document
+upload, because that is the mistake these pages exist to prevent.
+
+The "all decline reasons" link on each spoke pointed at `/status/declined`; it now points at
+`/decline-reasons`, the hub created in the 10 December merge pass.
+
+### 4. Three gap-map queries answered on existing guides, no new URLs
+
+| URL | Change | Before → after title |
+| --- | --- | --- |
+| `/guides/ussd-codes` | new decision table (data vs airtime vs phone needed, per method), Postbank balance section corrected to the account number, 4 new FAQs | `SASSA USSD Codes: Check Your Grant Status` → `SASSA USSD Codes: Check Status Without Data` |
+| `/guides/srd-reapplication` | repurposed as the reapply-vs-appeal decision page: status-to-route table first, 4 new FAQs separating the tracks | `SRD Reapplication: When You Must Reapply` → `Reapply or Appeal? SASSA SRD Decision Guide` |
+| `/guides/sassa-payment-methods` | new SRD vs permanent-grant split (cash send is SRD only, permanent grants are account or Postbank card, pay dates differ), new permanent-grant payment section | `SASSA Payment Methods 2026: Fastest Options` → `SASSA Payment Methods: SRD vs Permanent` |
+
+Each page already owned its query; the new pages in the build order would have cannibalised
+them. All three titles render at 60 characters including the suffix, none truncated.
+
+### 4b. `/guides/lost-phone-number` — the "no OTP, no application ID" case
+
+The competitor splits this into two pages (`change-sassa-phone-number-without-otp`,
+`change-srd-number-without-application-id`). The existing guide already sent a blocked
+reader to the office, but never said that an application reference is not needed, and never
+answered the SIM-ownership case. The office step now states the record is found from the
+13-digit ID number, and four FAQs were added: change without the OTP, change without the
+application ID, a SIM registered in someone else's name, and whether a number change affects
+the grant. Title and description unchanged; 6 FAQs total.
+
+### 5. Six off-topic guides noindexed (sitemap 192 → 186)
+
+`what-does-funeral-cover-cost`, `funeral-cover-south-africa-comparison`,
+`free-skills-courses-south-africa`, `ways-to-make-extra-income-south-africa`,
+`compare-financial-options-south-africa` and `affordable-data-bundles-south-africa` are
+205-306 words, outside the site's SASSA scope, and cannot monetise because no affiliate env
+vars are set. They now return `noindex, follow`: the URLs stay live for anyone with a
+bookmark, but they are out of the sitemap, the search index and the `/guides` hub, and the
+now-empty "Money, Insurance & Jobs" category is gone.
+
+Internal links that pointed at them were repointed rather than left dangling: the SRD, Old
+Age and Child Support grant `nextSteps`, the entity related-link graph, the
+`sim-replacement-south-africa` guide and the common-problems finance section. An audit over
+`src/` and `public/data/` confirms no indexable page links to a noindexed one.
+
+### 6. Metadata width pass (32 descriptions)
+
+`clampDescription` cut at the last full stop inside 160 characters even when that full stop
+was at 71, so pages shipped half-width snippets. The clamp now prefers a sentence end at 110+
+characters, then a clause break in the last 45 characters, then a whole word, and skips commas
+between digits and the colon in `https://`. 32 descriptions widened to a median of 138
+characters; none over 160, none ending on a stopword or punctuation. Full before/after table:
+`docs/seo/2026-12-11-metadata-width-pass.md`.
+
+### Checks
+
+- `npx tsc --noEmit` clean; `npm run lint` 0 errors (83 pre-existing warnings); `npm test` 4/4;
+  `npm run validate:content` 0 errors (2 stale September/October governance warnings).
+- Build: 270 routes, 268 HTML pages. **0 titles over 60 characters** across all of them.
+- Sitemap 192 → 186 URLs; no noindexed guide appears in it.
+- Facts: only `canonical-facts.json` values used (`*120*69277#`, 0800 60 10 11, 082 601 0111,
+  `*120*355#`, R370/R580/R2 400/R2 420, R624). No parcel value, no post-death repayment
+  timeline, no stale Services Portal amounts.
+- `/status-check` **not touched**: last change 8 December, next pass 15 December.
