@@ -44,8 +44,35 @@
       "/status/pending",
       "/status/declined"
     ],
-    "last_updated": "2026-08-31",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not submit a second application while the first still shows 'Application Complete' - duplicate applications are one of SASSA's listed decline reasons.",
+      "Do not change the cellphone number on your application unless you have to. Your whole SRD record is tied to the number you applied with.",
+      "Do not pay anyone to 'speed up' the application. There is no paid fast lane and SASSA does not charge for an application."
+    ],
+    "faqs": [
+      {
+        "q": "Does 'Application Complete' mean I am approved?",
+        "a": "No. It only confirms that the system accepted your submission. Eligibility is assessed on the monthly cycle, so the real answer appears when the status moves to Approved with a Pay Day, or Declined with a reason. Check again after the 15th of the month."
+      },
+      {
+        "q": "How long does 'Application Complete' last?",
+        "a": "Usually a few days to about a week while verification starts. It then moves to Pending, Referred, Approved or Declined. If it has not moved after a full monthly cycle, treat it as a query rather than a queue."
+      },
+      {
+        "q": "Can I change my banking or phone details while it says 'Application Complete'?",
+        "a": "Yes for banking details and your contact number - update them on the SRD portal at srd.sassa.gov.za. Name and ID corrections are different and go through the names-and-surname correction route or a SASSA office, because those details must match Home Affairs."
+      },
+      {
+        "q": "Will I be paid this month because my application is complete?",
+        "a": "Not necessarily. Payment follows an Approved status and an assigned Pay Day. A completed application is only the start of the process, and the first payment may fall into the next cycle even when you are approved."
+      },
+      {
+        "q": "What if my status stays on 'Application Complete' for weeks?",
+        "a": "First check that you are entering the same 13-digit ID number and the same cellphone number you applied with. If the status still has not moved, call the SASSA helpline on 0800 60 10 11 or visit the office that captured the application with your ID."
+      }
+    ]
   },
   {
     "slug": "pending",
@@ -176,8 +203,40 @@
       "/payment-calendar",
       "/guides/which-number-is-linked-sassa"
     ],
-    "last_updated": "2026-08-31",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not give your bank card, PIN or OTP to anyone who offers to 'fix' your banking details for you.",
+      "Do not use a family member's account. SASSA pays only into an account in the beneficiary's own name.",
+      "Do not close or switch bank accounts while a payment is in progress.",
+      "Do not assume the money is lost. 'Bank Details Pending' means it has not been released yet, not that it was forfeited."
+    ],
+    "faqs": [
+      {
+        "q": "Can I update my banking details on the SRD portal?",
+        "a": "Yes. The SRD portal at srd.sassa.gov.za lets you update the banking details on an SRD application. Have your ID number, the cellphone number on the application, your bank name, account number, branch code and the account holder name as it appears on your ID."
+      },
+      {
+        "q": "Why does SASSA reject the bank account I entered?",
+        "a": "The usual reasons are that the account is not in your own name, the account is closed or dormant, the branch code or account number is wrong, or the account holder name does not match your ID. A joint account or someone else's account will not pass verification."
+      },
+      {
+        "q": "How long after fixing my bank details will I be paid?",
+        "a": "The new details still go through verification, so payment is not instant. Expect the next available payment batch after the details are accepted. That is why fixing this early in the month matters."
+      },
+      {
+        "q": "Does 'Bank Details Pending' mean I was declined?",
+        "a": "No. It usually means the opposite: SASSA has approved the application in principle but cannot pay it. Your eligibility is not the problem - the payment method is."
+      },
+      {
+        "q": "What if I do not have a bank account?",
+        "a": "An SRD grant can be paid through cash send at participating retailers instead of a bank deposit. Check the payment options listed on the SRD portal and choose the one you can actually access, then make sure the details you submit are complete."
+      },
+      {
+        "q": "Can I change the account to my spouse's or child's name?",
+        "a": "No. The account must belong to the beneficiary. If a caregiver manages money for a child grant, that is handled through the grant's payee rules, not by entering a different person's bank account on an SRD application."
+      }
+    ]
   },
   {
     "slug": "identity-verification",
@@ -237,8 +296,40 @@
       "/faq",
       "/guides/which-number-is-linked-sassa"
     ],
-    "last_updated": "2026-08-31",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not submit a new application to get around an identity check. The new application hits the same Home Affairs mismatch.",
+      "Do not use a nickname or shortened name on any SASSA form. It must match your ID document exactly.",
+      "Do not complete a biometric check through a link that did not come from SASSA.",
+      "Do not share your OTP with anyone, including someone who says they are helping with verification."
+    ],
+    "faqs": [
+      {
+        "q": "Does 'Identity Verification' mean my ID is fraudulent?",
+        "a": "No. It means the automatic match against Home Affairs did not succeed, or the application was selected for a biometric check. Spelling differences, a recently issued ID, or a name change are enough to trigger it."
+      },
+      {
+        "q": "What documents do I need to clear an identity check?",
+        "a": "Your original green ID book or smart ID card. If your name differs from the Home Affairs record because of marriage or a formal name change, bring the supporting certificate as well. A copy is usually not enough for an in-person verification."
+      },
+      {
+        "q": "I completed the biometric check but the status has not changed. Why?",
+        "a": "The result still has to be written back to your application record, which is not instant. Check again after 24 to 48 hours. If the status is unchanged after that, query it at a SASSA office rather than repeating the scan."
+      },
+      {
+        "q": "Can I do the identity verification at a SASSA office?",
+        "a": "Yes. If the online route will not work - a lost SIM, a camera that will not focus, or a name mismatch - go to the office with your original ID document. Identity verification is one of the things an office can complete in person."
+      },
+      {
+        "q": "How long does the verification link stay valid?",
+        "a": "An OTP or verification link is time-limited, so complete it as soon as it arrives rather than leaving it for the next day. If it has expired, request a new one from the SRD portal instead of reusing the old message."
+      },
+      {
+        "q": "Will I lose the month while verification is pending?",
+        "a": "The month is assessed once verification is complete. If the month closes with the check unresolved, that month can end up recorded as a decline. That is why an identity check is one of the few statuses worth acting on the same week."
+      }
+    ]
   },
   {
     "slug": "referred",
@@ -292,8 +383,39 @@
       "/status/declined",
       "/guides/appeal-guide"
     ],
-    "last_updated": "2026-08-31",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not reapply while the review is open. A second application creates a duplicate record and does not speed anything up.",
+      "Do not assume 'Referred' is a soft decline. It is genuinely undecided until an official records an outcome.",
+      "Do not send documents to unofficial WhatsApp numbers or email addresses that offer to 'escalate' a referral."
+    ],
+    "faqs": [
+      {
+        "q": "Is 'Referred' a decline?",
+        "a": "No. It means the automated checks could not decide your case and a SASSA official has to look at it. The outcome can be either approval or decline, which is why the status is worth rechecking rather than treating as a loss."
+      },
+      {
+        "q": "How long does a manual review take?",
+        "a": "Two to six weeks is the usual range, depending on the case and the workload at the office handling it. A borderline income figure or a data mismatch generally takes longer than a simple document check."
+      },
+      {
+        "q": "Can I speed up a referral?",
+        "a": "Not directly - there is no queue-jump. What does help is making sure the office has everything it needs: a correct ID number, an active cellphone number and banking details in your own name. Missing details are the most common reason a review stalls."
+      },
+      {
+        "q": "Should I reapply while my case is referred?",
+        "a": "No. The original application is still live and under review. Reapplying does not create a faster outcome and can trigger a duplicate-application flag."
+      },
+      {
+        "q": "Can I appeal while it says 'Referred'?",
+        "a": "Not yet. An appeal reviews a declined decision, and no decision has been recorded. If the review ends in a decline, that month carries a reason code and a 90-day appeal window from the decision date."
+      },
+      {
+        "q": "What if it stays 'Referred' for more than six weeks?",
+        "a": "Follow up rather than waiting. Call 0800 60 10 11 or visit the office handling your application with your ID, and ask for the date the referral was logged. Having that date makes the follow-up concrete."
+      }
+    ]
   },
   {
     "slug": "means-test-failed",
@@ -348,8 +470,35 @@
       "/tools/appeal-deadline",
       "/guides/sassa-srd-r624-income-threshold"
     ],
-    "last_updated": "2026-10-23",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not describe this as a ban. It is a decision about one month's income figure.",
+      "Do not submit a new application for the same declined month instead of appealing it.",
+      "Do not pay an agent to 'fix' your means test. The assessment is based on records SASSA already holds."
+    ],
+    "faqs": [
+      {
+        "q": "What is the means test for the SRD grant?",
+        "a": "For the SRD grant the test is essentially the income limit: R624 a month. The permanent grants are different - they apply their own income and asset thresholds, which is why a pension or disability application can fail on assets while an SRD application fails on monthly deposits."
+      },
+      {
+        "q": "Does my spouse's income count?",
+        "a": "The SRD grant is assessed on your own circumstances and records. Permanent grants use a household means test that can include a spouse's income. If you are looking at a permanent grant decision rather than an SRD month, the household figures are the ones that matter."
+      },
+      {
+        "q": "Will one clean month fix the status?",
+        "a": "Each month is assessed separately, so a clean month can produce a different result. That is also why a declined month is not automatically repeated in the next one."
+      },
+      {
+        "q": "Can I appeal after the 90 days have passed?",
+        "a": "No. The window runs from the decision date for that month. Once it closes, the route forward is a new application for a later month, not an appeal of the old one."
+      },
+      {
+        "q": "Does an approved appeal mean I am paid immediately?",
+        "a": "No. An approved appeal sets aside the declined decision for that month. Payment then has to be implemented and falls into a payment batch, so the money does not arrive on the day the appeal is decided."
+      }
+    ]
   },
   {
     "slug": "approved",
@@ -601,8 +750,26 @@
       "/status/declined",
       "/guides/appeal-guide"
     ],
-    "last_updated": "2026-10-23",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "faqs": [
+      {
+        "q": "Does 'Appeal Pending' mean my appeal was successful?",
+        "a": "No. It means the appeal has been lodged and no decision has been recorded yet. Approval and decline are both still possible until the tribunal records an outcome for that month."
+      },
+      {
+        "q": "How do I check my appeal status?",
+        "a": "Open the appeals portal at srd.sassa.gov.za/appeals/appeal, enter your 13-digit ID number and the 10-digit phone number on your SRD application, then the 6-digit PIN sent to that phone. The portal records outcomes month by month, so open the specific month you appealed."
+      },
+      {
+        "q": "Can I lodge a second appeal for the same month?",
+        "a": "No. The portal rejects a duplicate appeal for the same period. If your circumstances change, the route forward is a new SRD application for a later month."
+      },
+      {
+        "q": "What if the 90 days pass with no decision?",
+        "a": "The tribunal is required to finalise the appeal within 90 days of receiving it. If that period passes with no outcome, follow up through official SASSA channels rather than lodging another appeal."
+      }
+    ]
   },
   {
     "slug": "paid",
@@ -758,8 +925,8 @@
         "content": "Go to srd.sassa.gov.za and submit a new application with your 13-digit ID number. It is free and takes a few minutes."
       },
       {
-        "title": "Reapply via WhatsApp or Moya",
-        "content": "You can also reapply through the SASSA WhatsApp line (082 601 0111) or the Moya app (zero data)."
+        "title": "Use the same ID and phone number",
+        "content": "Reapply with the same 13-digit ID number and the same cellphone number you used before, so the new application links to your existing record. If you have lost that number, update it with SASSA first - the record follows the number you applied with."
       },
       {
         "title": "Check Whether a Month Was Declined",
@@ -786,8 +953,35 @@
       "/guides/sassa-grant-renewal",
       "/status/declined"
     ],
-    "last_updated": "2026-10-23",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not appeal without checking for a declined month first. A cancellation with no declined month has nothing for the tribunal to review.",
+      "Do not use a different ID number or borrowed phone number to reapply.",
+      "Do not assume a cancellation is a lifetime ban - it is not."
+    ],
+    "faqs": [
+      {
+        "q": "Can I get my grant back after it was cancelled?",
+        "a": "Yes. A cancellation closes the application, not your eligibility. You can submit a new application at srd.sassa.gov.za with your 13-digit ID number, and it is assessed on the same monthly cycle as any new application."
+      },
+      {
+        "q": "Is a cancellation permanent?",
+        "a": "No. It stays in place until you apply again. There is no cooling-off period that blocks a new application."
+      },
+      {
+        "q": "Does a cancellation mean I was accused of fraud?",
+        "a": "Not by itself. The most common cause is simply not collecting the grant for three consecutive months. Fraud findings are a separate process and would be communicated to you directly."
+      },
+      {
+        "q": "Should I appeal or reapply after a cancellation?",
+        "a": "Check the portal for a specific declined month first. If a month was declined, appeal it within 90 days. If there is no declined month, there is nothing to appeal and reapplying is the correct route."
+      },
+      {
+        "q": "How long does it take to get paid after reapplying?",
+        "a": "A reapplication is assessed on the monthly cycle. Expect the result after the 15th of the month, and payment only once the status shows Approved with a Pay Day."
+      }
+    ]
   },
   {
     "slug": "suspended",
@@ -842,8 +1036,26 @@
       "/guides/grant-verification-process",
       "/status/under-review"
     ],
-    "last_updated": "2026-10-16",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "faqs": [
+      {
+        "q": "Is 'Suspended' the same as 'Cancelled'?",
+        "a": "No. A suspension pauses the grant and can usually be reversed; a cancellation closes the application. That difference is why acting on a suspension quickly is worth it."
+      },
+      {
+        "q": "Do I get back pay after my grant is reinstated?",
+        "a": "If a grant review confirms that you still qualify, the suspension is lifted and the suspended period is back-paid. That is the reason to attend the review rather than waiting for the grant to restart on its own."
+      },
+      {
+        "q": "How long do I have to apply for restoration?",
+        "a": "Apply for restoration within 30 days of the suspension. After that the grant can be lapsed, which moves it closer to a cancellation and means a new application."
+      },
+      {
+        "q": "Do I always have to reapply after a suspension?",
+        "a": "No. If the suspension follows a missed grant review, the fix is to complete the review, not to submit a new application. Reapplying leaves the original record unresolved."
+      }
+    ]
   },
   {
     "slug": "reapplication-required",
@@ -863,8 +1075,8 @@
         "content": "Visit srd.sassa.gov.za and submit a new application with your 13-digit ID number."
       },
       {
-        "title": "Reapply via WhatsApp or Moya",
-        "content": "You can reapply through the SASSA WhatsApp line (082 601 0111) or the Moya app (zero data)."
+        "title": "Use the same ID and phone number",
+        "content": "Reapply with the same 13-digit ID number and the same cellphone number you used before, so the new application links to your existing record. If you have lost that number, update it with SASSA first - the record follows the number you applied with."
       },
       {
         "title": "Check Your Status After the 15th",
@@ -892,8 +1104,39 @@
       "/grants/srd-r370-grant",
       "/guides/sassa-grant-renewal"
     ],
-    "last_updated": "2026-08-31",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not lodge an appeal for this status. 'Reapplication Required' is not an eligibility decision, so there is no declined month for the tribunal to review.",
+      "Do not reapply with a different ID number or a borrowed phone number. The record has to match you.",
+      "Do not pay an agent to reapply for you. The official portal is free."
+    ],
+    "faqs": [
+      {
+        "q": "Is 'Reapplication Required' the same as 'Declined'?",
+        "a": "No. A decline means SASSA assessed the month and said no, and it carries a reason code you can appeal. 'Reapplication Required' means SASSA no longer holds an active application for you, so there is nothing to assess until you submit a new one."
+      },
+      {
+        "q": "Can I appeal 'Reapplication Required'?",
+        "a": "No. There is no declined decision to set aside, so the appeal route does not apply. The only fix is a fresh application at srd.sassa.gov.za."
+      },
+      {
+        "q": "Do I have to reapply every month?",
+        "a": "No. You apply once and SASSA rechecks your circumstances automatically each month. Reapply only when the status tells you to, which is what this status means."
+      },
+      {
+        "q": "Will reapplying pay me the months my grant lapsed?",
+        "a": "Not automatically. A successful reapplication restores the grant from the assessment of the new application. Any declined month still inside its 90-day appeal window has to be appealed separately."
+      },
+      {
+        "q": "Can I reapply on the same phone number I used before?",
+        "a": "Yes, and you should. Reapply with the same 13-digit ID number and the same cellphone number so the new application links to your existing record. If you have lost that number, update it with SASSA before you reapply."
+      },
+      {
+        "q": "How long does a reapplication take to show a result?",
+        "a": "A few weeks in most cases. You will usually see Pending first, then Approved with a Pay Day or Declined with a reason. Read the result after the 15th of the month."
+      }
+    ]
   },
   {
     "slug": "alternative-income-detected",
@@ -946,12 +1189,29 @@
       "/guides/income-source-detected-appeal",
       "/status/means-test-failed",
       "/status/declined",
-      "/guides/income-source-detected-appeal",
       "/guides/sassa-srd-r624-income-threshold"
     ],
-    "last_updated": "2026-10-23",
+    "last_updated": "2026-12-11",
     "author": "Lucky Cungwa",
-    "seo_title": "SASSA Status: 'Alternative Income Detected'"
+    "seo_title": "SASSA Status: 'Alternative Income Detected'",
+    "faqs": [
+      {
+        "q": "Does 'Alternative Income Detected' mean SASSA thinks I have a job?",
+        "a": "Not necessarily. The check reacts to income signals, and a family transfer, a stokvel payout or an old record can produce the same result as a salary. What SASSA decided is that it did not accept the income test for that month, not that you are employed."
+      },
+      {
+        "q": "Can I appeal if the deposit was really a gift?",
+        "a": "Yes. Lodge the appeal for the specific month within 90 days and choose the reason that fits. The tribunal reassesses the record SASSA had; it does not accept new evidence such as a statement from the person who sent the money."
+      },
+      {
+        "q": "Can I appeal through the Moya app or WhatsApp?",
+        "a": "No. Status checks and some detail updates are available in the app and on WhatsApp, but appeals go through the official SRD appeals portal at srd.sassa.gov.za/appeals/appeal."
+      },
+      {
+        "q": "What happens if my appeal is declined?",
+        "a": "The decision for that month stands. That does not end the application - later months are assessed again, and you can apply again for a future month if your circumstances qualify."
+      }
+    ]
   },
   {
     "slug": "uif-registered",
@@ -1000,12 +1260,39 @@
       "https://www.sassa.gov.za"
     ],
     "related": [
-      "/status/uif-registered",
+      "/status/nsfas-registered",
       "/status/declined",
       "/status/means-test-failed"
     ],
-    "last_updated": "2026-10-23",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not assume you must have claimed UIF to be flagged. Employer contributions alone can create the record.",
+      "Do not wait for the UIF record to clear before dealing with the declined month - the 90-day appeal clock runs separately.",
+      "Do not pay a 'consultant' to clear a UIF record. Deregistration is done through the employer or a Labour Centre."
+    ],
+    "faqs": [
+      {
+        "q": "I never claimed UIF - why am I flagged as 'UIF Registered'?",
+        "a": "Because registration is not the same as claiming. If an employer declared you and contributed to the fund, or an old claim sits on your ID, the database can still return you as registered even though you have received nothing."
+      },
+      {
+        "q": "Does a UIF record block the SRD grant even when I am not being paid?",
+        "a": "SASSA treats an active UIF record as an alternative income source for the month it appears, which is enough to decline that month. Whether the record is accurate is exactly what the appeal is for."
+      },
+      {
+        "q": "How do I check my UIF record?",
+        "a": "Contact the Department of Employment and Labour, or visit your nearest Labour Centre, and ask whether a record is active against your ID number and which employer declared it. The employer name is the detail that makes a correction possible."
+      },
+      {
+        "q": "Will an appeal fix a wrong UIF record?",
+        "a": "An appeal can set aside the declined month if the tribunal accepts that the record does not reflect your position. It does not change the database. Correcting the record and appealing the month are two separate jobs, and both are worth doing."
+      },
+      {
+        "q": "Can I receive SRD while I am receiving UIF?",
+        "a": "No. UIF payments are income, and the SRD income limit is R624 a month. While UIF is being paid, the SRD month will be declined on income grounds rather than on a data error."
+      }
+    ]
   },
   {
     "slug": "nsfas-registered",
@@ -1054,12 +1341,39 @@
       "https://www.sassa.gov.za"
     ],
     "related": [
-      "/status/nsfas-registered",
+      "/status/uif-registered",
       "/status/declined",
       "/status/means-test-failed"
     ],
-    "last_updated": "2026-10-23",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not submit a new application hoping to bypass the NSFAS match. It cross-checks the same database.",
+      "Do not pay anyone who claims they can 'remove' a NSFAS record for a fee. Only NSFAS or the institution can correct it.",
+      "Do not send bank statements or an affidavit with an SRD appeal. The SRD appeal form has no document upload."
+    ],
+    "faqs": [
+      {
+        "q": "Does being NSFAS-registered mean I can never get the SRD grant?",
+        "a": "No. It blocks the months in which SASSA's check finds you as an active NSFAS beneficiary, because student funding is treated as alternative income. Once the record reflects that you are no longer funded, later monthly assessments are not blocked by it."
+      },
+      {
+        "q": "I graduated years ago - why does it still show?",
+        "a": "Because the institution did not update the record. NSFAS and universities do not always close a beneficiary record when a student graduates or drops out, so the database keeps returning 'active'. The record has to be corrected at the source."
+      },
+      {
+        "q": "Will correcting my NSFAS record get my declined month paid?",
+        "a": "Not automatically. A correction changes future assessments. The declined month is a separate decision and has to be appealed inside its own 90-day window."
+      },
+      {
+        "q": "Can I appeal without a NSFAS letter as proof?",
+        "a": "You can lodge the appeal, because the SRD appeal is a reason selection and not a document upload. The tribunal reassesses the information SASSA had for that month. What the appeal cannot do is introduce a new document that did not exist in the record."
+      },
+      {
+        "q": "How do I check what NSFAS actually holds on me?",
+        "a": "Ask your institution's financial aid office, or NSFAS directly, to confirm whether your record is still active. Ask for the status in writing so you know which months it covers before you rely on it."
+      }
+    ]
   },
   {
     "slug": "source-limit-exceeded",
@@ -1113,8 +1427,35 @@
       "/guides/income-source-detected-appeal",
       "/guides/sassa-srd-r624-income-threshold"
     ],
-    "last_updated": "2026-10-23",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not gather bank statements expecting to upload them - the SRD appeal is a reason selection, not a document upload.",
+      "Do not move money between your own accounts to 'hide' it. Transfers into the account SASSA checks can still be counted.",
+      "Do not treat one declined month as a cancellation of the application."
+    ],
+    "faqs": [
+      {
+        "q": "What limit was exceeded?",
+        "a": "The SRD income limit of R624 a month, counted across the sources SASSA checks. It is the combined figure that matters, not one deposit on its own."
+      },
+      {
+        "q": "Is 'Source Limit Exceeded' different from 'Means Test Failed'?",
+        "a": "They come from the same income check and are effectively two labels for the same outcome. Both are month-specific, and both can be appealed inside 90 days of the decision date."
+      },
+      {
+        "q": "Do gifts, loans or stokvel payouts count?",
+        "a": "SASSA's check reads deposits into your bank account, so a once-off transfer from a family member or a stokvel payout can push the month over the line even though it is not a salary. That is the most common reason people are surprised by this status."
+      },
+      {
+        "q": "Can I explain in the appeal that the deposit was not income?",
+        "a": "You can select the reason that fits your case, and the tribunal reassesses the information SASSA already held. The SRD appeal form does not let you attach an explanation document or new bank statements."
+      },
+      {
+        "q": "Does one bad month cancel my grant?",
+        "a": "No. The decline applies to that month. The application stays on file and later months are assessed again, which is why people see the status move between Approved and Declined across months."
+      }
+    ]
   },
   {
     "slug": "application-invalid",
@@ -1124,7 +1465,7 @@
     "what_it_means": "'Application Invalid' means your SASSA application could not be processed because the information you provided was missing, incorrect, or did not match the required format. This is different from a decline based on eligibility — it means the application itself failed validation. The most common causes are an incorrect ID number, a wrong or inactive phone number, or missing banking details.",
     "why_it_happens": [
       "Your 13-digit ID number was entered with a typo",
-      "The phone number you provided is not registered in your name (not RICA'd)",
+      "The phone number you supplied cannot receive the OTP, or is not registered in your name",
       "Your banking details are missing or incorrect",
       "Required fields were left blank during application"
     ],
@@ -1138,8 +1479,8 @@
         "content": "If the application cannot be corrected, submit a fresh application with the correct details on srd.sassa.gov.za."
       },
       {
-        "title": "Use a RICA'd Number",
-        "content": "Make sure your phone number is registered in your name so SASSA can send OTPs and updates."
+        "title": "Use a Number You Can Access",
+        "content": "Use a cellphone number you can receive SMS and one-time PINs on, and keep it active. If the SIM was replaced, or the number is registered in someone else's name, update it with SASSA before you resubmit so the PIN reaches you."
       }
     ],
     "how_long": "A corrected or new application is processed on the same monthly cycle. Check your status after the 15th.",
@@ -1162,8 +1503,35 @@
       "/status/pending",
       "/status/declined"
     ],
-    "last_updated": "2026-08-31",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not appeal an invalid application. An appeal reviews a decision, and an invalid application was never assessed on eligibility.",
+      "Do not resubmit the same details - the same mismatch will fail validation again.",
+      "Do not use a phone number you cannot receive SMS on. The OTP and updates go to that number."
+    ],
+    "faqs": [
+      {
+        "q": "Is 'Application Invalid' the same as being declined?",
+        "a": "No. A decline is an eligibility decision after assessment. 'Application Invalid' means the application failed validation before it could be assessed - typically an ID, phone or banking detail that did not match. Nothing about your eligibility has been decided."
+      },
+      {
+        "q": "What is the most common cause of 'Application Invalid'?",
+        "a": "A mismatch between what you entered and what SASSA can verify: a mistyped 13-digit ID number, a cellphone number that cannot receive the OTP or is not registered in your name, or missing bank details. Correct the detail first, then resubmit."
+      },
+      {
+        "q": "Do I have to wait for next month to reapply?",
+        "a": "No. Once the incorrect detail is fixed you can submit a fresh application straight away. It is then assessed on the normal monthly cycle, which is why the result is most reliably read after the 15th."
+      },
+      {
+        "q": "Can I appeal an 'Application Invalid' status?",
+        "a": "There is nothing to appeal, because no eligibility decision was made. The fix is a corrected application. If you believe a decline was recorded for a specific month, check that month on the SRD portal - a real decline carries a reason code you can appeal within 90 days."
+      },
+      {
+        "q": "Will I be paid for the months the invalid application covered?",
+        "a": "No. An invalid application was never assessed, so no payment attaches to those months. Your grant runs from the assessment of the corrected application onward."
+      }
+    ]
   },
   {
     "slug": "no-status",
@@ -1215,8 +1583,35 @@
       "/status/application-complete",
       "/status-check"
     ],
-    "last_updated": "2026-08-31",
-    "author": "Lucky Cungwa"
+    "last_updated": "2026-12-11",
+    "author": "Lucky Cungwa",
+    "what_not_to_do": [
+      "Do not assume a blank status is a decline. Nothing has been decided yet.",
+      "Do not submit a duplicate application to 'fix' a blank screen - that can create a duplicate-application flag.",
+      "Do not pay anyone who claims they can 'load' your status. There is nothing to load."
+    ],
+    "faqs": [
+      {
+        "q": "Does a blank or 'Null' status mean I was declined?",
+        "a": "No. A decline is recorded with a reason code. A blank status means the system is not returning a status for the details you entered, usually because the record has not finished loading or the details do not match."
+      },
+      {
+        "q": "How long should I wait before worrying?",
+        "a": "24 to 48 hours is normal if you have just applied. If the screen is still blank after a week, or after the 15th of the month, contact SASSA rather than waiting longer."
+      },
+      {
+        "q": "Why does USSD show something different from the portal?",
+        "a": "Both read the same application data, but they refresh at different times. The portal at srd.sassa.gov.za is the fuller record, so when the two disagree, check the portal before you act on either."
+      },
+      {
+        "q": "I just applied - is a blank status normal?",
+        "a": "Yes. A brand-new application can briefly show nothing while the system processes the submission. Give it a day or two, then check with the same ID number and the same cellphone number you applied with."
+      },
+      {
+        "q": "What if my status is still blank after the 15th?",
+        "a": "Call the SASSA helpline on 0800 60 10 11 or visit your nearest office with your ID. Ask them to confirm whether an application exists on your ID number and which cellphone number it is linked to."
+      }
+    ]
   },
   {
     "slug": "self-exclusion",
