@@ -27,12 +27,12 @@ export function generateMetadata(): Metadata {
   const currentMonthYear = getCurrentMonthYearKey();
   return {
     ...buildMetadata({
-      title: `SASSA SRD Status Check ${currentMonthYear} — See Your Pay Day`,
-      description: `Check your SASSA SRD R370 status for ${currentMonthYear}. Use the official portal, Moya App or USSD, and understand Approved, Pending, Declined and your Pay Day.`,
+      title: "SASSA SRD Status Check R370/R350 | ID Number",
+      description: `Check your SASSA SRD R370 (formerly R350) status for ${currentMonthYear} using your ID number and registered phone number. Understand Approved, Pending, Declined and Pay Day.`,
       path: "/status-check",
       noTemplate: true,
     }),
-    keywords: [`SASSA status check ${currentMonthYear}`, `SRD status check ${currentMonthYear.split(" ")[0]}`, "R370 grant status", "SASSA status check online", "SASSA payment dates"],
+    keywords: [`SASSA status check ${currentMonthYear}`, `SRD status check ${currentMonthYear.split(" ")[0]}`, "R370 grant status", "R350 status check", "SRD R350 status check", "SASSA status check using ID number", "SASSA status check online", "SASSA payment dates"],
   };
 }
 
