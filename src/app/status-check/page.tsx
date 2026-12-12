@@ -28,7 +28,7 @@ export function generateMetadata(): Metadata {
   return {
     ...buildMetadata({
       title: `SASSA SRD Status Check ${currentMonthYear} — See Your Pay Day`,
-      description: `Enter your ID number and phone number to check your SASSA SRD R370 status for ${currentMonthYear}. See what Approved, Pending or Declined means and your pay date.`,
+      description: `Check your SASSA SRD R370 status for ${currentMonthYear}. Use the official portal, Moya App or USSD, and understand Approved, Pending, Declined and your Pay Day.`,
       path: "/status-check",
       noTemplate: true,
     }),
@@ -352,7 +352,7 @@ export default function StatusCheckPage() {
           <div className="p-8 bg-blue-50 dark:bg-blue-900/10 rounded-3xl border-l-8 border-blue-500 mb-12">
             <h3 className="text-2xl font-black text-blue-900 dark:text-blue-400 mb-4">{currentMonthYear} Notice</h3>
             <p className="text-blue-800 dark:text-blue-300 leading-relaxed font-medium">
-              Based on recent payment cycles, SRD R370 applications can undergo automated bank verification around the middle of each month. Ensure your mobile number is active to receive any biometric verification links if your profile is flagged for additional security checks.
+              For December 2026, SASSA's SRD R370 processing window is 21–23 December. These are batch-processing dates, not a promise that every beneficiary will be paid on all three days. Check your own December Pay Day on the official SRD portal, and make sure your registered cellphone number is still accessible.
             </p>
           </div>
 
