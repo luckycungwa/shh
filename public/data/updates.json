@@ -57,6 +57,35 @@
     ]
   },
   {
+    "id": "sassa-scam-warning-fake-srd-pages-pin-december-2026",
+    "title": "SASSA Scam Warning: Fake SRD Pages, Calls and PIN Requests",
+    "seoTitle": "SASSA Scam Warning: Fake SRD Pages and PIN Requests",
+    "metaDescription": "SASSA says scammers use fake SRD Facebook pages, WhatsApp, SMS and calls to steal PINs. How to spot them and what to do before the December 2026 payments.",
+    "summary": "SASSA spokesperson Paseka Letsatsi has warned about fake SRD pages, WhatsApp and SMS messages and calls that imitate SASSA to steal personal details and PINs. A SASSA official will never ask for your PIN.",
+    "date": "2026-12-18",
+    "type": "alert",
+    "urgent": true,
+    "content": "# SASSA Scam Warning: Fake SRD Pages, Calls and PIN Requests\n\nWith December SRD payments about to be processed and offices closing on 28 December, scammers are active. SASSA spokesperson Paseka Letsatsi warned in late November 2026, as reported by IOL and EWN, about scams aimed at grant beneficiaries on Facebook, WhatsApp, SMS and by phone.\n\n## What the scams look like\n\n- **Fake SRD pages and ads** on Facebook and Instagram with names such as \"SASSA SRD 370\", offering to help you with the R370 grant.\n- **WhatsApp and SMS messages** that ask for your ID number, banking details or PIN.\n- **Phone calls** from numbers that appear to belong to SASSA. The callers may already know your ID number, which makes them sound genuine.\n- **Copycat websites and phone numbers** that imitate SASSA's own.\n- **Deduction forms.** Some beneficiaries are persuaded to sign forms that take money out of their grant, for example for funeral policies.\n\nSASSA says all grant types are targeted, and older persons grant recipients are hit hardest.\n\n## The one rule that protects you\n\nA SASSA official will never call you and ask for your PIN. Never give your PIN to anyone, even if the caller ID shows SASSA, and do not write it down where others can find it.\n\n## What to do\n\n1. **Delete** any message that asks for personal details unless you can confirm SASSA sent it.\n2. **Verify** a suspicious call or message by phoning SASSA's toll-free line on **0800 60 10 11** yourself.\n3. **Check your status only on the official portal**, srd.sassa.gov.za. Type the address yourself and avoid links sent to you.\n4. **Ignore anyone who charges a fee** to approve, unlock or speed up a grant. SASSA does not charge for SRD.\n5. **Sort admin before 28 December.** Offices close that day and reopen on Monday 4 January 2027.\n\n## If you have already shared your PIN or details\n\nContact your bank immediately and ask them to block the card or account, then tell your nearest SASSA office as soon as it is open. You can also open a case at a police station.\n\n## Related\n\nSee the [scam alerts page](/scam-alert), use the [scam message checker](/tools/scam-message-checker), and read how to [check your SRD status safely](/status-check). The December dates are in our [SRD payment dates update](/updates/srd-r370-december-2026-payment-dates).\n\n## Sources\n\nBased on SASSA spokesperson statements reported by IOL and EWN on 25 November 2026. Confirm anything suspicious with SASSA directly.",
+    "faqs": [
+      {
+        "q": "Will a SASSA official ever ask for my PIN?",
+        "a": "No. SASSA says an official will never call you and ask for your PIN. Never share it, even if the caller ID shows SASSA."
+      },
+      {
+        "q": "How can I check that a message or call really came from SASSA?",
+        "a": "Contact SASSA yourself on the toll-free line 0800 60 10 11, and check your status only at srd.sassa.gov.za."
+      },
+      {
+        "q": "I gave a scammer my PIN. What now?",
+        "a": "Contact your bank immediately to block the card or account, tell your nearest SASSA office, and consider opening a police case."
+      }
+    ],
+    "sources": [
+      "https://iol.co.za/news/south-africa/2026-11-25-sassa-warns-of-grant-scams-targeting-beneficiaries-on-facebook-whatsapp/",
+      "https://www.ewn.co.za/sassa-warns-grant-recipients-about-facebookwhatsapp-scam"
+    ]
+  },
+  {
     "id": "sassa-festive-office-closures-2026",
     "title": "SASSA Offices Close 28 December, Reopen 4 January 2027",
     "summary": "SASSA offices close for the festive break on Monday 28 December 2026 and reopen on Monday 4 January 2027. December grants were paid from 2 December and January grants start on 5 January, so payments are not interrupted.",
