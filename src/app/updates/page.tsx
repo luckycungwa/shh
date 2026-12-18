@@ -22,8 +22,8 @@ interface Update {
 }
 
 export const metadata: Metadata = buildMetadata({
-  title: `SASSA Grant Updates & Information ${curYear}`,
-  description: `Stay informed with the latest SASSA announcements, grant increases, and system updates for ${curYear}. Independent guide.`,
+  title: `SASSA News December 2026: SRD & January Grant Dates`,
+  description: `Latest SASSA news for December 2026: SRD R370 payment dates 21–23 December, January 2027 grant dates, office closures, reviews and DSD announcements.`,
   path: "/updates",
 });
 
@@ -51,6 +51,34 @@ export default function UpdatesListPage() {
           Stay informed with the latest SASSA announcements, grant increases, payment schedule changes, and system updates. We track and explain every important development so you never miss what matters.
         </p>
       </header>
+
+      <section className="mb-12 rounded-3xl border border-primary-gold/25 bg-primary-gold/5 p-6 md:p-8" aria-labelledby="december-key-updates">
+        <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary-gold mb-2">December 2026 • Updated 18 December</p>
+        <h2 id="december-key-updates" className="text-2xl md:text-3xl font-black mb-3">Important SASSA updates this month</h2>
+        <p className="text-sm text-gray-600 dark:text-gray-400 mb-5 max-w-3xl">The latest payment information, festive office arrangements and Department of Social Development announcements in one place. Your personal SRD Pay Day must still be checked on the official portal.</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <NextLink href="/updates/srd-r370-december-2026-payment-dates" className="rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 p-4 hover:border-primary-gold transition-colors">
+            <span className="block text-xs font-bold uppercase text-primary-gold mb-1">SRD R370 • 21–23 December</span>
+            <span className="font-bold">December SRD payment dates and individual Pay Days</span>
+          </NextLink>
+          <NextLink href="/updates/sassa-january-2027-payment-dates" className="rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 p-4 hover:border-primary-gold transition-colors">
+            <span className="block text-xs font-bold uppercase text-primary-gold mb-1">Permanent grants • 5–8 January</span>
+            <span className="font-bold">January 2027 grant payment dates</span>
+          </NextLink>
+          <NextLink href="/updates/sassa-festive-office-closures-2026" className="rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 p-4 hover:border-primary-gold transition-colors">
+            <span className="block text-xs font-bold uppercase text-primary-gold mb-1">Festive arrangements</span>
+            <span className="font-bold">Office closure: 28 December to 3 January</span>
+          </NextLink>
+          <NextLink href="/updates/sassa-grant-review-suspension-warning-december-2026" className="rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 p-4 hover:border-primary-gold transition-colors">
+            <span className="block text-xs font-bold uppercase text-primary-gold mb-1">Beneficiary action</span>
+            <span className="font-bold">What to do if SASSA sends you a grant review notice</span>
+          </NextLink>
+          <NextLink href="/updates/dsd-december-2026-latest-news-community-support" className="rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 p-4 hover:border-primary-gold transition-colors sm:col-span-2">
+            <span className="block text-xs font-bold uppercase text-primary-gold mb-1">Department of Social Development</span>
+            <span className="font-bold">Latest DSD news: QwaQwa outreach, disability support and festive campaigns</span>
+          </NextLink>
+        </div>
+      </section>
 
       <div className="bg-primary-gold/5 p-8 rounded-3xl border border-primary-gold/20 mb-16 max-w-4xl mx-auto">
         <h2 className="text-2xl font-bold mb-4 flex items-center gap-2"><FaRss className="text-primary-gold" /> Why Follow SASSA Updates?</h2>
