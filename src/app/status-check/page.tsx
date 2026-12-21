@@ -230,8 +230,8 @@ export default function StatusCheckPage() {
                        <div className="flex items-center gap-3 p-4 bg-green-50 dark:bg-green-900/10 rounded-2xl border border-green-100 dark:border-green-800">
                           <FaMobileAlt className="text-green-500 text-lg flex-shrink-0" />
                           <div>
-                             <p className="font-bold text-xs">USSD Code</p>
-                             <p className="text-sm font-bold">*120*69277#</p>
+                             <p className="font-bold text-xs">Official SRD Portal</p>
+                             <a href="https://srd.sassa.gov.za" className="text-sm font-bold underline">srd.sassa.gov.za</a>
                           </div>
                        </div>
                         <div className="flex items-center gap-3 p-4 bg-purple-50 dark:bg-purple-900/10 rounded-2xl border border-purple-100 dark:border-purple-800">
@@ -248,7 +248,7 @@ export default function StatusCheckPage() {
                         {" · "}
                         <NextLink href="/guides/sassa-whatsapp" className="underline hover:text-primary-gold">WhatsApp guide</NextLink>
                         {" · "}
-                        <NextLink href="/guides/moya-app-sassa" className="underline hover:text-primary-gold">Moya App (free data)</NextLink>
+                        <NextLink href="/guides/moya-app-sassa" className="underline hover:text-primary-gold">Moya app guide (third-party app)</NextLink>
                      </p>
                   </div>
               </CardBody>
@@ -483,25 +483,25 @@ export default function StatusCheckPage() {
                 <div className="space-y-2">
                    <p className="font-black text-primary-gold">1. Alternative Income Source Identified</p>
                    <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                      This remains the #1 reason for declines. SASSA's algorithm monitors all bank accounts linked to your 13-digit ID. If more than <strong>R624</strong> flows into these accounts (from any source including family gifts or informal trade), the system assumes you have sufficient means for social support.
+                      Do not assume that a specific deposit or transfer automatically explains a decline. Read the exact reason shown on the official SRD portal and check the current eligibility rules published by SASSA.
                    </p>
                 </div>
                 <div className="space-y-2">
                    <p className="font-black text-primary-gold">2. UIF Registered</p>
                    <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                      If you have ever been formally employed, your details are likely in the Unemployment Insurance Fund database. Even if you are no longer receiving UIF payments, an active "registered" status can trigger a decline. You must provide a clearance letter during your appeal.
+                      If the portal shows a UIF-related reason, check your UIF record and the explanation provided by SASSA. Do not assume that past employment alone explains the result. Follow the appeal instructions for the affected month if you believe the record is incorrect.
                    </p>
                 </div>
                 <div className="space-y-2">
                    <p className="font-black text-primary-gold">3. NSFAS Registered</p>
                    <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                      Current students receiving National Student Financial Aid Scheme (NSFAS) support are ineligible for the SRD R370 grant. If you have finished your studies but are still being declined, you need to contact NSFAS to update your status to "Completed" or "Inactive."
+                      If the portal shows an NSFAS-related reason, check your current NSFAS record and follow the instructions for correcting inaccurate information. Read the decline reason carefully before deciding what action to take.
                    </p>
                 </div>
                 <div className="space-y-2">
                    <p className="font-black text-primary-gold">4. Identity Verification Failed</p>
                    <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                      Usually caused by a mismatch between the name on your SASSA application and the record at Home Affairs. Common issues include using a nickname, omitting a middle name, or a typo in the ID number. This can often be fixed via the 'Request Names and Surname Update' tool on the SRD website.
+                      If the portal shows an identity-verification reason, compare your application details with your official identity record and follow the correction or verification steps shown on the official SRD portal. Do not send identity documents to unofficial helpers.
                    </p>
                 </div>
              </div>
@@ -520,7 +520,7 @@ export default function StatusCheckPage() {
                     <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary-gold text-primary-black flex items-center justify-center font-black shadow-md">1</div>
                     <div>
                         <p className="font-bold text-xl mb-1">Receive Your Verification Link</p>
-                       <p className="text-sm text-gray-500 leading-relaxed">SASSA will send a unique, secure URL via SMS to the mobile number used during registration. This link is encrypted and typically expires within a few days of being generated.</p>
+                       <p className="text-sm text-gray-500 leading-relaxed">If SASSA asks you to complete verification, follow the deadline and instructions stated in the official message or portal. Do not assume every verification link has the same expiry period.</p>
                     </div>
                  </div>
                  <div className="flex gap-6">
@@ -616,7 +616,7 @@ export default function StatusCheckPage() {
                       <p>Remember these three critical factors regarding your payment:</p>
                       <ul>
                          <li><strong>Batching:</strong> Not everyone is paid on the same day. If your application is approved late, you might only see funds later in the window.</li>
-                         <li><strong>Bank Reflection:</strong> Once your status shows a "Pay Day" date, it usually takes 1 to 3 business days for the South African banking system to reflect the balance in your account.</li>
+                         <li><strong>Bank Reflection:</strong> The time for funds to become available can vary by payment method and provider. Check your bank or payment provider if the money has not arrived, and contact SASSA if the payment remains unresolved.</li>
                          <li><strong>SMS Confirmation:</strong> If you collect your grant at retail points (Pick n Pay, Boxer, Shoprite, Checkers), <strong>do not go to the store</strong> until you have received the payment SMS containing your collection code.</li>
                       </ul>
                    </div>
@@ -657,50 +657,28 @@ export default function StatusCheckPage() {
           </div>
         </section>
 
-        <section className="space-y-12">
-<h2 className="text-4xl font-black">The "Means Test" Deep Dive: How SASSA Audits Your Finances</h2>
-           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              If you've ever seen your status suddenly flip from "Approved" to "Declined" without warning, the means test is probably why. Let's break down how it actually works.
-           </p>
+        <section className="space-y-8">
+  <h2 className="text-4xl font-black">Understanding an SRD Decline</h2>
+  <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+    A declined result should be read together with the reason shown for that specific month. Do not rely on social-media claims about a single deposit, bank balance or database entry as the explanation for your result.
+  </p>
+  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">Read the exact reason</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Open the official SRD portal and check the decline reason displayed for the affected month. Different reasons require different next steps.</p>
+    </Card>
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">Check the current rule</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Use SASSA's current published eligibility rules. Thresholds and requirements can change, so avoid relying on old amounts or unsupported online explanations.</p>
+    </Card>
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">Act for that month</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">If you believe the decision is wrong, check the appeal option and deadline for that month. Our <NextLink href="/guides/appeal-guide" className="text-primary-gold underline font-bold">appeal guide</NextLink> explains the process.</p>
+    </Card>
+  </div>
+</section>
 
-           <div className="prose prose-lg dark:prose-invert max-w-none">
-              <p>
-                SASSA follows the Social Assistance Act — the SRD R370 grant is meant for people with <strong>very little to no income</strong>. The current cutoff is <strong>R624 per month</strong>. Go over that, and the system flags you.
-              </p>
-              <h3>What the Automated Check Actually Looks At</h3>
-              <p>
-                Through SASSA's data-sharing agreements with major South African banks, their systems perform automated lookups against your 13-digit ID number. Based on publicly available information and beneficiary reports, this audit looks at:
-              </p>
-              <ul>
-                <li><strong>Total Monthly Credits:</strong> Every single cent that enters your account is counted. This includes salary, gifts, airtime transfers, and even interest earned.</li>
-                <li><strong>Cross-Department Sync:</strong> The system checks your ID against the SARS payroll database. If you have an active IRP5 or are registered for PAYE, your application will be flagged.</li>
-                <li><strong>Property Ownership:</strong> While rare for SRD applicants, ownership of high-value assets can also trigger a means test failure.</li>
-              </ul>
-           </div>
-
-           <div className="p-10 border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-[2rem] bg-gray-50/50 dark:bg-gray-900/50">
-              <h3 className="text-2xl font-black mb-6 text-center">3 Actionable Steps to Protect Your {currentMonthYear} Eligibility</h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                 <div className="text-center space-y-3">
-                    <div className="mx-auto w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center text-green-600"><FaCheckCircle className="text-2xl" /></div>
-                    <p className="font-bold">Account Isolation</p>
-                    <p className="text-sm text-gray-500">Do not allow friends or family to use your bank account for their transfers. SASSA cannot distinguish between a "loan" and "income."</p>
-                 </div>
-                 <div className="text-center space-y-3">
-                    <div className="mx-auto w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center text-green-600"><FaCheckCircle className="text-2xl" /></div>
-                    <p className="font-bold">Close Dormant Accounts</p>
-                    <p className="text-sm text-gray-500">If you have old accounts with small balances, close them. SASSA audits the <em>total</em> balance across all accounts linked to your ID.</p>
-                 </div>
-                 <div className="text-center space-y-3">
-                    <div className="mx-auto w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center text-green-600"><FaCheckCircle className="text-2xl" /></div>
-                    <p className="font-bold">Monitor Informal Pay</p>
-                    <p className="text-sm text-gray-500">If you engage in informal trade (e.g., selling goods), ensure your total monthly income remains below the R624 threshold.</p>
-                 </div>
-              </div>
-           </div>
-        </section>
-
-        <section className="space-y-12">
+<section className="space-y-12">
 <h2 className="text-4xl font-black">Declined? Here's How to Appeal in {currentYear}</h2>
            <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               Getting a "Declined" status is frustrating, but it's not the end. Many applicants successfully overturn their rejections through the appeals process.
