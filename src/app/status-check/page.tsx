@@ -28,7 +28,7 @@ export function generateMetadata(): Metadata {
   return {
     ...buildMetadata({
       title: `SASSA SRD Status Check ${currentMonthYear} — See Your Pay Day`,
-      description: `Check your SASSA SRD R370 status for ${currentMonthYear}. Use the official portal, Moya App or USSD, and understand Approved, Pending, Declined and your Pay Day.`,
+      description: `Check your SASSA SRD R370 status for ${currentMonthYear} on the official portal. Understand Pending, Approved, Declined and your personal Pay Day.`,
       path: "/status-check",
       noTemplate: true,
     }),
@@ -96,23 +96,23 @@ export default function StatusCheckPage() {
     },
     {
       q: "Can I check my status without a phone number?",
-      a: "No, the mobile number registered to your application is required to verify your identity on the official portal, USSD (*120*69277#), or WhatsApp. If you have lost your phone or no longer have that number, you cannot verify online — contact SASSA on 0800 60 10 11 or visit a SASSA office with your ID, and see our lost phone number guide (/guides/lost-phone-number) for the steps to update your number."
+      a: "The official SRD portal asks for the cellphone number linked to your application as well as your ID number. If you no longer have access to that number, use SASSA’s official contact channels to ask how to update it. See our <a href='/guides/lost-phone-number'>lost phone number guide</a> for general guidance. Do not give your ID or account details to an unofficial helper."
     },
     {
       q: "Can I check my SASSA status with only my ID number?",
-      a: "No — the official SRD portal, USSD (*120*69277#) and WhatsApp all ask for your 13-digit ID number plus the mobile number registered on your application. Your ID identifies you; the registered number verifies the check. If you no longer have that number, update it through SASSA or visit an office — see our lost phone number guide (/guides/lost-phone-number). Avoid third-party sites that promise an ID-only check."
+      a: "For an SRD status check, use the official <a href='https://srd.sassa.gov.za'>SRD portal</a> and follow the details requested there. If you have lost access to your registered cellphone number, contact SASSA through its official channels for the current update process. Avoid third-party websites that promise an ID-only check or ask you to disclose personal information."
     },
     {
       q: "Why is my SASSA status not updating / stuck on the same status?",
-      a: "Statuses are refreshed around the middle of each month, after SASSA runs its bank and database verification. It is completely normal for your status to stay the same for days or even weeks — it only changes when SASSA updates it, not when you check it. If your status has been stuck on 'Pending' for more than 30 days, or 'Approved' without a Pay Day for more than 3 weeks, contact SASSA on 0800 60 10 11. Do not reapply while your application is still pending — it can delay your file."
+      a: "A status may remain unchanged while SASSA is processing or reviewing the application. Checking repeatedly does not make the decision update faster. Read any message shown on the official portal and follow any action SASSA requests. There is no single public timeline that applies to every status. Do not submit a duplicate application simply because the result has not changed; contact SASSA if you need help with your specific record."
     },
     {
       q: "What does 'Pay Day' mean on my SASSA status?",
-      a: "'Pay Day' is the date SASSA releases your payment batch for the month. 'Approved' means you qualify; 'Pay Day' is when the money is actually sent. Once your status shows a Pay Day date, it usually takes 1 to 3 business days for the money to reflect in your bank account. If your status is 'Approved' but there is no Pay Day yet, your payment is still being assigned to a batch — read our Approved status guide (/status/approved) for exactly what to do."
+      a: "'Pay Day' is the personal payment date displayed for your application. 'Approved' confirms approval for that month, but it does not by itself confirm when the money will be available. If no Pay Day appears yet, keep checking the official portal for an update. Bank and payment-provider processing can vary. See our <a href='/status/approved'>Approved status guide</a> for next steps."
     },
     {
       q: "The SRD portal is not working — how else can I check my status?",
-      a: "If srd.sassa.gov.za is down or slow, use another official channel: dial *120*69277# (free USSD, works without data), WhatsApp 082 601 0111, the Moya App, or call 0800 60 10 11. Do not use unofficial websites or apps that ask for your OTP or banking PIN. The portal is busiest at month-end, so try again later if it is overloaded."
+      a: "If srd.sassa.gov.za is temporarily unavailable, check that you have entered the correct official address and try again later, or retry using another browser or connection. You can contact SASSA on 0800 60 10 11 for assistance. SASSA also publishes a WhatsApp self-service number for social-grant status and review enquiries; follow the official menu and do not assume it replaces the SRD portal for every SRD-specific detail. Avoid unofficial websites or apps that ask for your OTP or banking PIN."
     },
     {
       q: "What is my SASSA reference number and where do I find it?",
@@ -128,15 +128,15 @@ export default function StatusCheckPage() {
     },
     {
       q: "What does 'Approved' but no Pay Day mean?",
-      a: "It means SASSA has verified that you qualify for the month, but your payment has not yet been assigned to a batch. A 'Pay Day' date is usually added within a few days to a week. Keep checking your status — if no Pay Day appears after 3 weeks, contact SASSA on 0800 60 10 11. See our Approved status guide (/status/approved) and the missing grant payment guide (/guides/missing-grant-payment-guide) for what to do next."
+      a: "It means your application is approved for that month, but a personal payment date is not displayed yet. Approval and Pay Day are separate status details. Keep checking the official portal for your date. If the date remains missing or you need help with your record, contact SASSA through its official channels. See our <a href='/status/approved'>Approved status guide</a> and <a href='/guides/missing-grant-payment-guide'>missing grant payment guide</a>."
     },
     {
       q: "What does 'Bank Details Pending' mean?",
-      a: "This means your application is approved, but SASSA does not have valid banking information to deposit the funds. You must update your details on the official SRD website immediately."
+      a: "This message indicates that SASSA has not completed or confirmed the banking details needed for payment. Open the official SRD portal and follow the banking-details instructions shown for your application. Never let another person change your details or share your OTP or banking PIN."
     },
     {
       q: "My Pay Day is today but I have not received my money — why?",
-      a: "Pay Day is the day SASSA releases your payment batch — it is not the moment cash reaches your account. Bank transfers usually reflect within 1 to 3 business days after Pay Day, depending on your bank. If you collect at a retail point (Pick n Pay, Boxer, Shoprite, Checkers), wait for the payment SMS with your collection code before going to the store. If nothing has reflected after about 5 business days, follow our missing grant payment guide (/guides/missing-grant-payment-guide)."
+      a: "Pay Day is the payment date shown for your application; it does not guarantee that funds will appear in your account at that exact moment. Processing times can vary by payment method and provider. If you collect through a retailer or cash-send service, follow the official payment instructions and wait for any required confirmation before travelling. If your payment is still missing, use our <a href='/guides/missing-grant-payment-guide'>missing grant payment guide</a> and contact the relevant provider or SASSA."
     },
     {
       q: "My Pay Day date changed or disappeared — what happened?",
@@ -144,7 +144,7 @@ export default function StatusCheckPage() {
     },
     {
       q: "I was approved last month but declined this month — why?",
-      a: "The SRD grant is reassessed every single month. A bank deposit that pushed you over the R624 threshold, an UIF or NSFAS record linked to your ID, or a verification mismatch can cause a decline for that specific month even if you were approved before. Check your decline reason on the portal, and see our appeal guide (/guides/appeal-guide) if you believe the decision is wrong."
+      a: "SRD applications are assessed for each month. A previous approval does not guarantee approval for a later month. Read the exact decline reason shown on the official portal rather than assuming what caused it. If you believe the decision is incorrect, check the appeal option and deadline for that month. See our <a href='/guides/appeal-guide'>appeal guide</a>."
     },
     {
       q: "I have not received any SMS from SASSA — is that a problem?",
@@ -183,7 +183,7 @@ export default function StatusCheckPage() {
           SASSA Status Check <span className="text-primary-gold underline underline-offset-8">{currentMonthYear}</span>
         </h1>
         <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-          Verify your SRD R370 grant approval and payment dates using official channels. Get instant updates for {currentMonthYear}.
+          Open the official SRD portal to check your application result and any personal Pay Day shown for {currentMonthYear}.
         </p>
       </header>
 
@@ -262,7 +262,7 @@ export default function StatusCheckPage() {
                     <FaExclamationTriangle /> Security Alert
                  </h3>
                  <p className="text-sm text-red-700 dark:text-red-300">
-                    Never share your OTP or banking PIN. SASSA will only ask for your ID and phone number to check your status.
+                    Enter your details only on an official SASSA service. Never share an OTP, PIN, password or banking login with anyone offering to check your status.
                  </p>
                  <LinkButton href="/scam-alert" variant="flat" color="danger" size="sm" className="font-bold">Avoid Scams</LinkButton>
               </CardBody>
