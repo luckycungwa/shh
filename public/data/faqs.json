@@ -1,8 +1,8 @@
 [
   {
     "id": "faq-001",
-    "question": "When are SASSA payments made in 2026?",
-    "answer": "<p>SASSA payments for 2026 follow a structured schedule, adjusted for weekends and public holidays:</p><ul><li><strong>Old Age Grants:</strong> 2nd-3rd of each month</li><li><strong>Disability Grants:</strong> 4th-5th of each month</li><li><strong>Child Support Grants:</strong> Starting from the 6th of each month</li><li><strong>Foster Care & Care Dependency Grants:</strong> Mid-month, typically 10th-15th</li><li><strong>COVID-19 SRD Grant:</strong> Last week of the month (typically the 25th–30th)</li></ul><p><strong>Key Tip:</strong> Always verify exact dates on the official SASSA website or at your local office, as holidays or technical issues may shift schedules. Stay informed with our <a href='/payment-calendar'>payment calendar</a> for real-time updates!</p>",
+    "question": "When are SASSA grant payments made?",
+    "answer": "<p>SASSA does not use one payment date for every grant. Older Persons, Disability and children's grants have separate dates published in the annual payment schedule, while SRD R370 processing dates are announced separately each month.</p><p>Dates can change when SASSA revises a payment cycle. Check the <a href='/payment-calendar'>SASSA Help Hub payment calendar</a> for the current published schedule, and confirm your own SRD Pay Day on the official <a href='https://srd.sassa.gov.za'>SRD portal</a>. A general processing window is not a promise that every beneficiary will be paid on every listed day.</p>",
     "category": "payments",
     "tags": [
       "SASSA payment dates 2026",
@@ -12,7 +12,7 @@
       "SRD payment"
     ],
     "helpful": 1,
-    "lastUpdated": "2026-07-29",
+    "lastUpdated": "2026-12-21",
     "relatedLinks": [
       {
         "title": "SASSA Payment Dates",
@@ -98,8 +98,8 @@
   },
   {
     "id": "faq-004",
-    "question": "How can I check my SASSA application status in 2026?",
-    "answer": "<p>Tracking your SASSA application status is easy with these options:</p><h4>1. Online:</h4><ul><li>Visit <a href='https://www.sassa.gov.za' target='_blank'>www.sassa.gov.za</a></li><li>Go to 'Grant Status Check'</li><li>Enter your ID number and application reference</li><li>For SRD Grant, check <a href='https://srd.sassa.gov.za'>srd.sassa.gov.za</a></li></ul><h4>2. SMS:</h4><ul><li>Send your ID number to 34548 (R1/SMS)</li><li>Receive an instant update</li></ul><h4>3. WhatsApp:</h4><ul><li>Send 'Status' and your ID to 082 601 0111</li><li>Follow prompts for updates</li></ul><h4>4. Call Center:</h4><ul><li>Call 0800 60 10 11 (toll-free)</li><li>Provide ID and reference number</li></ul><h4>5. In-Person:</h4><ul><li>Visit a SASSA office with your ID and receipt</li><li>Speak to an official for assistance</li></ul><p><strong>Pro Tip:</strong> Save your application reference number for quick checks. Explore more on our <a href='/status-check'>status tracking page</a>.</p>",
+    "question": "How can I check my SASSA SRD application status?",
+    "answer": "<p>For the SRD R370 grant, use the official <a href='https://srd.sassa.gov.za'>SASSA SRD website</a> and follow its status-check instructions using the details requested there. For other social grants, contact SASSA or use the official service channel relevant to your grant.</p><p>SASSA Help Hub explains status messages and possible next steps; it does not access beneficiary accounts or retrieve private application records. Do not enter your ID number, registered phone number, OTP, PIN or banking details into forms sent by strangers or unofficial status-check services. Start from the official SASSA portal instead.</p><p>See our <a href='/status-check'>SRD status-check guide</a> and <a href='/tools/status-explorer'>Status Meaning Explorer</a> for help understanding the result.</p>",
     "category": "SRD status",
     "tags": [
       "SASSA status check 2026",
@@ -109,7 +109,7 @@
       "WhatsApp status"
     ],
     "helpful": 1,
-    "lastUpdated": "2026-07-29",
+    "lastUpdated": "2026-12-21",
     "relatedLinks": [
       {
         "title": "SASSA Status Tracking Guide",
@@ -164,8 +164,8 @@
   },
   {
     "id": "faq-006",
-    "question": "How can I change my SASSA payment method or bank details in 2026?",
-    "answer": "<p>Updating your SASSA payment method or bank details requires a visit to a SASSA office:</p><h4>Documents Needed:</h4><ul><li>South African ID</li><li>Bank confirmation letter (not older than 3 months)</li><li>Recent bank statement</li><li>SASSA card (if applicable)</li></ul><h4>Steps to Change:</h4><ol><li>Visit a SASSA office</li><li>Complete the 'Change of Payment Method' form</li><li>Submit documents</li><li>Receive confirmation (takes 1-2 months to process)</li></ol><h4>Payment Options:</h4><ul><li><strong>Bank Account:</strong> Direct deposit</li><li><strong>SASSA Card:</strong> ATM/retailer withdrawals</li><li><strong>Cash Paypoint:</strong> Collect cash in person</li></ul><p><strong>Important:</strong> Never share bank details via SMS or phone. Visit our <a href='/guides'>payment guide</a> for more details.</p>",
+    "question": "How can I change my SASSA payment method or bank details?",
+    "answer": "<p>The process depends on the grant you receive. SRD applicants should use the banking-details or payment-method option provided inside the official <a href='https://srd.sassa.gov.za'>SRD portal</a> and follow the verification steps shown there. For permanent social grants, contact SASSA or visit a SASSA office to confirm the current process for your grant.</p><p>Never let another person change your details for you, and never share an OTP, PIN, password or online-banking access with someone offering to help. Use our <a href='/guides/bank-details-pending-fix'>bank-details guide</a> for SRD-specific troubleshooting.</p>",
     "category": "banking",
     "tags": [
       "SASSA payment method 2026",
@@ -174,7 +174,7 @@
       "SASSA card"
     ],
     "helpful": 1,
-    "lastUpdated": "2026-07-29",
+    "lastUpdated": "2026-12-21",
     "relatedLinks": [
       {
         "title": "SASSA Payment Methods Guide",
@@ -405,8 +405,8 @@
   },
   {
     "id": "faq-014",
-    "question": "How long does a SASSA grant application take to process in 2026?",
-    "answer": "<p>Processing times for SASSA grants vary by type:</p><h4>Typical Timelines:</h4><ul><li><strong>Child Support Grant:</strong> 30-60 days</li><li><strong>Old Age Grant:</strong> 30-90 days</li><li><strong>Disability Grant:</strong> 60-120 days (includes medical review)</li><li><strong>Foster Child Grant:</strong> 60-90 days</li><li><strong>Care Dependency Grant:</strong> 90-120 days</li><li><strong>COVID-19 SRD Grant:</strong> 7-30 days (online applications)</li></ul><h4>Factors Affecting Delays:</h4><ul><li>Incomplete documents</li><li>Medical assessments</li><li>Verification processes</li><li>Office workload</li></ul><h4>Track Your Application:</h4><ol><li>Save your reference number</li><li>Check online at <a href='https://www.sassa.gov.za'>www.sassa.gov.za</a> or <a href='https://srd.sassa.gov.za'>srd.sassa.gov.za</a> (for SRD)</li><li>SMS ID to 34548 (R1/SMS)</li><li>WhatsApp 'Status' to 082 601 0111</li><li>Call 0800 60 10 11</li></ol><p><strong>Tip:</strong> Avoid delays by submitting complete documents. Visit our <a href='/status-check'>tracking guide</a>.</p>",
+    "question": "How long does a SASSA grant application take to process?",
+    "answer": "<p>There is no single processing time that applies to every SASSA grant or application. The time can depend on the grant type, whether the application is complete, verification checks, medical assessments where relevant, and SASSA's workload.</p><p>Keep your application reference and check for messages or requests from SASSA. For SRD, use the official <a href='https://srd.sassa.gov.za'>SRD portal</a> to check the application status. For other grants, contact SASSA through its official channels or the office handling your application.</p><p>Be cautious of anyone who promises approval or a faster payment in exchange for a fee. SASSA grant applications are free.</p>",
     "category": "eligibility",
     "tags": [
       "SASSA processing time 2026",
@@ -416,7 +416,7 @@
       "SRD processing"
     ],
     "helpful": 1,
-    "lastUpdated": "2026-07-29",
+    "lastUpdated": "2026-12-21",
     "relatedLinks": [
       {
         "title": "SASSA Application Tracking",
@@ -597,8 +597,8 @@
   },
   {
     "id": "faq-021",
-    "question": "What does it mean when my SASSA application status says 'Pending', 'Approved', or 'Declined'?",
-    "answer": "<p><strong>Pending</strong> means SASSA is still verifying your details against government databases this month. <strong>Approved</strong> means you qualify for that month and a pay date will appear once assigned. <strong>Declined</strong> means a rule was not met for that month, and the reason is shown on your status page.</p><p>Statuses like <strong>Referred</strong>, <strong>Bank Details Pending</strong>, <strong>Cancelled</strong>, <strong>Suspended</strong> and <strong>Failed</strong> each have a specific meaning and next step.</p>",
+    "question": "What does Pending, Approved or Declined mean on my SASSA SRD status?",
+    "answer": "<p><strong>Pending:</strong> SASSA has not displayed a final decision for that application month. Check the official portal again for updates or any instruction requesting action.</p><p><strong>Approved:</strong> Your application was approved for that month. Check whether a personal Pay Day is displayed; approval and the payment date are separate pieces of information.</p><p><strong>Approved but no Pay Day:</strong> The approval is visible, but a personal payment date has not appeared on the status result yet. Keep checking the official portal. If the date remains missing or the payment issue persists, contact SASSA through its official channels.</p><p><strong>Declined:</strong> The application was not approved for that month. Read the reason shown on the official portal and check the applicable appeal instructions and deadline. Our <a href='/tools/status-explorer'>Status Meaning Explorer</a> explains more messages and next steps.</p>",
     "category": "SRD status",
     "tags": [
       "SASSA application status 2026",
@@ -608,7 +608,7 @@
       "grant tracking"
     ],
     "helpful": 1,
-    "lastUpdated": "2026-07-29",
+    "lastUpdated": "2026-12-21",
     "relatedLinks": [
       {
         "title": "SASSA Status Tracking Guide",
@@ -633,8 +633,8 @@
   },
   {
     "id": "faq-022",
-    "question": "How do I join a SASSA WhatsApp group for updates in 2026?",
-    "answer": "<p>SASSA does not run public WhatsApp groups. Official self-service replies come only from the numbers SASSA publishes: WhatsApp 082 601 0111 for assistance and 082 046 8553 for the older SRD line. Any group claiming to be an official SASSA group, or asking for your OTP, PIN or banking details, is a scam.</p>",
+    "question": "How do I join a SASSA WhatsApp group for updates?",
+    "answer": "<p>SASSA Help Hub runs independent community channels; they are not official SASSA support services. A WhatsApp group or channel that discusses grant news should never ask you to share your OTP, PIN, password, banking login or account access.</p><p>Do not send personal grant information to strangers who offer to check your status. Check your own result through the official <a href='https://srd.sassa.gov.za'>SRD portal</a>, then use our <a href='/status-check'>status-check guide</a> and <a href='/tools/status-explorer'>Status Meaning Explorer</a> to understand it.</p>",
     "category": "scams & security",
     "tags": [
       "SASSA WhatsApp group 2026",
@@ -643,7 +643,7 @@
       "avoid scams"
     ],
     "helpful": 1,
-    "lastUpdated": "2026-07-29",
+    "lastUpdated": "2026-12-21",
     "relatedLinks": [
       {
         "title": "SASSA Communication Guide",
@@ -668,8 +668,8 @@
   },
   {
     "id": "faq-023",
-    "question": "Why is my SASSA SRD grant still pending after weeks?",
-    "answer": "<p>A status that stays <strong>Pending</strong> for weeks usually means one of the checks has not cleared: bank-account verification, an identity or eKYC/biometric check, or a match against UIF, SARS or another grant.</p><p>Check that your banking details are active and in your own name, complete any enrolment SASSA asked for, and avoid resubmitting repeatedly. If nothing changes after two to three weeks, call SASSA on 0800 60 10 11.</p>",
+    "question": "Why is my SASSA SRD grant still Pending?",
+    "answer": "<p><strong>Pending</strong> means the official SRD status page has not yet shown a final decision for that month. The status alone does not identify the exact reason for the delay, and it does not automatically mean that your application has failed.</p><p>Check the official <a href='https://srd.sassa.gov.za'>SRD portal</a> for any updated message or action requested. Make sure you can access the registered contact number and that you are following instructions shown by SASSA. Do not submit duplicate applications or give your personal details to someone offering an unofficial status check.</p><p>Read our <a href='/status/pending'>Pending status explanation</a> for practical next steps.</p>",
     "category": "SRD status",
     "tags": [
       "SASSA SRD pending 2026",
@@ -678,7 +678,7 @@
       "bank verification"
     ],
     "helpful": 1,
-    "lastUpdated": "2026-07-29",
+    "lastUpdated": "2026-12-21",
     "relatedLinks": [
       {
         "title": "SASSA Application Tracking",
@@ -1567,14 +1567,14 @@
   {
     "id": "faq-055",
     "category": "SRD status",
-    "question": "Why is the SASSA SRD status check not loading today?",
-    "answer": "<p>The SRD portal is often slow or down at month-end when millions check at once, or during maintenance. Wait two to four hours and retry on a different browser or network. While it is down you can still check via WhatsApp (082 601 0111), USSD (*120*69277#), or the SASSA call centre (0800 60 10 11).</p>",
+    "question": "Why is the SASSA SRD status-check portal not loading?",
+    "answer": "<p>If the official SRD portal is slow or unavailable, first check that you have entered the correct official address: <a href='https://srd.sassa.gov.za'>srd.sassa.gov.za</a>. Try again later, refresh the page, or use a different browser or internet connection.</p><p>A temporary loading problem does not tell you whether your application is approved or declined. Avoid unofficial websites, social-media links or people offering to check your status in exchange for your ID number, OTP or banking information. If the problem continues, use SASSA's published contact channels.</p>",
     "tags": [
       "status check",
       "portal down",
       "SRD"
     ],
-    "lastUpdated": "2026-09-23",
+    "lastUpdated": "2026-12-21",
     "linkedPage": {
       "label": "How to check your SASSA status",
       "url": "/status-check"
@@ -1583,14 +1583,14 @@
   {
     "id": "faq-056",
     "category": "payments",
-    "question": "How long does it take for my SASSA SRD payment to reflect in my bank account?",
-    "answer": "<p>Allow two to three business days after your assigned pay date for bank deposits. Cash Send payments usually arrive the same day or the next business day, and Postbank Black Card funds are normally available on the release date. Confirm your personal pay date on your status page first.</p>",
+    "question": "How long does a SASSA SRD payment take to reflect after the Pay Day?",
+    "answer": "<p>The time it takes for money to become available can vary by payment method and the financial institution handling the transaction. A Pay Day shown on your SRD status is the date associated with your payment; it does not necessarily mean the money will appear in your account at that exact moment.</p><p>Check your personal status and payment details on the official <a href='https://srd.sassa.gov.za'>SRD portal</a>. If the payment has not arrived after the period indicated by SASSA or your payment provider, contact the relevant provider or SASSA and keep your reference details safe. See our <a href='/guides/missing-grant-payment-guide'>missing grant payment guide</a>.</p>",
     "tags": [
       "payment",
       "bank",
       "Cash Send"
     ],
-    "lastUpdated": "2026-09-23",
+    "lastUpdated": "2026-12-21",
     "linkedPage": {
       "label": "SASSA payment methods guide",
       "url": "/guides/sassa-payment-methods"
@@ -1662,14 +1662,14 @@
   {
     "id": "faq-061",
     "category": "SRD status",
-    "question": "What does 'Cancelled' or 'Suspended' mean on my SASSA SRD status?",
-    "answer": "<p><strong>Cancelled</strong> means your grant was closed, so you must submit a fresh application for the current cycle. <strong>Suspended</strong> means payments are paused, usually after a failed identity or biometric check - complete your eKYC enrolment or visit a SASSA office to reactivate it.</p>",
+    "question": "What does Cancelled or Suspended mean on my SASSA SRD status?",
+    "answer": "<p><strong>Cancelled</strong> and <strong>Suspended</strong> are different status messages. Do not assume that either message has the same cause in every case. Open the official <a href='https://srd.sassa.gov.za'>SRD portal</a> and read the explanation or instruction shown for your application.</p><p>Follow the specific next step provided by SASSA. If you are told to update information, complete verification or reapply, use the official portal and check the instructions carefully. If you believe the decision is wrong, check whether an appeal is available for that month and follow the stated deadline. Our <a href='/tools/status-explorer'>Status Meaning Explorer</a> can help explain the wording.</p>",
     "tags": [
       "cancelled",
       "suspended",
       "status"
     ],
-    "lastUpdated": "2026-09-23",
+    "lastUpdated": "2026-12-21",
     "linkedPage": {
       "label": "What 'Cancelled' means",
       "url": "/status/cancelled"
