@@ -28,7 +28,7 @@ export function generateMetadata(): Metadata {
   return {
     ...buildMetadata({
       title: `SASSA SRD Status Check ${currentMonthYear} — See Your Pay Day`,
-      description: `Check your SASSA SRD R370 status for ${currentMonthYear}. Use the official portal, Moya App or USSD, and understand Approved, Pending, Declined and your Pay Day.`,
+      description: `Check your SASSA SRD R370 status for ${currentMonthYear} on the official portal. Understand Pending, Approved, Declined and your personal Pay Day.`,
       path: "/status-check",
       noTemplate: true,
     }),
@@ -84,11 +84,11 @@ export default function StatusCheckPage() {
   const fullFaqData = [
     {
       q: "Is the R350 grant the same as the SRD R370 grant?",
-      a: "Yes. The grant introduced in 2020 as R350 is now R370, and the old name stuck. There is no separate R350 grant and no separate application — check the same SRD status at srd.sassa.gov.za, USSD (*120*69277#) or WhatsApp. Anyone charging a fee for an 'R350' application, or promising a separate R350 payout, is running a scam."
+      a: "The SRD grant was previously widely known as the R350 grant and is now paid at R370. It is the same grant, not a separate R350 application. Check the current grant information and your own application on the official SRD portal at srd.sassa.gov.za. SASSA services are free; be cautious of anyone charging a fee or promising a separate payout."
     },
     {
       q: "How long does SASSA status check take?",
-      a: "The online check is instant. Once you enter your details on the official portal, the results for the current and previous months should appear within seconds."
+      a: "The official portal displays the status information available for your application. Loading times can vary, especially when the service is busy; follow the instructions shown on the portal."
     },
     {
       q: "Why is my SASSA status still pending after 2 months?",
@@ -96,27 +96,27 @@ export default function StatusCheckPage() {
     },
     {
       q: "Can I check my status without a phone number?",
-      a: "No, the mobile number registered to your application is required to verify your identity on the official portal, USSD (*120*69277#), or WhatsApp. If you have lost your phone or no longer have that number, you cannot verify online — contact SASSA on 0800 60 10 11 or visit a SASSA office with your ID, and see our lost phone number guide (/guides/lost-phone-number) for the steps to update your number."
+      a: "The official SRD portal asks for the cellphone number linked to your application as well as your ID number. If you no longer have access to that number, use SASSA’s official contact channels to ask how to update it. See our lost phone number guide at /guides/lost-phone-number for general guidance. Do not give your ID or account details to an unofficial helper."
     },
     {
       q: "Can I check my SASSA status with only my ID number?",
-      a: "No — the official SRD portal, USSD (*120*69277#) and WhatsApp all ask for your 13-digit ID number plus the mobile number registered on your application. Your ID identifies you; the registered number verifies the check. If you no longer have that number, update it through SASSA or visit an office — see our lost phone number guide (/guides/lost-phone-number). Avoid third-party sites that promise an ID-only check."
+      a: "For an SRD status check, use the official SRD portal at srd.sassa.gov.za and follow the details requested there. If you have lost access to your registered cellphone number, contact SASSA through its official channels for the current update process. Avoid third-party websites that promise an ID-only check or ask you to disclose personal information."
     },
     {
       q: "Why is my SASSA status not updating / stuck on the same status?",
-      a: "Statuses are refreshed around the middle of each month, after SASSA runs its bank and database verification. It is completely normal for your status to stay the same for days or even weeks — it only changes when SASSA updates it, not when you check it. If your status has been stuck on 'Pending' for more than 30 days, or 'Approved' without a Pay Day for more than 3 weeks, contact SASSA on 0800 60 10 11. Do not reapply while your application is still pending — it can delay your file."
+      a: "A status may remain unchanged while SASSA is processing or reviewing the application. Checking repeatedly does not make the decision update faster. Read any message shown on the official portal and follow any action SASSA requests. There is no single public timeline that applies to every status. Do not submit a duplicate application simply because the result has not changed; contact SASSA if you need help with your specific record."
     },
     {
       q: "What does 'Pay Day' mean on my SASSA status?",
-      a: "'Pay Day' is the date SASSA releases your payment batch for the month. 'Approved' means you qualify; 'Pay Day' is when the money is actually sent. Once your status shows a Pay Day date, it usually takes 1 to 3 business days for the money to reflect in your bank account. If your status is 'Approved' but there is no Pay Day yet, your payment is still being assigned to a batch — read our Approved status guide (/status/approved) for exactly what to do."
+      a: "'Pay Day' is the personal payment date displayed for your application. 'Approved' confirms approval for that month, but it does not by itself confirm when the money will be available. If no Pay Day appears yet, keep checking the official portal for an update. Bank and payment-provider processing can vary. See our Approved status guide at /status/approved for next steps."
     },
     {
       q: "The SRD portal is not working — how else can I check my status?",
-      a: "If srd.sassa.gov.za is down or slow, use another official channel: dial *120*69277# (free USSD, works without data), WhatsApp 082 601 0111, the Moya App, or call 0800 60 10 11. Do not use unofficial websites or apps that ask for your OTP or banking PIN. The portal is busiest at month-end, so try again later if it is overloaded."
+      a: "If srd.sassa.gov.za is temporarily unavailable, check that you have entered the correct official address and try again later, or retry using another browser or connection. You can contact SASSA on 0800 60 10 11 for assistance. SASSA also publishes a WhatsApp self-service number for social-grant status and review enquiries; follow the official menu and do not assume it replaces the SRD portal for every SRD-specific detail. Avoid unofficial websites or apps that ask for your OTP or banking PIN."
     },
     {
       q: "What is my SASSA reference number and where do I find it?",
-      a: "Your reference number is the application/reference ID that appears on your status check and in your SMS updates. It is shown on the official SRD portal after you log in with your ID and phone number, and in the status-check SMS or WhatsApp replies. Keep it handy when contacting SASSA on 0800 60 10 11 — it helps agents find your file faster."
+      a: "Your reference or application number is an identifier associated with your application. Keep any reference shown on the official portal or in SASSA correspondence, and provide it when contacting SASSA through an official channel."
     },
     {
       q: `Does the SRD grant increase in ${currentYear}?`,
@@ -124,27 +124,27 @@ export default function StatusCheckPage() {
     },
     {
       q: "Why did my status change from 'Approved' to 'Declined'?",
-      a: "SASSA re-evaluates applications every single month. If you received a payment or a deposit in your bank account that put you over the R624 income threshold, your status for that specific month will be updated to Declined."
+      a: "SRD applications are assessed for each month. A change in status can have different causes, so do not assume that a particular deposit automatically caused a decline. Read the exact reason shown on the official portal and check the current eligibility rules published by SASSA."
     },
     {
       q: "What does 'Approved' but no Pay Day mean?",
-      a: "It means SASSA has verified that you qualify for the month, but your payment has not yet been assigned to a batch. A 'Pay Day' date is usually added within a few days to a week. Keep checking your status — if no Pay Day appears after 3 weeks, contact SASSA on 0800 60 10 11. See our Approved status guide (/status/approved) and the missing grant payment guide (/guides/missing-grant-payment-guide) for what to do next."
+      a: "It means your application is approved for that month, but a personal payment date is not displayed yet. Approval and Pay Day are separate status details. Keep checking the official portal for your date. If the date remains missing or you need help with your record, contact SASSA through its official channels. See our Approved status guide at /status/approved and missing grant payment guide at /guides/missing-grant-payment-guide."
     },
     {
       q: "What does 'Bank Details Pending' mean?",
-      a: "This means your application is approved, but SASSA does not have valid banking information to deposit the funds. You must update your details on the official SRD website immediately."
+      a: "This message indicates that SASSA has not completed or confirmed the banking details needed for payment. Open the official SRD portal and follow the banking-details instructions shown for your application. Never let another person change your details or share your OTP or banking PIN."
     },
     {
       q: "My Pay Day is today but I have not received my money — why?",
-      a: "Pay Day is the day SASSA releases your payment batch — it is not the moment cash reaches your account. Bank transfers usually reflect within 1 to 3 business days after Pay Day, depending on your bank. If you collect at a retail point (Pick n Pay, Boxer, Shoprite, Checkers), wait for the payment SMS with your collection code before going to the store. If nothing has reflected after about 5 business days, follow our missing grant payment guide (/guides/missing-grant-payment-guide)."
+      a: "Pay Day is the payment date shown for your application; it does not guarantee that funds will appear in your account at that exact moment. Processing times can vary by payment method and provider. If you collect through a retailer or cash-send service, follow the official payment instructions and wait for any required confirmation before travelling. If your payment is still missing, use our missing grant payment guide at /guides/missing-grant-payment-guide and contact the relevant provider or SASSA."
     },
     {
       q: "My Pay Day date changed or disappeared — what happened?",
-      a: "SASSA has not published an official explanation for changing Pay Days. Based on beneficiary reports, dates can shift or disappear when an application is moved to another payment batch or flagged for additional verification. Check your status again after the 15th of the month, when updates are most reliable. If your Pay Day stays missing, contact SASSA on 0800 60 10 11 with your reference number."
+      a: "A Pay Day can change or stop appearing when the information displayed for an application is updated. The status page does not always explain why a date changed. Check the official portal for the latest result and contact SASSA if you need an explanation for your specific record."
     },
     {
       q: "I was approved last month but declined this month — why?",
-      a: "The SRD grant is reassessed every single month. A bank deposit that pushed you over the R624 threshold, an UIF or NSFAS record linked to your ID, or a verification mismatch can cause a decline for that specific month even if you were approved before. Check your decline reason on the portal, and see our appeal guide (/guides/appeal-guide) if you believe the decision is wrong."
+      a: "SRD applications are assessed for each month. A previous approval does not guarantee approval for a later month. Read the exact decline reason shown on the official portal rather than assuming what caused it. If you believe the decision is incorrect, check the appeal option and deadline for that month. See our appeal guide at /guides/appeal-guide."
     },
     {
       q: "I have not received any SMS from SASSA — is that a problem?",
@@ -183,7 +183,7 @@ export default function StatusCheckPage() {
           SASSA Status Check <span className="text-primary-gold underline underline-offset-8">{currentMonthYear}</span>
         </h1>
         <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-          Verify your SRD R370 grant approval and payment dates using official channels. Get instant updates for {currentMonthYear}.
+          Open the official SRD portal to check your application result and any personal Pay Day shown for {currentMonthYear}.
         </p>
       </header>
 
@@ -230,8 +230,8 @@ export default function StatusCheckPage() {
                        <div className="flex items-center gap-3 p-4 bg-green-50 dark:bg-green-900/10 rounded-2xl border border-green-100 dark:border-green-800">
                           <FaMobileAlt className="text-green-500 text-lg flex-shrink-0" />
                           <div>
-                             <p className="font-bold text-xs">USSD Code</p>
-                             <p className="text-sm font-bold">*120*69277#</p>
+                             <p className="font-bold text-xs">Official SRD Portal</p>
+                             <a href="https://srd.sassa.gov.za" className="text-sm font-bold underline">srd.sassa.gov.za</a>
                           </div>
                        </div>
                         <div className="flex items-center gap-3 p-4 bg-purple-50 dark:bg-purple-900/10 rounded-2xl border border-purple-100 dark:border-purple-800">
@@ -244,11 +244,9 @@ export default function StatusCheckPage() {
                      </div>
                      <p className="text-center text-xs text-gray-500 dark:text-gray-400">
                         Step-by-step help:{" "}
-                        <NextLink href="/guides/ussd-codes" className="underline hover:text-primary-gold">USSD codes (no data needed)</NextLink>
+                        <NextLink href="/guides/sassa-whatsapp" className="underline hover:text-primary-gold">SASSA WhatsApp self-service guide</NextLink>
                         {" · "}
-                        <NextLink href="/guides/sassa-whatsapp" className="underline hover:text-primary-gold">WhatsApp guide</NextLink>
-                        {" · "}
-                        <NextLink href="/guides/moya-app-sassa" className="underline hover:text-primary-gold">Moya App (free data)</NextLink>
+                        <NextLink href="/tools/status-explorer" className="underline hover:text-primary-gold">Status Meaning Explorer</NextLink>
                      </p>
                   </div>
               </CardBody>
@@ -262,7 +260,7 @@ export default function StatusCheckPage() {
                     <FaExclamationTriangle /> Security Alert
                  </h3>
                  <p className="text-sm text-red-700 dark:text-red-300">
-                    Never share your OTP or banking PIN. SASSA will only ask for your ID and phone number to check your status.
+                    Enter your details only on an official SASSA service. Never share an OTP, PIN, password or banking login with anyone offering to check your status.
                  </p>
                  <LinkButton href="/scam-alert" variant="flat" color="danger" size="sm" className="font-bold">Avoid Scams</LinkButton>
               </CardBody>
@@ -352,7 +350,7 @@ export default function StatusCheckPage() {
           <div className="p-8 bg-blue-50 dark:bg-blue-900/10 rounded-3xl border-l-8 border-blue-500 mb-12">
             <h3 className="text-2xl font-black text-blue-900 dark:text-blue-400 mb-4">{currentMonthYear} Notice</h3>
             <p className="text-blue-800 dark:text-blue-300 leading-relaxed font-medium">
-              For December 2026, SASSA's SRD R370 processing window is 21–23 December. These are batch-processing dates, not a promise that every beneficiary will be paid on all three days. Check your own December Pay Day on the official SRD portal, and make sure your registered cellphone number is still accessible.
+              {srdConfirmed && srdRow ? <>SASSA's published SRD R370 processing window for {currentMonthYear} is {srdRow.day}. These are batch-processing dates, not a promise that every beneficiary will be paid on every listed day. Check your own Pay Day on the official SRD portal.</> : <>SASSA has not confirmed the SRD R370 processing window for {currentMonthYear} in the schedule shown here. Check the official SRD portal for your personal Pay Day.</>}
             </p>
           </div>
 
@@ -368,13 +366,13 @@ export default function StatusCheckPage() {
             <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
                <h3 className="text-xl font-bold mb-4">Example: How a Gift Can Trigger a Decline</h3>
                <p className="text-sm text-gray-500 leading-relaxed">
-                 Suppose a friend sends you R700 to help with rent. This would put you over the R624 income threshold, and SASSA's automated system would flag it as "Alternative Income." You could appeal the month if the record is wrong, but the tribunal reassesses the information SASSA already had; new proof of a gift cannot be added at the appeal stage. This is one of the most common reasons for unexpected declines.
+                 A bank deposit or transfer does not, by itself, tell you why an application was declined. Read the exact reason displayed on the official portal and check the current eligibility rules. Do not assume that every gift, transfer or once-off payment is automatically treated in the same way.
                </p>
             </Card>
             <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
                <h3 className="text-xl font-bold mb-4">Biometric Link Expiry</h3>
                <p className="text-sm text-gray-500 leading-relaxed">
-                 Based on beneficiary reports, the biometric verification link sent via SMS typically expires within a few days. If you do not complete the process in time, your status may change to "Self-Correction Required," which can delay your payment. Always complete the verification as soon as you receive the SMS.
+                 If SASSA asks you to complete identity or biometric verification, follow the instructions shown through the official portal or a communication you have independently verified with SASSA. Do not forward verification links, share OTPs, or let another person complete the process using your account.
                </p>
             </Card>
           </div>
@@ -385,7 +383,7 @@ export default function StatusCheckPage() {
                 The SRD started as a temporary R350 payment during the 2020 pandemic. Back then nobody knew if it would last more than a few months. Fast forward to today, and it's become a key part of South Africa's support system — raised to R370 in 2024 as prices kept climbing.
              </p>
              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                What's changed most is how SASSA checks who qualifies. They now run automated checks against other databases — NSFAS, UIF, SARS, and the banks — in real time. This means checking your status isn't just about seeing a payment date anymore. It's about making sure your information lines up across all these systems.
+                SASSA assesses applications using the information and checks relevant to the grant rules. The public status result may not explain every check behind a decision. Use the exact message on the official portal rather than relying on guesses about which database or transaction caused a result.
              </p>
           </div>
         </section>
@@ -401,12 +399,12 @@ export default function StatusCheckPage() {
           <div className="bg-white dark:bg-gray-800 p-10 rounded-[2rem] border-2 border-primary-gold/10 space-y-6">
              <h3 className="text-2xl font-bold">Quick Answer: How do I check my SASSA status for {currentMonthYear}?</h3>
              <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-                To check your SASSA SRD status for {currentMonthYear}, visit <strong>srd.sassa.gov.za</strong>, enter your <strong>13-digit ID number</strong> and <strong>registered mobile number</strong>, then click submit. You can also dial <strong>*120*69277#</strong> or WhatsApp <strong>082 601 0111</strong>. Statuses are typically updated after the 15th of each month following bank verification.
+                To check your SRD R370 status for {currentMonthYear}, open the official portal at <strong>srd.sassa.gov.za</strong>, choose the application-status option and enter the details requested there. SASSA's WhatsApp self-service number <strong>082 601 0111</strong> is also published for social-grant application, review and proof-of-life enquiries. For your SRD monthly result and personal Pay Day, use the SRD portal.
              </p>
              <div className="flex flex-wrap gap-4 pt-4">
                 <Chip color="primary" variant="flat">ID Number Required</Chip>
                 <Chip color="primary" variant="flat">Mobile Phone Required</Chip>
-                <Chip color="primary" variant="flat">Instant Result</Chip>
+                <Chip color="primary" variant="flat">Official SRD Portal</Chip>
              </div>
           </div>
 
@@ -422,7 +420,7 @@ export default function StatusCheckPage() {
                 <li><strong>Submit and read the result.</strong> Check the status and any Pay Day shown for the month. If no Pay Day appears, your payment is still being processed.</li>
              </ol>
              <p className="text-sm text-gray-500 dark:text-gray-400">
-                Lost the registered number? You cannot complete an online check with your ID alone — see our <NextLink href="/guides/lost-phone-number" className="text-primary-gold underline font-bold">lost phone number guide</NextLink> or call SASSA on 0800 60 10 11. The same ID-and-phone check works on USSD <strong>*120*69277#</strong> and WhatsApp <strong>082 601 0111</strong>.
+                Lost the registered number? The SRD portal requires the cellphone number linked to your application. See our <NextLink href="/guides/lost-phone-number" className="text-primary-gold underline font-bold">lost phone number guide</NextLink> or contact SASSA on 0800 60 10 11 to ask how to update it. SASSA's WhatsApp service can assist with social-grant status and review enquiries, but use the SRD portal for your SRD monthly result and Pay Day.
              </p>
           </div>
 
@@ -439,13 +437,13 @@ export default function StatusCheckPage() {
              </div>
              <div className="space-y-4 p-8 bg-white dark:bg-gray-800 rounded-3xl shadow-sm border border-gray-100 dark:border-gray-700 hover:border-primary-gold/30 transition-colors">
                 <div className="w-14 h-14 bg-green-100 dark:bg-green-900/30 rounded-2xl flex items-center justify-center text-green-600 font-black text-2xl">02</div>
-                <h3 className="text-xl font-bold">WhatsApp Bot</h3>
-                <p className="text-sm text-gray-500 leading-relaxed"><strong>Best for:</strong> Quick, on-the-go updates. Save <strong>082 601 0111</strong>. It uses minimal data and provides an easy-to-read text summary of your current approval month and reference numbers.</p>
+                <h3 className="text-xl font-bold">SASSA WhatsApp Self-Service</h3>
+                <p className="text-sm text-gray-500 leading-relaxed"><strong>For:</strong> Social-grant application status, grant-review and proof-of-life enquiries. Send a message to <strong>082 601 0111</strong> and follow the official menu. For SRD monthly status and Pay Day, use the SRD portal.</p>
              </div>
              <div className="space-y-4 p-8 bg-white dark:bg-gray-800 rounded-3xl shadow-sm border border-gray-100 dark:border-gray-700 hover:border-primary-gold/30 transition-colors">
                 <div className="w-14 h-14 bg-orange-100 dark:bg-orange-900/30 rounded-2xl flex items-center justify-center text-orange-600 font-black text-2xl">03</div>
-                <h3 className="text-xl font-bold">USSD Interface</h3>
-                <p className="text-sm text-gray-500 leading-relaxed"><strong>Best for:</strong> Users without smartphones or data. Completely free to use on any network within South Africa by dialing <strong>*120*69277#</strong> from your keypad. (The separate code <strong>*120*3210#</strong> connects you to the Postbank grant balance service.)</p>
+                <h3 className="text-xl font-bold">SASSA Helpline</h3>
+                <p className="text-sm text-gray-500 leading-relaxed"><strong>For:</strong> General grant, payment-date, application and fraud enquiries. Call SASSA on <strong>0800 60 10 11</strong>. Calls from mobile phones may incur network charges; check with your provider.</p>
              </div>
           </div>
         </section>
@@ -465,15 +463,15 @@ export default function StatusCheckPage() {
             </div>
             <div className="p-8 bg-white dark:bg-gray-800 rounded-3xl shadow-sm border border-gray-100 dark:border-gray-700">
               <p className="font-bold text-blue-600 text-xl mb-4 flex items-center gap-2"><FaSearch /> PENDING</p>
-              <p className="text-gray-500 leading-relaxed">SASSA is still verifying your details against SARS, UIF, and commercial bank databases. For {currentMonthYear}, verification cycles typically peak between the 15th and 25th of the month.</p>
+              <p className="text-gray-500 leading-relaxed">Pending means a final decision for that month is not yet displayed. The status alone does not identify the exact reason or provide a guaranteed decision date. Check the official portal for any instruction or updated result.</p>
             </div>
             <div className="p-8 bg-white dark:bg-gray-800 rounded-3xl shadow-sm border border-gray-100 dark:border-gray-700">
               <p className="font-bold text-red-600 text-xl mb-4 flex items-center gap-2"><FaExclamationTriangle /> DECLINED</p>
-              <p className="text-gray-500 leading-relaxed">Your application was rejected for the month. You have 90 days (though 30 is recommended) to lodge an appeal via the <NextLink href="/guides/appeal-guide" className="text-primary-gold underline font-bold">official ITSAA portal</NextLink>.</p>
+              <p className="text-gray-500 leading-relaxed">Your application was declined for that month. Read the reason shown on the official portal and check the appeal option and deadline for that month. See our <NextLink href="/guides/appeal-guide" className="text-primary-gold underline font-bold">appeal guide</NextLink>.</p>
             </div>
             <div className="p-8 bg-white dark:bg-gray-800 rounded-3xl shadow-sm border border-gray-100 dark:border-gray-700">
               <p className="font-bold text-orange-600 text-xl mb-4 flex items-center gap-2"><FaPhoneAlt /> BANK DETAILS PENDING</p>
-              <p className="text-gray-500 leading-relaxed">Approved in principle, but SASSA does not have valid banking info. Update your details on the <NextLink href="/guides/bank-details-pending-fix" className="text-primary-gold underline font-bold">SRD banking portal</NextLink> immediately to avoid missing the {currentMonthYear.split(" ")[0]} cutoff.</p>
+              <p className="text-gray-500 leading-relaxed">This message indicates that SASSA has not completed or confirmed the banking details needed for payment. Open the official SRD portal and follow the banking-details instructions shown for your application. Never share an OTP or banking PIN with anyone.</p>
             </div>
           </div>
 
@@ -483,25 +481,25 @@ export default function StatusCheckPage() {
                 <div className="space-y-2">
                    <p className="font-black text-primary-gold">1. Alternative Income Source Identified</p>
                    <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                      This remains the #1 reason for declines. SASSA's algorithm monitors all bank accounts linked to your 13-digit ID. If more than <strong>R624</strong> flows into these accounts (from any source including family gifts or informal trade), the system assumes you have sufficient means for social support.
+                      Do not assume that a specific deposit or transfer automatically explains a decline. Read the exact reason shown on the official SRD portal and check the current eligibility rules published by SASSA.
                    </p>
                 </div>
                 <div className="space-y-2">
                    <p className="font-black text-primary-gold">2. UIF Registered</p>
                    <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                      If you have ever been formally employed, your details are likely in the Unemployment Insurance Fund database. Even if you are no longer receiving UIF payments, an active "registered" status can trigger a decline. You must provide a clearance letter during your appeal.
+                      If the portal shows a UIF-related reason, check your UIF record and the explanation provided by SASSA. Do not assume that past employment alone explains the result. Follow the appeal instructions for the affected month if you believe the record is incorrect.
                    </p>
                 </div>
                 <div className="space-y-2">
                    <p className="font-black text-primary-gold">3. NSFAS Registered</p>
                    <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                      Current students receiving National Student Financial Aid Scheme (NSFAS) support are ineligible for the SRD R370 grant. If you have finished your studies but are still being declined, you need to contact NSFAS to update your status to "Completed" or "Inactive."
+                      If the portal shows an NSFAS-related reason, check your current NSFAS record and follow the instructions for correcting inaccurate information. Read the decline reason carefully before deciding what action to take.
                    </p>
                 </div>
                 <div className="space-y-2">
                    <p className="font-black text-primary-gold">4. Identity Verification Failed</p>
                    <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                      Usually caused by a mismatch between the name on your SASSA application and the record at Home Affairs. Common issues include using a nickname, omitting a middle name, or a typo in the ID number. This can often be fixed via the 'Request Names and Surname Update' tool on the SRD website.
+                      If the portal shows an identity-verification reason, compare your application details with your official identity record and follow the correction or verification steps shown on the official SRD portal. Do not send identity documents to unofficial helpers.
                    </p>
                 </div>
              </div>
@@ -509,74 +507,28 @@ export default function StatusCheckPage() {
         </section>
 
         <section className="space-y-8">
-           <h2 className="text-4xl font-black">Step-by-Step: Solving Biometric Verification (eKYC)</h2>
-           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-             SASSA has expanded the use of biometric identity verification (Electronic Know Your Customer - eKYC) to all "High Risk" applicants. If your status check results in a request for facial recognition, do not panic. Follow these precise instructions to clear your status.
-           </p>
-
-           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-              <div className="space-y-8">
-                 <div className="flex gap-6">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary-gold text-primary-black flex items-center justify-center font-black shadow-md">1</div>
-                    <div>
-                        <p className="font-bold text-xl mb-1">Receive Your Verification Link</p>
-                       <p className="text-sm text-gray-500 leading-relaxed">SASSA will send a unique, secure URL via SMS to the mobile number used during registration. This link is encrypted and typically expires within a few days of being generated.</p>
-                    </div>
-                 </div>
-                 <div className="flex gap-6">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary-gold text-primary-black flex items-center justify-center font-black shadow-md">2</div>
-                    <div>
-                       <p className="font-bold text-xl mb-1">Environmental Setup</p>
-                       <p className="text-sm text-gray-500 leading-relaxed">Find a quiet area with natural, indirect sunlight. Avoid harsh shadows on your face. Use a plain, light-colored background (like a white wall) to help the AI isolate your features correctly.</p>
-                    </div>
-                 </div>
-                 <div className="flex gap-6">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary-gold text-primary-black flex items-center justify-center font-black shadow-md">3</div>
-                    <div>
-                       <p className="font-bold text-xl mb-1">Liveness Interaction</p>
-                       <p className="text-sm text-gray-500 leading-relaxed">The system will ask you to perform simple actions: blink twice, move your head slowly from left to right, or follow a prompt on screen. This "Liveness Detection" prevents fraudsters from using photographs or pre-recorded videos.</p>
-                    </div>
-                 </div>
-                 <div className="flex gap-6">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary-gold text-primary-black flex items-center justify-center font-black shadow-md">4</div>
-                    <div>
-                       <p className="font-bold text-xl mb-1">Confirmation Receipt</p>
-                       <p className="text-sm text-gray-500 leading-relaxed">Once successful, you will see a 'Verification Complete' screen. Your status on the portal will update from 'Biometric Pending' to 'Pending Approval' within 24-48 hours.</p>
-                    </div>
-                 </div>
-              </div>
-              <div className="space-y-6">
-                <Card className="p-10 bg-red-50 dark:bg-red-900/10 rounded-[2rem] border-none shadow-sm">
-                   <h3 className="font-black text-red-900 dark:text-red-400 text-xl mb-4 flex items-center gap-2"><FaExclamationTriangle /> Common Biometric Failures</h3>
-                   <ul className="text-sm text-red-800 dark:text-red-300 space-y-4">
-                      <li className="flex gap-3">
-                         <span className="w-1.5 h-1.5 bg-red-400 rounded-full mt-1.5 flex-shrink-0"></span>
-                         <p><strong>Low Lighting:</strong> Shadows across the eyes prevent the AI from mapping your iris correctly.</p>
-                      </li>
-                      <li className="flex gap-3">
-                         <span className="w-1.5 h-1.5 bg-red-400 rounded-full mt-1.5 flex-shrink-0"></span>
-                         <p><strong>Dirty Lens:</strong> Smudges on the front camera cause "blur errors," resulting in an automatic failure.</p>
-                      </li>
-                      <li className="flex gap-3">
-                         <span className="w-1.5 h-1.5 bg-red-400 rounded-full mt-1.5 flex-shrink-0"></span>
-                         <p><strong>Network Drop:</strong> If your internet disconnects during the upload, you must restart the process via a new link.</p>
-                      </li>
-                   </ul>
-                </Card>
-                <div className="p-8 bg-blue-50 dark:bg-blue-900/10 rounded-[2.5rem] border border-blue-100 dark:border-blue-800">
-                   <h3 className="font-bold text-blue-900 dark:text-blue-400 mb-4">Why am I being flagged?</h3>
-                   <p className="text-sm text-blue-800 dark:text-blue-300 leading-relaxed">
-                     SASSA's integrity system triggers eKYC if:
-                   </p>
-<ul className="text-sm text-blue-800 dark:text-blue-300 mt-2 space-y-2 list-disc pl-4">
-                       <li>You recently changed your mobile number or banking details.</li>
-                       <li>Multiple applications were linked to your specific bank account.</li>
-                       <li>Your ID may have been flagged by SASSA's internal fraud detection system.</li>
-                    </ul>
-                </div>
-              </div>
-           </div>
-        </section>
+  <h2 className="text-4xl font-black">If SASSA Requests Identity or Biometric Verification</h2>
+  <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+    Not every beneficiary is asked to complete the same verification steps. If your SRD status or an official SASSA message asks you to verify your identity, follow the instructions shown for your own application.
+  </p>
+  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">1. Verify the request</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Open the official SRD portal directly or contact SASSA using its published contact details if you are unsure whether a message is genuine.</p>
+    </Card>
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">2. Follow the displayed steps</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Use the official instructions for your case. Requirements may differ, so do not rely on a generic video, forwarded link or another beneficiary's process.</p>
+    </Card>
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">3. Protect your information</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Never share your OTP, PIN, password, banking login or verification link with another person. SASSA Help Hub cannot complete identity checks on your behalf.</p>
+    </Card>
+  </div>
+  <p className="text-sm text-gray-500 dark:text-gray-400">
+    If verification fails or you cannot complete the requested step, contact SASSA on 0800 60 10 11 or use the official portal to check the instructions for your application. Do not pay anyone to complete verification for you.
+  </p>
+</section>
 
 <section className="space-y-8">
            <h2 className="text-4xl font-black">{currentMonthYear} Payment Dates & Schedule</h2>
@@ -616,7 +568,7 @@ export default function StatusCheckPage() {
                       <p>Remember these three critical factors regarding your payment:</p>
                       <ul>
                          <li><strong>Batching:</strong> Not everyone is paid on the same day. If your application is approved late, you might only see funds later in the window.</li>
-                         <li><strong>Bank Reflection:</strong> Once your status shows a "Pay Day" date, it usually takes 1 to 3 business days for the South African banking system to reflect the balance in your account.</li>
+                         <li><strong>Bank Reflection:</strong> The time for funds to become available can vary by payment method and provider. Check your bank or payment provider if the money has not arrived, and contact SASSA if the payment remains unresolved.</li>
                          <li><strong>SMS Confirmation:</strong> If you collect your grant at retail points (Pick n Pay, Boxer, Shoprite, Checkers), <strong>do not go to the store</strong> until you have received the payment SMS containing your collection code.</li>
                       </ul>
                    </div>
@@ -657,50 +609,28 @@ export default function StatusCheckPage() {
           </div>
         </section>
 
-        <section className="space-y-12">
-<h2 className="text-4xl font-black">The "Means Test" Deep Dive: How SASSA Audits Your Finances</h2>
-           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              If you've ever seen your status suddenly flip from "Approved" to "Declined" without warning, the means test is probably why. Let's break down how it actually works.
-           </p>
+        <section className="space-y-8">
+  <h2 className="text-4xl font-black">Understanding an SRD Decline</h2>
+  <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+    A declined result should be read together with the reason shown for that specific month. Do not rely on social-media claims about a single deposit, bank balance or database entry as the explanation for your result.
+  </p>
+  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">Read the exact reason</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Open the official SRD portal and check the decline reason displayed for the affected month. Different reasons require different next steps.</p>
+    </Card>
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">Check the current rule</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Use SASSA's current published eligibility rules. Thresholds and requirements can change, so avoid relying on old amounts or unsupported online explanations.</p>
+    </Card>
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">Act for that month</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">If you believe the decision is wrong, check the appeal option and deadline for that month. Our <NextLink href="/guides/appeal-guide" className="text-primary-gold underline font-bold">appeal guide</NextLink> explains the process.</p>
+    </Card>
+  </div>
+</section>
 
-           <div className="prose prose-lg dark:prose-invert max-w-none">
-              <p>
-                SASSA follows the Social Assistance Act — the SRD R370 grant is meant for people with <strong>very little to no income</strong>. The current cutoff is <strong>R624 per month</strong>. Go over that, and the system flags you.
-              </p>
-              <h3>What the Automated Check Actually Looks At</h3>
-              <p>
-                Through SASSA's data-sharing agreements with major South African banks, their systems perform automated lookups against your 13-digit ID number. Based on publicly available information and beneficiary reports, this audit looks at:
-              </p>
-              <ul>
-                <li><strong>Total Monthly Credits:</strong> Every single cent that enters your account is counted. This includes salary, gifts, airtime transfers, and even interest earned.</li>
-                <li><strong>Cross-Department Sync:</strong> The system checks your ID against the SARS payroll database. If you have an active IRP5 or are registered for PAYE, your application will be flagged.</li>
-                <li><strong>Property Ownership:</strong> While rare for SRD applicants, ownership of high-value assets can also trigger a means test failure.</li>
-              </ul>
-           </div>
-
-           <div className="p-10 border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-[2rem] bg-gray-50/50 dark:bg-gray-900/50">
-              <h3 className="text-2xl font-black mb-6 text-center">3 Actionable Steps to Protect Your {currentMonthYear} Eligibility</h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                 <div className="text-center space-y-3">
-                    <div className="mx-auto w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center text-green-600"><FaCheckCircle className="text-2xl" /></div>
-                    <p className="font-bold">Account Isolation</p>
-                    <p className="text-sm text-gray-500">Do not allow friends or family to use your bank account for their transfers. SASSA cannot distinguish between a "loan" and "income."</p>
-                 </div>
-                 <div className="text-center space-y-3">
-                    <div className="mx-auto w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center text-green-600"><FaCheckCircle className="text-2xl" /></div>
-                    <p className="font-bold">Close Dormant Accounts</p>
-                    <p className="text-sm text-gray-500">If you have old accounts with small balances, close them. SASSA audits the <em>total</em> balance across all accounts linked to your ID.</p>
-                 </div>
-                 <div className="text-center space-y-3">
-                    <div className="mx-auto w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center text-green-600"><FaCheckCircle className="text-2xl" /></div>
-                    <p className="font-bold">Monitor Informal Pay</p>
-                    <p className="text-sm text-gray-500">If you engage in informal trade (e.g., selling goods), ensure your total monthly income remains below the R624 threshold.</p>
-                 </div>
-              </div>
-           </div>
-        </section>
-
-        <section className="space-y-12">
+<section className="space-y-12">
 <h2 className="text-4xl font-black">Declined? Here's How to Appeal in {currentYear}</h2>
            <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               Getting a "Declined" status is frustrating, but it's not the end. Many applicants successfully overturn their rejections through the appeals process.
