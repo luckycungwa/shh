@@ -244,11 +244,9 @@ export default function StatusCheckPage() {
                      </div>
                      <p className="text-center text-xs text-gray-500 dark:text-gray-400">
                         Step-by-step help:{" "}
-                        <NextLink href="/guides/ussd-codes" className="underline hover:text-primary-gold">USSD codes (no data needed)</NextLink>
+                        <NextLink href="/guides/sassa-whatsapp" className="underline hover:text-primary-gold">SASSA WhatsApp self-service guide</NextLink>
                         {" · "}
-                        <NextLink href="/guides/sassa-whatsapp" className="underline hover:text-primary-gold">WhatsApp guide</NextLink>
-                        {" · "}
-                        <NextLink href="/guides/moya-app-sassa" className="underline hover:text-primary-gold">Moya app guide (third-party app)</NextLink>
+                        <NextLink href="/tools/status-explorer" className="underline hover:text-primary-gold">Status Meaning Explorer</NextLink>
                      </p>
                   </div>
               </CardBody>
@@ -509,74 +507,28 @@ export default function StatusCheckPage() {
         </section>
 
         <section className="space-y-8">
-           <h2 className="text-4xl font-black">Step-by-Step: Solving Biometric Verification (eKYC)</h2>
-           <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-             SASSA has expanded the use of biometric identity verification (Electronic Know Your Customer - eKYC) to all "High Risk" applicants. If your status check results in a request for facial recognition, do not panic. Follow these precise instructions to clear your status.
-           </p>
-
-           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-              <div className="space-y-8">
-                 <div className="flex gap-6">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary-gold text-primary-black flex items-center justify-center font-black shadow-md">1</div>
-                    <div>
-                        <p className="font-bold text-xl mb-1">Receive Your Verification Link</p>
-                       <p className="text-sm text-gray-500 leading-relaxed">If SASSA asks you to complete verification, follow the deadline and instructions stated in the official message or portal. Do not assume every verification link has the same expiry period.</p>
-                    </div>
-                 </div>
-                 <div className="flex gap-6">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary-gold text-primary-black flex items-center justify-center font-black shadow-md">2</div>
-                    <div>
-                       <p className="font-bold text-xl mb-1">Environmental Setup</p>
-                       <p className="text-sm text-gray-500 leading-relaxed">Find a quiet area with natural, indirect sunlight. Avoid harsh shadows on your face. Use a plain, light-colored background (like a white wall) to help the AI isolate your features correctly.</p>
-                    </div>
-                 </div>
-                 <div className="flex gap-6">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary-gold text-primary-black flex items-center justify-center font-black shadow-md">3</div>
-                    <div>
-                       <p className="font-bold text-xl mb-1">Liveness Interaction</p>
-                       <p className="text-sm text-gray-500 leading-relaxed">The system will ask you to perform simple actions: blink twice, move your head slowly from left to right, or follow a prompt on screen. This "Liveness Detection" prevents fraudsters from using photographs or pre-recorded videos.</p>
-                    </div>
-                 </div>
-                 <div className="flex gap-6">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary-gold text-primary-black flex items-center justify-center font-black shadow-md">4</div>
-                    <div>
-                       <p className="font-bold text-xl mb-1">Confirmation Receipt</p>
-                       <p className="text-sm text-gray-500 leading-relaxed">Once successful, you will see a 'Verification Complete' screen. Your status on the portal will update from 'Biometric Pending' to 'Pending Approval' within 24-48 hours.</p>
-                    </div>
-                 </div>
-              </div>
-              <div className="space-y-6">
-                <Card className="p-10 bg-red-50 dark:bg-red-900/10 rounded-[2rem] border-none shadow-sm">
-                   <h3 className="font-black text-red-900 dark:text-red-400 text-xl mb-4 flex items-center gap-2"><FaExclamationTriangle /> Common Biometric Failures</h3>
-                   <ul className="text-sm text-red-800 dark:text-red-300 space-y-4">
-                      <li className="flex gap-3">
-                         <span className="w-1.5 h-1.5 bg-red-400 rounded-full mt-1.5 flex-shrink-0"></span>
-                         <p><strong>Low Lighting:</strong> Shadows across the eyes prevent the AI from mapping your iris correctly.</p>
-                      </li>
-                      <li className="flex gap-3">
-                         <span className="w-1.5 h-1.5 bg-red-400 rounded-full mt-1.5 flex-shrink-0"></span>
-                         <p><strong>Dirty Lens:</strong> Smudges on the front camera cause "blur errors," resulting in an automatic failure.</p>
-                      </li>
-                      <li className="flex gap-3">
-                         <span className="w-1.5 h-1.5 bg-red-400 rounded-full mt-1.5 flex-shrink-0"></span>
-                         <p><strong>Network Drop:</strong> If your internet disconnects during the upload, you must restart the process via a new link.</p>
-                      </li>
-                   </ul>
-                </Card>
-                <div className="p-8 bg-blue-50 dark:bg-blue-900/10 rounded-[2.5rem] border border-blue-100 dark:border-blue-800">
-                   <h3 className="font-bold text-blue-900 dark:text-blue-400 mb-4">Why am I being flagged?</h3>
-                   <p className="text-sm text-blue-800 dark:text-blue-300 leading-relaxed">
-                     SASSA's integrity system triggers eKYC if:
-                   </p>
-<ul className="text-sm text-blue-800 dark:text-blue-300 mt-2 space-y-2 list-disc pl-4">
-                       <li>You recently changed your mobile number or banking details.</li>
-                       <li>Multiple applications were linked to your specific bank account.</li>
-                       <li>Your ID may have been flagged by SASSA's internal fraud detection system.</li>
-                    </ul>
-                </div>
-              </div>
-           </div>
-        </section>
+  <h2 className="text-4xl font-black">If SASSA Requests Identity or Biometric Verification</h2>
+  <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+    Not every beneficiary is asked to complete the same verification steps. If your SRD status or an official SASSA message asks you to verify your identity, follow the instructions shown for your own application.
+  </p>
+  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">1. Verify the request</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Open the official SRD portal directly or contact SASSA using its published contact details if you are unsure whether a message is genuine.</p>
+    </Card>
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">2. Follow the displayed steps</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Use the official instructions for your case. Requirements may differ, so do not rely on a generic video, forwarded link or another beneficiary's process.</p>
+    </Card>
+    <Card className="p-8 border-none shadow-sm bg-gray-50 dark:bg-gray-900 rounded-[2rem]">
+      <h3 className="text-xl font-bold mb-3">3. Protect your information</h3>
+      <p className="text-sm text-gray-500 leading-relaxed">Never share your OTP, PIN, password, banking login or verification link with another person. SASSA Help Hub cannot complete identity checks on your behalf.</p>
+    </Card>
+  </div>
+  <p className="text-sm text-gray-500 dark:text-gray-400">
+    If verification fails or you cannot complete the requested step, contact SASSA on 0800 60 10 11 or use the official portal to check the instructions for your application. Do not pay anyone to complete verification for you.
+  </p>
+</section>
 
 <section className="space-y-8">
            <h2 className="text-4xl font-black">{currentMonthYear} Payment Dates & Schedule</h2>
