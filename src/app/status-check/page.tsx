@@ -84,11 +84,11 @@ export default function StatusCheckPage() {
   const fullFaqData = [
     {
       q: "Is the R350 grant the same as the SRD R370 grant?",
-      a: "Yes. The grant introduced in 2020 as R350 is now R370, and the old name stuck. There is no separate R350 grant and no separate application — check the same SRD status at srd.sassa.gov.za, USSD (*120*69277#) or WhatsApp. Anyone charging a fee for an 'R350' application, or promising a separate R350 payout, is running a scam."
+      a: "The SRD grant was previously widely known as the R350 grant and is now paid at R370. It is the same grant, not a separate R350 application. Check the current grant information and your own application on the official SRD portal at srd.sassa.gov.za. SASSA services are free; be cautious of anyone charging a fee or promising a separate payout."
     },
     {
       q: "How long does SASSA status check take?",
-      a: "The online check is instant. Once you enter your details on the official portal, the results for the current and previous months should appear within seconds."
+      a: "The official portal displays the status information available for your application. Loading times can vary, especially when the service is busy; follow the instructions shown on the portal."
     },
     {
       q: "Why is my SASSA status still pending after 2 months?",
@@ -96,11 +96,11 @@ export default function StatusCheckPage() {
     },
     {
       q: "Can I check my status without a phone number?",
-      a: "The official SRD portal asks for the cellphone number linked to your application as well as your ID number. If you no longer have access to that number, use SASSA’s official contact channels to ask how to update it. See our <a href='/guides/lost-phone-number'>lost phone number guide</a> for general guidance. Do not give your ID or account details to an unofficial helper."
+      a: "The official SRD portal asks for the cellphone number linked to your application as well as your ID number. If you no longer have access to that number, use SASSA’s official contact channels to ask how to update it. See our lost phone number guide at /guides/lost-phone-number for general guidance. Do not give your ID or account details to an unofficial helper."
     },
     {
       q: "Can I check my SASSA status with only my ID number?",
-      a: "For an SRD status check, use the official <a href='https://srd.sassa.gov.za'>SRD portal</a> and follow the details requested there. If you have lost access to your registered cellphone number, contact SASSA through its official channels for the current update process. Avoid third-party websites that promise an ID-only check or ask you to disclose personal information."
+      a: "For an SRD status check, use the official SRD portal at srd.sassa.gov.za and follow the details requested there. If you have lost access to your registered cellphone number, contact SASSA through its official channels for the current update process. Avoid third-party websites that promise an ID-only check or ask you to disclose personal information."
     },
     {
       q: "Why is my SASSA status not updating / stuck on the same status?",
@@ -108,7 +108,7 @@ export default function StatusCheckPage() {
     },
     {
       q: "What does 'Pay Day' mean on my SASSA status?",
-      a: "'Pay Day' is the personal payment date displayed for your application. 'Approved' confirms approval for that month, but it does not by itself confirm when the money will be available. If no Pay Day appears yet, keep checking the official portal for an update. Bank and payment-provider processing can vary. See our <a href='/status/approved'>Approved status guide</a> for next steps."
+      a: "'Pay Day' is the personal payment date displayed for your application. 'Approved' confirms approval for that month, but it does not by itself confirm when the money will be available. If no Pay Day appears yet, keep checking the official portal for an update. Bank and payment-provider processing can vary. See our Approved status guide at /status/approved for next steps."
     },
     {
       q: "The SRD portal is not working — how else can I check my status?",
@@ -116,7 +116,7 @@ export default function StatusCheckPage() {
     },
     {
       q: "What is my SASSA reference number and where do I find it?",
-      a: "Your reference number is the application/reference ID that appears on your status check and in your SMS updates. It is shown on the official SRD portal after you log in with your ID and phone number, and in the status-check SMS or WhatsApp replies. Keep it handy when contacting SASSA on 0800 60 10 11 — it helps agents find your file faster."
+      a: "Your reference or application number is an identifier associated with your application. Keep any reference shown on the official portal or in SASSA correspondence, and provide it when contacting SASSA through an official channel."
     },
     {
       q: `Does the SRD grant increase in ${currentYear}?`,
@@ -124,11 +124,11 @@ export default function StatusCheckPage() {
     },
     {
       q: "Why did my status change from 'Approved' to 'Declined'?",
-      a: "SASSA re-evaluates applications every single month. If you received a payment or a deposit in your bank account that put you over the R624 income threshold, your status for that specific month will be updated to Declined."
+      a: "SRD applications are assessed for each month. A change in status can have different causes, so do not assume that a particular deposit automatically caused a decline. Read the exact reason shown on the official portal and check the current eligibility rules published by SASSA."
     },
     {
       q: "What does 'Approved' but no Pay Day mean?",
-      a: "It means your application is approved for that month, but a personal payment date is not displayed yet. Approval and Pay Day are separate status details. Keep checking the official portal for your date. If the date remains missing or you need help with your record, contact SASSA through its official channels. See our <a href='/status/approved'>Approved status guide</a> and <a href='/guides/missing-grant-payment-guide'>missing grant payment guide</a>."
+      a: "It means your application is approved for that month, but a personal payment date is not displayed yet. Approval and Pay Day are separate status details. Keep checking the official portal for your date. If the date remains missing or you need help with your record, contact SASSA through its official channels. See our Approved status guide at /status/approved and missing grant payment guide at /guides/missing-grant-payment-guide."
     },
     {
       q: "What does 'Bank Details Pending' mean?",
@@ -136,15 +136,15 @@ export default function StatusCheckPage() {
     },
     {
       q: "My Pay Day is today but I have not received my money — why?",
-      a: "Pay Day is the payment date shown for your application; it does not guarantee that funds will appear in your account at that exact moment. Processing times can vary by payment method and provider. If you collect through a retailer or cash-send service, follow the official payment instructions and wait for any required confirmation before travelling. If your payment is still missing, use our <a href='/guides/missing-grant-payment-guide'>missing grant payment guide</a> and contact the relevant provider or SASSA."
+      a: "Pay Day is the payment date shown for your application; it does not guarantee that funds will appear in your account at that exact moment. Processing times can vary by payment method and provider. If you collect through a retailer or cash-send service, follow the official payment instructions and wait for any required confirmation before travelling. If your payment is still missing, use our missing grant payment guide at /guides/missing-grant-payment-guide and contact the relevant provider or SASSA."
     },
     {
       q: "My Pay Day date changed or disappeared — what happened?",
-      a: "SASSA has not published an official explanation for changing Pay Days. Based on beneficiary reports, dates can shift or disappear when an application is moved to another payment batch or flagged for additional verification. Check your status again after the 15th of the month, when updates are most reliable. If your Pay Day stays missing, contact SASSA on 0800 60 10 11 with your reference number."
+      a: "A Pay Day can change or stop appearing when the information displayed for an application is updated. The status page does not always explain why a date changed. Check the official portal for the latest result and contact SASSA if you need an explanation for your specific record."
     },
     {
       q: "I was approved last month but declined this month — why?",
-      a: "SRD applications are assessed for each month. A previous approval does not guarantee approval for a later month. Read the exact decline reason shown on the official portal rather than assuming what caused it. If you believe the decision is incorrect, check the appeal option and deadline for that month. See our <a href='/guides/appeal-guide'>appeal guide</a>."
+      a: "SRD applications are assessed for each month. A previous approval does not guarantee approval for a later month. Read the exact decline reason shown on the official portal rather than assuming what caused it. If you believe the decision is incorrect, check the appeal option and deadline for that month. See our appeal guide at /guides/appeal-guide."
     },
     {
       q: "I have not received any SMS from SASSA — is that a problem?",
