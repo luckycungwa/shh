@@ -1,15 +1,16 @@
 import React from "react";
 import type { Metadata } from "next";
 import { LinkButton, Card, CardBody, Divider, Chip } from "@/components/ui/nextui";
-import { FaUserShield, FaExternalLinkAlt, FaExclamationTriangle, FaPhoneAlt, FaMobileAlt, FaCheckCircle, FaSearch, FaCalendarAlt } from "react-icons/fa";
+import { FaUserShield, FaExclamationTriangle, FaPhoneAlt, FaMobileAlt, FaCheckCircle, FaSearch, FaCalendarAlt } from "react-icons/fa";
 import NextLink from "next/link";
 import JsonLd from "../../components/JsonLd";
 import { buildMetadata } from "../../lib/seo";
-import { getCurrentMonthYearKey, getCurrentYearString } from "../../lib/config";
+import { AUTHOR_CONFIG, getCurrentMonthYearKey, getCurrentYearString } from "../../lib/config";
 import { breadcrumbSchema } from "../../lib/schema";
 import { readForecast, srdDisplay } from "../../lib/payment-schedule";
 import OfficialStatusCheck from "../../components/OfficialStatusCheck";
 import NextStepCard from "../../components/affiliate/NextStepCard";
+import EditorialMeta from "../../components/EditorialMeta";
 
 export const revalidate = 900;
 
@@ -54,33 +55,10 @@ export default function StatusCheckPage() {
       ]
     : [];
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": `How to Check SASSA Status ${currentMonthYear}`,
-    "description": `Step-by-step guide on how to check your SASSA SRD R370 grant status online for ${currentMonthYear}.`,
-    "step": [
-      {
-        "@type": "HowToStep",
-        "position": 1,
-        "name": "Visit the SRD Portal",
-        "text": "Go to srd.sassa.gov.za on your browser."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 2,
-        "name": "Enter ID Number",
-        "text": "Provide your 13-digit South African Identity Number."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 3,
-        "name": "Enter Phone Number",
-        "text": "Enter the mobile number you used during registration."
-      }
-    ]
-  };
-
+  // HowTo structured data is intentionally not emitted. Google retired HowTo
+  // rich results in September 2023, so the markup cannot produce a SERP feature
+  // and only adds unverified structure to the money page. The same steps remain
+  // visible in the page body, which is what actually helps readers.
   const fullFaqData = [
     {
       q: "Is the R350 grant the same as the SRD R370 grant?",
@@ -165,12 +143,8 @@ export default function StatusCheckPage() {
     }))
   };
 
-  const prevMonth = new Date(new Date().setMonth(new Date().getMonth() - 1));
-  const prevMonthLabel = prevMonth.toLocaleDateString("en-ZA", { month: "long", year: "numeric" });
-
   return (
     <div className="max-w-7xl mx-auto px-6 py-16">
-      <JsonLd data={jsonLd} />
       <JsonLd data={faqJsonLd} />
       <JsonLd data={breadcrumbSchema([
         { name: "Home", slug: "/" },
@@ -185,6 +159,14 @@ export default function StatusCheckPage() {
         <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
           Verify your SRD R370 grant approval and payment dates using official channels. Get instant updates for {currentMonthYear}.
         </p>
+        {schedule?.governance?.lastVerified && (
+          <div className="flex justify-center">
+            <EditorialMeta
+              lastVerified={schedule.governance.lastVerified}
+              author={AUTHOR_CONFIG.name}
+            />
+          </div>
+        )}
       </header>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-16">

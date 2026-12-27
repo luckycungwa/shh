@@ -49,14 +49,37 @@ Set these in the hCode dashboard (not in the repo):
 - Optionally `NEXT_PUBLIC_BUILD_COMMIT_SHA`; hCode's `SOURCE_COMMIT` is picked
   up automatically by `/api/deployment-status`.
 
-## Custom domain (later)
+## Custom domain — live on hCode
 
-When you are ready to move `sassahelphub.co.za` to hCode:
+`www.sassahelphub.co.za` is served by hCode in production. Confirmed 12 Dec 2026:
 
-1. Point `www` at the hCode app (CNAME) and the apex at it (ALIAS/A, or redirect
-   at the CDN).
-2. Make sure the TLS certificate covers both the apex and `www`.
-3. The middleware handles apex → `www`; nothing else changes.
+| Record | Points at | Notes |
+| --- | --- | --- |
+| `www` CNAME | `connect.hcode.site` | Fronted by Cloudflare, so the public `www` reaches hCode through Cloudflare |
+| apex `A` | `169.239.181.134` | Host Africa IP, served by Caddy, **not** Cloudflare-proxied |
+
+The apex and `www` therefore take different network paths. It works — the apex
+301s to `www` via `src/middleware.ts` — but it is asymmetric and should not be
+changed casually. Keeping one consistent path is worth doing when there is a
+quiet window, not during an active ranking recovery.
+
+## Deployment identity
+
+`/api/deployment-status` returns `{"commit":"…"}`.
+
+`next.config.js` resolves the SHA in this order:
+
+1. `NEXT_PUBLIC_BUILD_COMMIT_SHA`
+2. `SOURCE_COMMIT` / `GIT_COMMIT` (hCode/Coolify)
+3. `git rev-parse --short HEAD` from the build checkout
+4. empty, which returns `503`
+
+Step 3 was added on 12 Dec 2026 because hCode did not export a commit variable,
+so the endpoint answered `503` and production could not be identified. With the
+git fallback it answers `200` without any dashboard configuration. If a build
+runs from a source tarball with no `.git`, step 4 applies and the endpoint will
+`503` again — set `NEXT_PUBLIC_BUILD_COMMIT_SHA` in the hCode dashboard in that
+case.
 
 ## Health check
 
@@ -65,4 +88,4 @@ curl -I https://sassa-help-hub.hcode.site/
 ```
 
 Expect `200` with no `Location:` header for the platform host.
-`/api/deployment-status` returns `{"commit":"..."}` once the commit env var is set.
+`/api/deployment-status` returns `{"commit":"..."}` — see "Deployment identity".

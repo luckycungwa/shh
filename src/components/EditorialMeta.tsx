@@ -1,6 +1,7 @@
 import React from "react";
 import { FaUserEdit, FaCalendarCheck } from "react-icons/fa";
 import NextLink from "next/link";
+import { formatLongDate } from "../lib/date-format";
 
 interface EditorialMetaProps {
   lastVerified: string;
@@ -22,7 +23,7 @@ export default function EditorialMeta({ lastVerified, author = "Lucky Cungwa" }:
       <div className="flex items-center gap-2">
         <FaCalendarCheck className="text-primary-gold" />
         <span>Updated:{" "}
-          <strong className="text-gray-900 dark:text-white">{lastVerified}</strong>
+          <strong className="text-gray-900 dark:text-white">{formatLongDate(lastVerified)}</strong>
         </span>
       </div>
     </div>

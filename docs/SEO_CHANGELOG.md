@@ -775,3 +775,70 @@ characters; none over 160, none ending on a stopword or punctuation. Full before
   `*120*355#`, R370/R580/R2 400/R2 420, R624). No parcel value, no post-death repayment
   timeline, no stale Services Portal amounts.
 - `/status-check` **not touched**: last change 8 December, next pass 15 December.
+
+
+## 2026-12-12 — Recovery assessment: deprecated schema removed, byline/date on the money page, deployment identity fixed
+
+Owner supplied the GSC 28-day export (13 Nov – 10 Dec 2026) and confirmed the author
+(Lucky Cungwa) and hCode as the production host. Assessment:
+`docs/seo/2026-12-12-recovery-assessment.md`. No title, canonical, robots, URL or
+redirect changes on any money page — all four were verified byte-identical after the
+build.
+
+### 1. `/status-check` — deprecated `HowTo` JSON-LD removed
+
+Google retired HowTo rich results in September 2023, so the markup could not produce a
+SERP feature and only added unverified structure to the highest-value page. The same
+three steps stay visible in the body. `FAQPage` and `BreadcrumbList` untouched. Two dead
+locals (`FaExternalLinkAlt`, `prevMonthLabel`) removed in the same pass; the file now
+lints clean.
+
+### 2. `/status-check` — author byline and verification date added
+
+The money page carried no author attribution and no visible "last checked" date, while
+`/payment-calendar`, `/decline-reasons`, `/glossary`, `/sassa-offices` and
+`/status-check-permanent-grants` all had one. It now renders
+`Written by Lucky Cungwa | Updated: 9 December 2026`, sourced from
+`AUTHOR_CONFIG.name` and `schedule.governance.lastVerified` — the same governance date
+the payment calendar shows, so the two cannot disagree. Renders only when the current
+month has a governance block, so it can never print a guessed date.
+
+### 3. Dates render as prose, not database strings
+
+`src/lib/date-format.ts` (`formatLongDate`) converts `2026-12-09` → `9 December 2026`
+for `EditorialMeta` and `EditorialFooter`. ISO dates are parsed manually rather than via
+`new Date("2026-12-09")`, which treats a bare date as UTC midnight and can render the
+previous day. Non-ISO governance placeholders (`TBC`, `TBA`) pass through unchanged.
+
+### 4. Deployment identity — `/api/deployment-status` no longer returns 503
+
+hCode does not export a commit variable, so the endpoint answered `503` and production
+could not be identified, which makes any ranking change unattributable. `next.config.js`
+now falls back to `git rev-parse --short HEAD` from the build checkout. Verified against
+a local production server: `200 {"commit":"3308214"}`.
+
+### 5. `docs/DEPLOYMENT_NETLIFY.md` marked superseded
+
+It still claimed Netlify was the only supported deployment target, contradicting the
+live hCode setup and `docs/DEPLOYMENT_HCODE.md`. It is now headed "HISTORICAL,
+SUPERSEDED" with a pointer to `DEPLOYMENT_HCODE.md`; the incident history is kept.
+
+### Not changed, deliberately
+
+- `/payment-calendar` title — fixed 8 December, converting at 0.57% against 51% of all
+  impressions. Changing it again would destroy the attribution for that fix.
+- `/status-check` title/H1/description — converts at 8.47% at position 17.43. Frozen
+  until 15 December per `2026-12-09-decline-diagnosis.md`.
+- `/dates/*` titles — already differentiated from `/payment-calendar`; making them
+  compete for the head date phrase would split a signal the calendar wins at 8.86.
+- `AUTHOR_CONFIG.sameAs` — still `[]`. The owner confirmed the author's name but not any
+  profile URLs, and an invented or unverifiable `sameAs` is worse than none.
+
+### Checks
+
+- `npx tsc --noEmit` clean; `eslint .` 0 errors (81 pre-existing warnings);
+  `npm run validate:content` 0 errors (2 stale September/October governance warnings);
+  `npm run build` succeeds.
+- Rendered `/status-check` title, canonical and `robots` unchanged from the pre-change
+  build; byline renders `Written by Lucky Cungwa | Updated: 9 December 2026`.
+- `/payment-calendar` now renders `Updated: 9 December 2026` instead of `2026-12-09`.

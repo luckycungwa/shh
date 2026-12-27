@@ -1,15 +1,37 @@
+import { execSync } from "node:child_process";
+
+/**
+ * Resolve the commit this build was made from, so /api/deployment-status can
+ * prove what production is serving.
+ *
+ * The host env var is preferred (hCode/Coolify: SOURCE_COMMIT or GIT_COMMIT),
+ * but hCode does not reliably export one — which left the endpoint returning
+ * 503 and made it impossible to attribute a ranking change to a deploy. Falling
+ * back to the git checkout the build runs from removes that dependency.
+ */
+function resolveCommitSha() {
+  const fromEnv =
+    process.env.NEXT_PUBLIC_BUILD_COMMIT_SHA ||
+    process.env.SOURCE_COMMIT ||
+    process.env.GIT_COMMIT;
+  if (fromEnv) return fromEnv;
+  try {
+    return execSync("git rev-parse --short HEAD", {
+      stdio: ["ignore", "pipe", "ignore"],
+    })
+      .toString()
+      .trim();
+  } catch {
+    // Source tarball with no .git — leave it blank rather than fail the build.
+    return "";
+  }
+}
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  // Hosting platforms expose the deployed commit under different names
-  // (hCode/Coolify: SOURCE_COMMIT or GIT_COMMIT). Inline it so
-  // /api/deployment-status can prove which commit production is serving.
   env: {
-    NEXT_PUBLIC_BUILD_COMMIT_SHA:
-      process.env.NEXT_PUBLIC_BUILD_COMMIT_SHA ||
-      process.env.SOURCE_COMMIT ||
-      process.env.GIT_COMMIT ||
-      "",
+    NEXT_PUBLIC_BUILD_COMMIT_SHA: resolveCommitSha(),
   },
   images: {
     remotePatterns: [

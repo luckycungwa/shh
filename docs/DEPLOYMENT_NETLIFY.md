@@ -1,7 +1,19 @@
-# Deploying SASSA Help Hub on Netlify
+# Deploying SASSA Help Hub on Netlify — HISTORICAL, SUPERSEDED
 
-Netlify is the **only** supported deployment target. Vercel and Cloudflare
-configuration has been removed from the repository.
+> **Superseded 8 December 2026. Do not follow this document.**
+>
+> Production runs on **HostAfrica hCode**. Netlify is no longer used and no
+> Netlify configuration remains in the repository (`netlify.toml` and the
+> `@netlify/plugin-nextjs` dependency were removed; `next.config.js` no longer
+> reads `COMMIT_REF`). The current deployment guide is
+> [`DEPLOYMENT_HCODE.md`](./DEPLOYMENT_HCODE.md).
+>
+> This file is kept only as a record of the November–December hosting sequence
+> and the `404 DEPLOYMENT_NOT_FOUND` incident, so that the history of the
+> migrations is not lost. Nothing here describes the live setup.
+
+Netlify **was** the supported deployment target at the time of writing (December
+2026). Vercel and Cloudflare configuration had been removed from the repository.
 
 > **Status: resolved 3 December 2026.** The domain now uses Netlify DNS
 > (`dns1–dns4.p04.nsone.net`), the primary custom domain is
