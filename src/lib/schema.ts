@@ -150,21 +150,6 @@ export function breadcrumbSchema(items: Breadcrumb[]) {
   };
 }
 
-export function howToSchema(name: string, description: string, steps: { title: string; text: string }[]) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name,
-    description,
-    step: steps.map((s, i) => ({
-      "@type": "HowToStep",
-      position: i + 1,
-      name: s.title,
-      text: s.text,
-    })),
-  };
-}
-
 export function definedTermSchema(term: string, description: string) {
   return {
     "@context": "https://schema.org",

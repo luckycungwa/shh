@@ -7,7 +7,7 @@ import JsonLd from "../../../components/JsonLd";
 import EditorialFooter from "../../../components/EditorialFooter";
 import EditorialMeta from "../../../components/EditorialMeta";
 import AdNetworkLoader from "../../../components/AdNetworkLoader";
-import { articleSchema, breadcrumbSchema, howToSchema, faqPageSchema } from "../../../lib/schema";
+import { articleSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { resolveTemplates } from "../../../lib/canonical-facts";
 import EntityLinks from "../../../components/EntityLinks";
 import { clampTitle, clampDescription } from "../../../lib/seo";
@@ -74,13 +74,6 @@ export default async function DeclineReasonPage({ params: paramsPromise }: { par
         { name: "Declined", slug: "/status/declined" },
         { name: reason.decline_code, slug: `/decline-reason/${reason.slug}` },
       ])} />
-      {reason.how_to_fix?.length > 0 && (
-        <JsonLd data={howToSchema(
-          `How to fix a "${reason.decline_code}" SRD decline`,
-          reason.description,
-          reason.how_to_fix.map((s) => ({ title: s.step, text: s.detail })),
-        )} />
-      )}
       {reason.faqs && reason.faqs.length > 0 && (
         <JsonLd data={faqPageSchema(reason.faqs)} />
       )}

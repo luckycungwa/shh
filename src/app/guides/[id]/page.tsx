@@ -11,7 +11,7 @@ import AdNetworkLoader from "../../../components/AdNetworkLoader";
 import AffiliateCTA from "../../../components/affiliate/AffiliateCTA";
 import NextStepCard from "../../../components/affiliate/NextStepCard";
 import EntityLinks from "../../../components/EntityLinks";
-import { howToSchema, faqPageSchema, breadcrumbSchema } from "../../../lib/schema";
+import { articleSchema, faqPageSchema, breadcrumbSchema } from "../../../lib/schema";
 import { SITE_CONFIG } from "../../../lib/config";
 import { resolveTemplates } from "../../../lib/canonical-facts";
 import { type AffiliateVertical, ctaCopyFor, isAffiliateVertical } from "../../../lib/affiliate";
@@ -116,8 +116,12 @@ export default async function GuidePage({ params: paramsPromise }: { params: Pro
 
   return (
     <div className="max-w-5xl mx-auto px-6 py-12">
-      <JsonLd data={howToSchema(guide.title, resolveTemplates(guide.description),
-        guide.steps.map(s => ({ title: s.title, text: resolveTemplates(s.content) }))
+      <JsonLd data={articleSchema(
+        guide.title,
+        resolveTemplates(guide.description),
+        `/guides/${guide.id}`,
+        guide.author,
+        guide.lastUpdated,
       )} />
       {guide.faqs && guide.faqs.length > 0 && (
         <JsonLd data={faqPageSchema(guide.faqs.map(f => ({ q: resolveTemplates(f.q), a: resolveTemplates(f.a) })))} />

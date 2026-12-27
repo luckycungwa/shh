@@ -9,7 +9,7 @@ import EditorialMeta from "../../../components/EditorialMeta";
 import AdNetworkLoader from "../../../components/AdNetworkLoader";
 import NextStepCard from "../../../components/affiliate/NextStepCard";
 import EntityLinks from "../../../components/EntityLinks";
-import { articleSchema, breadcrumbSchema, faqPageSchema, howToSchema } from "../../../lib/schema";
+import { articleSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { nextStepsFor } from "../../../lib/entities";
 import { clampTitle, clampDescription } from "../../../lib/seo";
 import { getPublicData } from "@/lib/public-data";
@@ -70,7 +70,6 @@ export default async function AppealPage({ params: paramsPromise }: { params: Pr
         { name: "Appeals", slug: "/appeals" },
         { name: page.step_label, slug: `/appeals/${page.slug}` },
       ])} />
-      <JsonLd data={howToSchema(page.title, page.description, page.steps)} />
       {page.faqs && page.faqs.length > 0 && <JsonLd data={faqPageSchema(page.faqs)} />}
 
       <nav className="text-sm text-gray-500 mb-8 flex gap-2">

@@ -10,7 +10,7 @@ import AdNetworkLoader from "../../../components/AdNetworkLoader";
 import AffiliateCTA from "../../../components/affiliate/AffiliateCTA";
 import NextStepCard from "../../../components/affiliate/NextStepCard";
 import EntityLinks from "../../../components/EntityLinks";
-import { articleSchema, breadcrumbSchema, faqPageSchema, howToSchema } from "../../../lib/schema";
+import { articleSchema, breadcrumbSchema, faqPageSchema } from "../../../lib/schema";
 import { nextStepsFor } from "../../../lib/entities";
 import { clampTitle, clampDescription } from "../../../lib/seo";
 import { getPublicData } from "@/lib/public-data";
@@ -85,7 +85,6 @@ export default async function BankingMethodPage({ params: paramsPromise }: { par
         { name: "Banking & Payment Methods", slug: "/banking" },
         { name: method.provider, slug: `/banking/${method.slug}` },
       ])} />
-      <JsonLd data={howToSchema(method.title, method.description, method.steps)} />
       {method.faqs && method.faqs.length > 0 && (
         <JsonLd data={faqPageSchema(method.faqs)} />
       )}
