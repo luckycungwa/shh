@@ -842,3 +842,49 @@ SUPERSEDED" with a pointer to `DEPLOYMENT_HCODE.md`; the incident history is kep
 - Rendered `/status-check` title, canonical and `robots` unchanged from the pre-change
   build; byline renders `Written by Lucky Cungwa | Updated: 9 December 2026`.
 - `/payment-calendar` now renders `Updated: 9 December 2026` instead of `2026-12-09`.
+
+
+## 2026-12-27 — Phase C consolidation, schema cleanup, 2027 date readiness
+
+Full report: `docs/seo/2026-12-27-phase-c-consolidation.md`. No title, canonical, robots or
+redirect changes on money pages.
+
+### 1. Removed remaining deprecated `HowTo` schema; added Article to guides (commit `4567e2c`)
+
+- Dropped `howToSchema()` calls/imports from `/appeals/[step]`, `/banking/[slug]`,
+  `/decline-reason/[slug]` and `/guides/[id]`; removed the unused builder from
+  `src/lib/schema.ts`. Article/Breadcrumb/FAQ schema on those templates is unchanged.
+- Added `articleSchema()` to `/guides/[id]` using each guide's title, description, author
+  and `lastUpdated`, matching the other content templates.
+
+### 2. Sitemap consolidation + 2027 date readiness (commit `5bd9074`)
+
+- `/sitemap.xml` now excludes fully past `/dates/[month]` months (September, October and
+  November 2026 as of 27 Dec) while keeping all seven routes reachable and indexable; added
+  `revalidate = 900` so the list rolls forward without a redeploy (e.g. December 2026 drops
+  on 1 Jan 2027). Local build: sitemap 190 → 187 URLs.
+- `/payment-calendar` Event structured data now includes only current/upcoming months; the
+  visible comparison grid still shows every month.
+- Fixed `isMonthPast()` off-by-one (1-based month vs 0-based `getMonth()`) and
+  `getDisplayedMonth()` fallback so a missing current month selects the nearest future
+  month instead of always September 2026.
+- `/status-check` December 2026 notice is now generated from the current month's forecast
+  entry (confirmed window / not-yet-announced / generic), so the heading and body stay
+  consistent from January 2027.
+- `public/llms.txt` aligned with `canonical-facts.json`: WhatsApp `082 601 0111`
+  (self-service) plus older SRD line `082 046 8553`; removed unverified legacy USSD code.
+
+### Checks
+
+- `npx tsc --noEmit` clean; `npm run lint` 0 errors (82 warnings); `npm test` 4/4;
+  `npm run validate:content` 0 errors, 5 stale-governance warnings; `npm run build`
+  succeeds (274 static pages).
+- Local production route checks: `/sitemap.xml` 187 URLs, no duplicates, no past dates;
+  all seven `/dates/*` routes 200 with self-canonical; `/status-check` no HowTo, notice
+  renders the confirmed 21–23 Dec window; `/payment-calendar` 17 Events, no September event;
+  changed guide/appeal/banking/decline templates carry Article/Breadcrumb/FAQ and no HowTo;
+  83 internal links checked (82 × 200, one intentional 301 from the November page).
+- **Deployment:** commits pushed to `origin/main` (`5bd9074`), but live production still
+  serves the pre-change sitemap (190 URLs) and hardcoded December notice, and
+  `/api/deployment-status` still returns 503. Deployment not verified — owner/host action needed.
+- GSC baseline unchanged from the 12 December assessment; no fresh export this session.
