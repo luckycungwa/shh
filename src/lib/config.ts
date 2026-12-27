@@ -94,7 +94,8 @@ export function getCurrentMonthKey(): string {
 
 export function isMonthPast(month: number, year: number): boolean {
   const now = new Date();
-  return year < now.getFullYear() || (year === now.getFullYear() && month < now.getMonth());
+  // `month` is 1-based (January = 1); the current month is not past.
+  return year < now.getFullYear() || (year === now.getFullYear() && month < now.getMonth() + 1);
 }
 
 export function getSiteUrl(path: string = ""): string {

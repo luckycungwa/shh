@@ -8,7 +8,7 @@ import JsonLd from "../../components/JsonLd";
 import EditorialMeta from "../../components/EditorialMeta";
 import { buildMetadata } from "../../lib/seo";
 import { breadcrumbSchema, faqPageSchema, paymentScheduleSchema } from "../../lib/schema";
-import { SITE_CONFIG } from "../../lib/config";
+import { SITE_CONFIG, isMonthPast } from "../../lib/config";
 import { readForecast, srdDisplay, underReviewDisplay, getDisplayedMonth, type GrantDateRow, type MonthSchedule } from "../../lib/payment-schedule";
 
 export const revalidate = 900;
@@ -146,7 +146,10 @@ export default function PaymentCalendarPage() {
       <JsonLd data={faqPageSchema(faqs)} />
       <JsonLd
         data={paymentScheduleSchema(
-          months.flatMap((m) => {
+          // Structured data lists only the current and upcoming months. Past
+          // months remain visible below as a comparison reference, but are not
+          // advertised as upcoming Event entries.
+          months.filter((m) => !isMonthPast(m.month, m.year)).flatMap((m) => {
             const rows: MonthSchedule = m;
             const srd = srdDisplay(rows.srd, rows.label);
             const underReview = underReviewDisplay(rows.under_review);

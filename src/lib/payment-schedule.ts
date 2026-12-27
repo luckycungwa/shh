@@ -79,7 +79,15 @@ export function getDisplayedMonth(
     return forecast[currentIndex + 1] ?? current;
   }
 
-  return forecast[0];
+  // Current calendar month is not in the forecast (e.g. the data has not been
+  // extended yet). Show the nearest current-or-future month if one exists,
+  // otherwise the most recent month — never silently fall back to an old
+  // month at the start of the array.
+  const currentOrdinal = now.getFullYear() * 12 + now.getMonth();
+  return (
+    forecast.find((m) => m.year * 12 + (m.month - 1) >= currentOrdinal) ??
+    forecast[forecast.length - 1]
+  );
 }
 
 export interface StripRow extends GrantDateRow {

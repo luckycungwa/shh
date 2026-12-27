@@ -3,8 +3,13 @@ import { isIndexableUpdate } from "../lib/updates";
 import { officeCitySlug } from "../lib/office-indexation";
 import { getGrantData, getPublicData, grantDataFiles } from "../lib/public-data";
 import { getDisplayedMonth } from "../lib/payment-schedule";
+import { isMonthPast } from "../lib/config";
 
 const BASE_URL = "https://www.sassahelphub.co.za";
+
+// The forecast data and the current month move on, so the sitemap must refresh
+// without a redeploy (e.g. when a month becomes past and is retired below).
+export const revalidate = 900;
 
 function mostRecentDate(dates: string[]): string {
   return dates.filter(Boolean).sort().reverse()[0] || new Date().toISOString().split("T")[0];
@@ -117,7 +122,13 @@ export default async function sitemap() {
   const appealLastMod = appealMod.length ? mostRecentDate(appealMod) : statusMod;
 
   const scheduleData = getPublicData("payment-schedule-forecast.json");
-  const scheduleKeys = scheduleData.map((s: any) => s.month_key).filter(Boolean);
+  // Consolidation: fully past months stay reachable at /dates/[month] for
+  // anyone following old links, but are retired from the sitemap so stale
+  // month templates stop competing with the evergreen /payment-calendar.
+  const scheduleKeys = scheduleData
+    .filter((s: any) => !(typeof s.month === "number" && typeof s.year === "number" && isMonthPast(s.month, s.year)))
+    .map((s: any) => s.month_key)
+    .filter(Boolean);
   // Each month's page reflects that month's verified schedule, so use its own
   // lastVerified date rather than one shared status date.
   const scheduleMods: Record<string, string> = {};

@@ -334,7 +334,21 @@ export default function StatusCheckPage() {
           <div className="p-8 bg-blue-50 dark:bg-blue-900/10 rounded-3xl border-l-8 border-blue-500 mb-12">
             <h3 className="text-2xl font-black text-blue-900 dark:text-blue-400 mb-4">{currentMonthYear} Notice</h3>
             <p className="text-blue-800 dark:text-blue-300 leading-relaxed font-medium">
-              For December 2026, SASSA's SRD R370 processing window is 21–23 December. These are batch-processing dates, not a promise that every beneficiary will be paid on all three days. Check your own December Pay Day on the official SRD portal, and make sure your registered cellphone number is still accessible.
+              {schedule && srdRow ? (
+                srdConfirmed ? (
+                  <>
+                    For {schedule.label}, SASSA&apos;s SRD R370 processing window is {srdRow.day}. These are batch-processing dates, not a promise that every beneficiary will be paid on all of them. Check your own {schedule.label.split(" ")[0]} Pay Day on the official SRD portal, and make sure your registered cellphone number is still accessible.
+                  </>
+                ) : (
+                  <>
+                    SASSA has not yet announced the SRD R370 processing window for {schedule.label}. Dates are usually confirmed after mid-month. Check your own {schedule.label.split(" ")[0]} Pay Day on the official SRD portal, and make sure your registered cellphone number is still accessible.
+                  </>
+                )
+              ) : (
+                <>
+                  SRD R370 processing dates are announced each month and are usually confirmed after mid-month. Check your own Pay Day for {currentMonthYear} on the official SRD portal, and make sure your registered cellphone number is still accessible.
+                </>
+              )}
             </p>
           </div>
 
