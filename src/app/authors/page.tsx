@@ -126,7 +126,11 @@ export default function AuthorsPage() {
             To be fully transparent: SASSA Help Hub is an independent, unofficial publication. It is not a government website, and it is not affiliated with SASSA, the Department of Social Development or any government agency. It documents public information released by the official agencies, explains it in plain language, and links to primary sources so readers can check the work. No payment is accepted from government departments or third parties for coverage, and there are no paid promotional articles on this site.
           </p>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-            The site is published by {AUTHOR_CONFIG.publisher}. If a fact here is wrong or has changed, it is corrected on the page and recorded under the corrections policy — see below.
+            The site is published by {AUTHOR_CONFIG.publisher}. Learn more about the studio's web development and design work at{" "}
+            <a href="https://44tagstudios.co.za/" target="_blank" rel="noopener noreferrer" className="text-primary-gold underline">
+              44Tag Studios
+            </a>
+            . If a fact here is wrong or has changed, it is corrected on the page and recorded under the corrections policy — see below.
           </p>
           <div className="flex flex-wrap gap-2 pt-2">
             {policies.map((policy) => (
